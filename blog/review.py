@@ -118,7 +118,7 @@ proj["rank_pos"] = proj.groupby("pos").next_n.rank(ascending=False)
 print("\nMost owned, positional rank:\n", proj.nlargest(25, "selected_by_percent")[pc + ["rank_pos"]].round(1).to_string())
 print(f"\nGW{NXT} captain:\n", proj.nlargest(8, f"gw_{NXT}")[["web_name", "team_short_name", "next_opp", f"gw_{NXT}", "selected_by_percent"]].round(2).to_string())
 
-TARGETS = ["Haaland", "B.Fernandes", "Gabriel", "Groß", "Tavernier", "Gibbs-White", "Calvert-Lewin", "E.Le Fée", "Barry", "Hill", "Justin", "Kinsky"]
+TARGETS = ["Haaland", "B.Fernandes", "Gabriel", "Groß", "Tavernier", "Gibbs-White", "Calvert-Lewin", "Barnes", "Barry", "Hill", "Justin", "Kinsky"]
 t = proj[proj.web_name.isin(TARGETS)].sort_values("next_n").reset_index(drop=True)
 fig = canvas(); ax = fig.add_axes([.22, .09, .72, .70]); ax.set_facecolor(BG)
 for sp in ("top", "right"): ax.spines[sp].set_visible(False)
