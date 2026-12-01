@@ -1,12 +1,12 @@
 {
   "summary": {
-    "weeks": 6,
-    "model_mae": 1.995,
-    "captain_points": 26,
-    "head_to_head_weeks": 6,
-    "model_wins": 6,
-    "fpl_mae": 2.218,
-    "model_mae_same_weeks": 1.995
+    "weeks": 7,
+    "model_mae": 2.003,
+    "captain_points": 30,
+    "head_to_head_weeks": 7,
+    "model_wins": 7,
+    "fpl_mae": 2.222,
+    "model_mae_same_weeks": 2.003
   },
   "weeks": [
     {
@@ -182,7 +182,36 @@
           "actual": 2
         }
       }
+    },
+    {
+      "gw": 12,
+      "snapshot": "2026-11-24",
+      "n": 329,
+      "model": {
+        "mae": 2.052,
+        "bias": -0.213,
+        "spearman": 0.314,
+        "top20_actual": 4.25,
+        "captain": {
+          "name": "B.Fernandes",
+          "team": "MUN",
+          "projected": 6.01,
+          "actual": 4
+        }
+      },
+      "fpl": {
+        "mae": 2.251,
+        "bias": -0.064,
+        "spearman": 0.273,
+        "top20_actual": 3.6,
+        "captain": {
+          "name": "Wirtz",
+          "team": "LIV",
+          "projected": 9.7,
+          "actual": 7
+        }
+      }
     }
   ],
-  "generated_at": "2026-11-27T18:20:12Z"
+  "generated_at": "2026-12-01T13:36:39Z"
 }
