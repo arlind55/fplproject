@@ -119,7 +119,7 @@ id,code,event,kickoff_time,started,finished,finished_provisional,team_h,team_a,t
 115,2645309,12,2026-11-29T14:05:00Z,True,True,True,10,3,1,2,3,3
 120,2645314,12,2026-11-29T14:05:00Z,True,True,True,20,19,0,2,3,3
 111,2645305,12,2026-11-29T16:30:00Z,True,True,True,1,15,2,2,4,5
-125,2645319,13,2026-12-01T20:00:00Z,False,False,False,7,12,,,2,2
+125,2645319,13,2026-12-01T20:00:00Z,True,False,True,7,12,2,0,2,2
 124,2645318,13,2026-12-02T19:30:00Z,False,False,False,6,8,,,2,4
 126,2645320,13,2026-12-02T19:30:00Z,False,False,False,11,18,,,3,2
 127,2645321,13,2026-12-02T19:30:00Z,False,False,False,14,20,,,2,4

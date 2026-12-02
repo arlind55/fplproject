@@ -5121,7 +5121,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 353,2645547,6,,9,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,670
 361,2645555,3,,6,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,4,670
 373,2645567,6,,4,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,670
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,91
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,91
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,91
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,91
@@ -5147,7 +5146,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,91
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,91
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,91
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,104
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,104
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,104
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,104
@@ -5173,7 +5171,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,104
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,104
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,104
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,110
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,110
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,110
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,110
@@ -5199,7 +5196,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,110
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,110
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,110
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,171
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,171
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,171
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,171
@@ -5225,7 +5221,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,171
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,171
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,171
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,172
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,172
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,172
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,172
@@ -5251,7 +5246,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,172
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,172
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,172
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,173
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,173
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,173
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,173
@@ -5277,7 +5271,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,173
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,173
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,173
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,174
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,174
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,174
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,174
@@ -5303,7 +5296,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,174
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,174
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,174
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,175
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,175
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,175
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,175
@@ -5329,7 +5321,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,175
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,175
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,175
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,176
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,176
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,176
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,176
@@ -5355,7 +5346,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,176
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,176
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,176
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,177
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,177
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,177
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,177
@@ -5381,7 +5371,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,177
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,177
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,177
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,178
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,178
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,178
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,178
@@ -5407,7 +5396,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,178
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,178
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,178
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,179
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,179
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,179
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,179
@@ -5433,7 +5421,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,179
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,179
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,179
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,180
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,180
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,180
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,180
@@ -5459,7 +5446,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,180
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,180
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,180
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,181
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,181
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,181
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,181
@@ -5485,7 +5471,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,181
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,181
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,181
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,182
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,182
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,182
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,182
@@ -5511,7 +5496,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,182
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,182
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,182
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,183
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,183
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,183
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,183
@@ -5537,7 +5521,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,183
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,183
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,183
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,184
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,184
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,184
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,184
@@ -5563,7 +5546,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,184
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,184
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,184
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,185
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,185
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,185
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,185
@@ -5589,7 +5571,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,185
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,185
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,185
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,186
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,186
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,186
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,186
@@ -5615,7 +5596,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,186
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,186
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,186
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,187
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,187
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,187
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,187
@@ -5641,7 +5621,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,187
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,187
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,187
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,188
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,188
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,188
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,188
@@ -5667,7 +5646,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,188
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,188
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,188
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,189
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,189
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,189
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,189
@@ -5693,7 +5671,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,189
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,189
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,189
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,190
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,190
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,190
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,190
@@ -5719,7 +5696,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,190
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,190
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,190
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,191
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,191
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,191
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,191
@@ -5745,7 +5721,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,191
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,191
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,191
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,192
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,192
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,192
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,192
@@ -5771,7 +5746,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,192
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,192
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,192
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,193
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,193
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,193
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,193
@@ -5797,7 +5771,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,193
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,193
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,193
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,194
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,194
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,194
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,194
@@ -5823,7 +5796,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,194
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,194
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,194
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,195
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,195
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,195
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,195
@@ -5849,7 +5821,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,195
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,195
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,195
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,196
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,196
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,196
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,196
@@ -5875,7 +5846,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,196
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,196
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,196
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,197
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,197
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,197
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,197
@@ -5901,7 +5871,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,197
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,197
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,197
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,492
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,492
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,492
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,492
@@ -5927,7 +5896,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,492
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,492
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,492
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,575
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,575
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,575
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,575
@@ -5953,7 +5921,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,575
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,575
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,575
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,584
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,584
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,584
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,584
@@ -5979,7 +5946,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,584
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,584
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,584
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,599
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,599
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,599
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,599
@@ -6005,7 +5971,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,599
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,599
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,599
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,623
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,623
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,623
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,623
@@ -6031,7 +5996,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,623
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,623
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,623
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,655
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,655
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,655
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,655
@@ -6057,7 +6021,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 354,2645548,7,,19,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,3,655
 365,2645559,10,,7,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,3,655
 374,2645568,7,,18,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,655
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,True,2,656
 137,2645331,16,,7,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,656
 143,2645337,7,,2,,15,False,0,False,2026-12-13T16:30:00Z,Gameweek 15,True,3,656
 152,2645345,3,,7,,16,False,0,False,2026-12-19T15:00:00Z,Gameweek 16,False,4,656
@@ -9541,7 +9504,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 356,2645550,11,,10,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,2,645
 362,2645556,4,,11,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,4,645
 376,2645570,11,,17,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,645
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,259
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,259
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,259
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,259
@@ -9567,7 +9529,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,259
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,259
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,259
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,267
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,267
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,267
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,267
@@ -9593,7 +9554,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,267
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,267
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,267
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,300
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,300
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,300
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,300
@@ -9619,7 +9579,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,300
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,300
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,300
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,301
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,301
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,301
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,301
@@ -9645,7 +9604,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,301
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,301
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,301
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,302
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,302
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,302
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,302
@@ -9671,7 +9629,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,302
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,302
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,302
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,303
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,303
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,303
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,303
@@ -9697,7 +9654,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,303
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,303
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,303
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,304
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,304
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,304
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,304
@@ -9723,7 +9679,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,304
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,304
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,304
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,305
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,305
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,305
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,305
@@ -9749,7 +9704,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,305
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,305
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,305
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,306
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,306
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,306
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,306
@@ -9775,7 +9729,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,306
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,306
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,306
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,307
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,307
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,307
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,307
@@ -9801,7 +9754,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,307
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,307
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,307
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,308
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,308
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,308
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,308
@@ -9827,7 +9779,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,308
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,308
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,308
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,309
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,309
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,309
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,309
@@ -9853,7 +9804,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,309
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,309
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,309
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,310
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,310
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,310
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,310
@@ -9879,7 +9829,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,310
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,310
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,310
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,311
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,311
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,311
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,311
@@ -9905,7 +9854,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,311
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,311
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,311
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,312
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,312
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,312
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,312
@@ -9931,7 +9879,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,312
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,312
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,312
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,313
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,313
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,313
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,313
@@ -9957,7 +9904,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,313
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,313
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,313
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,314
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,314
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,314
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,314
@@ -9983,7 +9929,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,314
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,314
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,314
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,315
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,315
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,315
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,315
@@ -10009,7 +9954,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,315
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,315
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,315
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,316
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,316
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,316
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,316
@@ -10035,7 +9979,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,316
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,316
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,316
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,317
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,317
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,317
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,317
@@ -10061,7 +10004,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,317
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,317
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,317
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,318
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,318
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,318
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,318
@@ -10087,7 +10029,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,318
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,318
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,318
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,319
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,319
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,319
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,319
@@ -10113,7 +10054,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,319
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,319
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,319
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,320
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,320
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,320
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,320
@@ -10139,7 +10079,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,320
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,320
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,320
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,321
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,321
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,321
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,321
@@ -10165,7 +10104,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,321
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,321
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,321
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,322
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,322
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,322
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,322
@@ -10191,7 +10129,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,322
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,322
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,322
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,323
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,323
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,323
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,323
@@ -10217,7 +10154,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,323
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,323
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,323
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,324
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,324
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,324
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,324
@@ -10243,7 +10179,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,324
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,324
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,324
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,554
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,554
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,554
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,554
@@ -10269,7 +10204,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,554
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,554
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,554
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,562
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,562
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,562
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,562
@@ -10295,7 +10229,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,562
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,562
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,562
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,564
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,564
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,564
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,564
@@ -10321,7 +10254,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,564
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,564
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,564
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,571
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,571
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,571
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,571
@@ -10347,7 +10279,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,571
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,571
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,571
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,591
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,591
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,591
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,591
@@ -10373,7 +10304,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,591
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,591
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,591
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,592
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,592
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,592
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,592
@@ -10399,7 +10329,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,592
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,592
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,592
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,602
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,602
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,602
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,602
@@ -10425,7 +10354,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,602
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,602
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,602
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,619
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,619
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,619
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,619
@@ -10451,7 +10379,6 @@ id,code,team_h,team_h_score,team_a,team_a_score,event,finished,minutes,provision
 357,2645551,12,,15,,36,False,0,False,2027-05-15T14:00:00Z,Gameweek 36,True,4,619
 369,2645563,18,,12,,37,False,0,False,2027-05-23T14:00:00Z,Gameweek 37,False,2,619
 377,2645571,12,,9,,38,False,0,False,2027-05-30T15:00:00Z,Gameweek 38,True,3,619
-125,2645319,7,,12,,13,False,0,False,2026-12-01T20:00:00Z,Gameweek 13,False,2,640
 136,2645330,13,,12,,14,False,0,False,2026-12-05T15:00:00Z,Gameweek 14,False,3,640
 147,2645341,12,,17,,15,False,0,False,2026-12-12T15:00:00Z,Gameweek 15,True,3,640
 154,2645348,5,,12,,16,False,0,False,2026-12-20T14:00:00Z,Gameweek 16,False,4,640
