@@ -21,7 +21,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 24,Nelson,Arsenal,ARS,3,5.5,0,0
 22,Nwaneri,Arsenal,ARS,3,5.4,0,-1
 1,Raya,Arsenal,ARS,1,6.2,0,2
-13,Rice,Arsenal,ARS,3,7.5,0,0
+13,Rice,Arsenal,ARS,3,7.4,-1,-1
 12,Saka,Arsenal,ARS,3,9.4,0,-1
 6,Saliba,Arsenal,ARS,2,5.9,0,-1
 557,Tzolis,Arsenal,ARS,3,6.1,0,-4
@@ -51,11 +51,11 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 29,M.Bizot,Aston Villa,AVL,1,4.5,0,0
 36,Maatsen,Aston Villa,AVL,2,4.4,0,-1
 582,Madjo,Aston Villa,AVL,4,5.3,0,-2
-53,Manzambi,Aston Villa,AVL,3,6.2,0,2
+53,Manzambi,Aston Villa,AVL,3,6.3,1,3
 631,Mbaye,Aston Villa,AVL,3,6.0,0,0
 45,McGinn,Aston Villa,AVL,3,5.5,0,0
 33,Mings,Aston Villa,AVL,2,4.5,0,0
-166,N.Jackson,Aston Villa,AVL,4,7.3,0,8
+166,N.Jackson,Aston Villa,AVL,4,7.2,-1,7
 39,Nedeljkovic,Aston Villa,AVL,2,4.0,0,0
 48,Onana,Aston Villa,AVL,3,4.9,0,-1
 34,Pau,Aston Villa,AVL,2,4.4,0,-1
@@ -76,8 +76,8 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 80,Enes Ünal,Bournemouth,BOU,4,5.5,0,0
 79,Evanilson,Bournemouth,BOU,4,6.7,0,7
 58,Forster,Bournemouth,BOU,1,4.0,0,0
-72,Gannon-Doak,Bournemouth,BOU,3,4.8,0,-2
-60,Hill,Bournemouth,BOU,2,5.7,0,2
+72,Gannon-Doak,Bournemouth,BOU,3,4.7,-1,-3
+60,Hill,Bournemouth,BOU,2,5.8,1,3
 65,J.Araujo,Bournemouth,BOU,2,4.4,0,-1
 608,Jebbison,Bournemouth,BOU,4,5.0,0,0
 70,Kluivert,Bournemouth,BOU,3,5.9,0,-1
@@ -94,7 +94,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 68,Tavernier,Bournemouth,BOU,3,6.9,0,9
 61,Truffert,Bournemouth,BOU,2,5.4,0,-1
 76,Tóth.A,Bournemouth,BOU,3,4.9,0,-1
-87,Ajer,Brentford,BRE,2,4.5,0,0
+87,Ajer,Brentford,BRE,2,4.6,1,1
 105,Anthony,Brentford,BRE,3,5.9,0,-1
 661,Balcombe,Brentford,BRE,1,4.0,0,0
 100,Carvalho,Brentford,BRE,3,5.0,0,0
@@ -122,9 +122,9 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 83,Valdimarsson,Brentford,BRE,1,4.4,0,-1
 85,Van den Berg,Brentford,BRE,2,4.9,0,-1
 108,Wilson,Brentford,BRE,4,5.3,0,-2
-102,Yarmoliuk,Brentford,BRE,3,4.7,0,-3
+102,Yarmoliuk,Brentford,BRE,3,4.6,-1,-4
 639,Andrés,Brighton,BHA,3,5.5,0,0
-129,Ayari,Brighton,BHA,3,5.5,0,0
+129,Ayari,Brighton,BHA,3,5.4,-1,-1
 652,Azeez,Brighton,BHA,3,5.5,0,0
 114,Boscagli,Brighton,BHA,2,4.5,0,0
 128,Buonanotte,Brighton,BHA,3,5.0,0,0
@@ -185,17 +185,17 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 168,Marc Guiu,Chelsea,CHE,4,5.0,0,0
 28,Martinez,Chelsea,CHE,1,4.9,0,-1
 169,Mheuka,Chelsea,CHE,4,4.5,0,0
-156,Neto,Chelsea,CHE,3,6.6,0,1
+156,Neto,Chelsea,CHE,3,6.5,-1,0
 662,Nicoll-Jazuli,Chelsea,CHE,3,4.5,0,0
 152,Palestra,Chelsea,CHE,2,5.2,0,-3
-154,Palmer,Chelsea,CHE,3,9.7,0,2
+154,Palmer,Chelsea,CHE,3,9.6,-1,1
 560,Penders,Chelsea,CHE,1,4.4,0,-1
 164,Quenda,Chelsea,CHE,3,5.2,0,-3
-40,Rogers,Chelsea,CHE,3,8.2,0,7
+40,Rogers,Chelsea,CHE,3,8.1,-1,6
 669,Sharman-Lowe,Chelsea,CHE,1,4.0,0,0
 670,Subuloye,Chelsea,CHE,2,4.0,0,0
 140,Sánchez,Chelsea,CHE,1,4.9,0,-1
-136,Welbeck,Chelsea,CHE,4,5.8,0,-2
+136,Welbeck,Chelsea,CHE,4,5.7,-1,-3
 182,Amenda,Coventry City,COV,2,3.9,0,-1
 192,Andrews,Coventry City,COV,3,4.5,0,0
 492,Awoniyi,Coventry City,COV,4,5.4,0,-1
@@ -277,6 +277,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 230,Branthwaite,Everton,EVE,2,5.5,0,0
 236,Dewsbury-Hall,Everton,EVE,3,6.7,0,2
 245,Dibling,Everton,EVE,3,5.3,0,-2
+676,G. Pickford,Everton,EVE,1,4.0,0,0
 239,Garner,Everton,EVE,3,6.0,0,0
 242,George,Everton,EVE,3,5.5,0,0
 654,Graham,Everton,EVE,3,4.4,0,-1
@@ -390,7 +391,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 323,McAteer,Ipswich Town,IPS,3,4.3,0,-2
 324,Mehmeti,Ipswich Town,IPS,3,4.7,0,-3
 309,Núñez,Ipswich Town,IPS,3,4.7,0,-3
-304,O'Shea,Ipswich Town,IPS,2,4.0,0,0
+304,O'Shea,Ipswich Town,IPS,2,3.9,-1,-1
 314,Ogbene,Ipswich Town,IPS,3,4.9,0,-1
 592,Ouattara,Ipswich Town,IPS,2,4.0,0,0
 619,Palacios,Ipswich Town,IPS,3,5.0,0,0
@@ -466,8 +467,8 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 365,Ramsay,Liverpool,LIV,2,4.0,0,0
 368,Szoboszlai,Liverpool,LIV,3,6.8,0,-2
 364,Tsimikas,Liverpool,LIV,2,4.8,0,-2
-356,Virgil,Liverpool,LIV,2,6.4,0,-1
-366,Wirtz,Liverpool,LIV,3,7.7,0,2
+356,Virgil,Liverpool,LIV,2,6.5,1,0
+366,Wirtz,Liverpool,LIV,3,7.8,1,3
 352,Woodman,Liverpool,LIV,1,3.9,0,-1
 628,Allan,Man City,MCI,3,6.0,0,0
 394,Alleyne,Man City,MCI,2,5.0,0,0
@@ -476,7 +477,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 386,Bettinelli,Man City,MCI,1,4.4,0,-1
 616,Bouaddi,Man City,MCI,3,5.5,0,0
 622,Braithwaite,Man City,MCI,2,3.9,0,-1
-399,Cherki,Man City,MCI,3,7.7,0,2
+399,Cherki,Man City,MCI,3,7.6,-1,1
 400,Doku,Man City,MCI,3,7.5,0,0
 384,Donnarumma,Man City,MCI,1,5.4,0,-1
 407,Echeverri,Man City,MCI,3,4.9,0,-1
@@ -489,7 +490,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 406,Kovačić,Man City,MCI,3,5.3,0,-2
 395,Lewis,Man City,MCI,2,4.3,0,-2
 389,Matheus N.,Man City,MCI,2,5.9,0,-1
-621,McAidoo,Man City,MCI,3,4.4,0,-1
+621,McAidoo,Man City,MCI,3,4.3,-1,-2
 410,Monga,Man City,MCI,3,4.9,0,-1
 409,Mukasa,Man City,MCI,3,4.5,0,0
 237,Ndiaye,Man City,MCI,3,5.7,0,-3
@@ -538,7 +539,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 439,Šeško,Man Utd,MUN,4,6.8,0,-2
 451,A.Murphy,Newcastle,NEW,2,4.0,0,0
 559,Bamba,Newcastle,NEW,3,4.7,0,-3
-453,Barnes,Newcastle,NEW,3,6.1,0,1
+453,Barnes,Newcastle,NEW,3,6.2,1,2
 447,Botman,Newcastle,NEW,2,5.0,0,0
 448,Burn,Newcastle,NEW,2,4.8,0,-2
 593,Dedić,Newcastle,NEW,2,4.3,-1,-2
@@ -566,7 +567,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 462,Steur,Newcastle,NEW,3,4.7,0,-3
 445,Thiaw,Newcastle,NEW,2,4.9,0,-1
 666,Thompson,Newcastle,NEW,3,4.5,0,0
-461,Touré,Newcastle,NEW,3,5.7,0,-3
+461,Touré,Newcastle,NEW,3,5.6,-1,-4
 460,Willock,Newcastle,NEW,3,5.0,0,0
 464,Wissa,Newcastle,NEW,4,5.8,0,-2
 463,Woltemade,Newcastle,NEW,4,5.9,0,-1
@@ -657,6 +658,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 553,Isidor,Sunderland,SUN,4,5.3,0,-2
 651,J.Angulo,Sunderland,SUN,4,4.4,0,-1
 550,Jocelin.T,Sunderland,SUN,3,4.9,0,-1
+677,Jones,Sunderland,SUN,2,4.0,0,0
 540,Masuaku,Sunderland,SUN,2,4.0,0,0
 612,Methalie,Sunderland,SUN,2,4.5,0,0
 541,Meunier,Sunderland,SUN,2,4.4,0,-1
