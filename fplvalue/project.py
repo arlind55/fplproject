@@ -36,7 +36,7 @@ import numpy as np
 import pandas as pd
 
 from . import overrides, team_model
-from .load import DATA, Snapshot
+from .load import DATA, Snapshot, _bool
 
 GOAL = {'GKP': 10, 'DEF': 6, 'MID': 5, 'FWD': 4}
 CS_PTS = {'GKP': 4, 'DEF': 4, 'MID': 1, 'FWD': 0}
@@ -60,6 +60,10 @@ class Params:
     lam: float = 0.25             # weight of a last-season 90 relative to a this-season 90
     decay: float = 0.5            # recency weight per match for the minutes model
     n_recent: int = 10            # matches looked at for the minutes model
+    absence_run: int = 2          # this many 0-minute matches in a row = an absence (injury, suspension), not a drop,
+                                  # if it ended with a return or is still going for a flagged player; 0 = off
+    absence_w: float = 0.25       # weight of a match in an absence he is back from (1 = a benching); walk-forward on
+                                  # 2025/26 + 2026/27, 0.25 left those players unbiased (1: -0.45 pts, 0: +0.29)
     # FPL non-penalty goals per projected npxG, by position. Fitted walk-forward on 2025/26 (scored on 2026/27
     # so far): one flat 0.93 under-projected MID/FWD goals by ~10% and over-projected DEF by ~10%, in line with
     # Understat finding set-piece headers (most defender xG) the most overrated shot type.
@@ -158,11 +162,19 @@ def _prior_tables(last: Snapshot | None):
 
 
 def state_from_snapshot(snap: Snapshot, last: Snapshot | None = None) -> State:
-    """Live state: everything played so far, projecting from the next gameweek still open for picks
-    (so a mid-gameweek refresh does not project the week already under way)."""
-    played = snap.last_finished_gw     # a gameweek under way has partial rows (and 0-minute ones for unplayed games)
+    """Live state: every match played so far, projecting from the next gameweek still open for picks
+    (so a mid-gameweek refresh does not project the week already under way).
+    History is cut by match, not by gameweek: a gameweek with one game still to play when the data was pulled (or
+    postponed but not yet moved by FPL) used to drop all of its matches (GW14's projections missed GW13 that way),
+    and the unplayed game's 0-minute rows would read as everyone on those two teams being benched."""
+    f = snap.fixtures
+    done = _bool(f['finished'])
+    if 'finished_provisional' in f.columns:
+        done = done | _bool(f['finished_provisional'])
+    h = snap.history
+    keep = h['fixture'].isin(f.loc[done, 'id']) | (h['round'] <= snap.last_finished_gw)
     lh, lp = _prior_tables(last)
-    return State(_players_frame(snap), snap.history[snap.history['round'] <= played].copy(), snap.fixtures,
+    return State(_players_frame(snap), h[keep].copy(), snap.fixtures,
                  snap.teams, snap.events, snap.next_open_gw, lh, lp, last_season_matches(last), odds=snap.odds)
 
 
@@ -295,6 +307,27 @@ def rates(state: State, prm: Params) -> pd.DataFrame:
     return out
 
 
+def absence_rows(h: pd.DataFrame, status: pd.Series, min_run: int) -> tuple[pd.Series, pd.Series]:
+    """Rows of `h` (sorted by player, kickoff) that sit in an absence spell: `min_run` or more 0-minute matches in a
+    row. Returns two masks: spells that ended with the player playing again, and spells still going while FPL
+    flags him (status not 'a').
+    Without this, a month out injured reads as a month on the bench and the player stays written off after he is
+    back (one start after seven missed games left Saliba at a 9% chance of starting). A single missed match, and a
+    run still going for an unflagged player, still count: those look like a drop."""
+    played = h['minutes'] > 0
+    pid = h['player_id']
+    run_id = (played | (pid != pid.shift())).cumsum()          # 0-minute rows share an id until the next appearance
+    zero = ~played
+    run_len = zero.groupby(run_id).transform('sum')
+    last = ~pid.duplicated(keep='last')
+    # a run ended with a return if this player has an appearance after it
+    later = played[::-1].groupby(pid[::-1]).cummax()[::-1].groupby(pid).shift(-1, fill_value=False)
+    flagged = pid.map(status.fillna('a') != 'a').fillna(False).astype(bool)
+    run_open = (zero & last).groupby(run_id).transform('max')
+    long_run = zero & (run_len >= min_run)
+    return long_run & later, long_run & ~later & run_open & flagged
+
+
 def minutes(state: State, prm: Params) -> pd.DataFrame:
     """p_start, p_sub, minutes when starting / subbing, and share of starts reaching 60."""
     P = state.players.set_index('id')
@@ -328,9 +361,17 @@ def minutes(state: State, prm: Params) -> pd.DataFrame:
         prior_start = (0.7 * last_share + 0.3 * prior_start).where(last_share.notna(), prior_start)
         prior_sub = P['code'].map(ls_sub).fillna(0.12)
 
+    # Absences: a spell he has come back from counts a little (players are often eased back in); one still going
+    # for a flagged player is left out, so his role once fit is the one he had before (availability() handles
+    # when he is back).
+    if prm.absence_run:
+        back, out_now = absence_rows(h, P['status'], prm.absence_run)
+        h, back = h[~out_now], back[~out_now]
+    else:
+        back = pd.Series(False, index=h.index)
     rec = h.groupby('player_id').tail(prm.n_recent).copy()
     rec['age'] = rec.groupby('player_id').cumcount(ascending=False)
-    rec['w'] = prm.decay ** rec['age']
+    rec['w'] = prm.decay ** rec['age'] * np.where(back.reindex(rec.index), prm.absence_w, 1.0)
     rec['sub'] = ((rec['starts'] == 0) & (rec['minutes'] > 0)).astype(float)
     rec['ws'], rec['wb'] = rec['w'] * rec['starts'], rec['w'] * rec['sub']
     agg = rec.groupby('player_id')[['w', 'ws', 'wb']].sum().reindex(P.index).fillna(0)

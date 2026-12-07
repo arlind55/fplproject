@@ -7,6 +7,9 @@ It only touches data/current: the dated history snapshots (and the track record 
 
     python scripts/refresh_flags.py           # skips once the next deadline has passed
     python scripts/refresh_flags.py --force   # run anyway
+
+If FPL has results this data does not (a midweek gameweek, or a game played after the last weekly run), it runs
+the full update_fpl_data.py refresh instead, so the projections never go into a deadline missing a played round.
 """
 from pathlib import Path
 from datetime import datetime, timezone
@@ -21,6 +24,7 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE_DIR))
 CURRENT_DIR = BASE_DIR / 'data' / 'current'
 BOOTSTRAP_URL = 'https://fantasy.premierleague.com/api/bootstrap-static/'
+FIXTURES_URL = 'https://fantasy.premierleague.com/api/fixtures/'
 HEADERS = {'User-Agent': 'fplproject-data-pipeline/2.0'}
 
 # Columns that move between weekly refreshes without a match being played.
@@ -30,7 +34,33 @@ FLAG_COLS = ['status', 'chance_of_playing_next_round', 'chance_of_playing_this_r
 WATCH = ['status', 'chance_of_playing_next_round', 'news', 'now_cost']
 
 
+def _done(df: pd.DataFrame) -> pd.Series:
+    out = df['finished'].astype(str).str.lower().eq('true')
+    if 'finished_provisional' in df.columns:
+        out |= df['finished_provisional'].astype(str).str.lower().eq('true')
+    return out
+
+
+def results_behind() -> bool:
+    """True when FPL has finished matches that data/current does not, and no match is being played right now
+    (so a full refresh picks up whole results). One request to the fixtures endpoint."""
+    response = requests.get(FIXTURES_URL, headers=HEADERS, timeout=30)
+    response.raise_for_status()
+    live = pd.DataFrame(response.json())
+    ours = pd.read_csv(CURRENT_DIR / 'fixtures.csv')
+    new = set(live.loc[_done(live), 'id']) - set(ours.loc[_done(ours), 'id'])
+    playing = (live['started'].astype(str).str.lower().eq('true') & ~_done(live)).any()
+    if new:
+        print(f'{len(new)} finished matches missing from data/current' + (' (waiting: a match is in progress)' if playing else ''))
+    return bool(new) and not playing
+
+
 def main(force: bool = False) -> None:
+    if results_behind():
+        # New results: the weekly refresh does everything (fixtures, history, team model, projections).
+        from update_fpl_data import main as full_refresh
+        full_refresh()
+        return
     events = pd.read_csv(CURRENT_DIR / 'events.csv')
     nxt = events.loc[events['is_next'].astype(str).str.lower() == 'true']
     if len(nxt) and not force:
