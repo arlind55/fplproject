@@ -1,0 +1,16 @@
+id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_captain
+109,Verbruggen,BHA,GKP,4.8,EVE (H),3.7,18.06,True,False
+4,Gabriel,ARS,DEF,8.2,BOU (H),5.05,27.03,True,False
+115,De Cuyper,BHA,DEF,5.7,EVE (H),5.06,24.17,True,False
+566,Silva,BOU,DEF,5.2,ARS (A),3.51,22.05,True,False
+426,B.Fernandes,MUN,MID,11.6,CRY (A),6.43,29.23,True,False
+480,Gibbs-White,NFO,MID,7.9,SUN (A),4.98,26.62,True,False
+124,Groß,BHA,MID,6.4,EVE (H),5.42,26.38,True,False
+183,Rudoni,COV,MID,5.1,AVL (H),4.52,21.09,True,False
+411,Haaland,MCI,FWD,15.8,CHE (H),6.96,32.64,True,True
+346,Calvert-Lewin,LEE,FWD,6.3,LIV (A),4.18,23.02,True,False
+249,Barry,EVE,FWD,5.7,BHA (A),4.14,21.99,True,False
+496,Kinsky,TOT,GKP,4.5,HUL (A),3.51,15.95,False,False
+598,Elvedi,LEE,DEF,4.5,LIV (A),3.33,19.76,False,False
+539,O'Nien,SUN,DEF,3.9,NFO (H),3.29,16.25,False,False
+613,Ahoka,SUN,MID,4.4,NFO (H),3.31,16.6,False,False

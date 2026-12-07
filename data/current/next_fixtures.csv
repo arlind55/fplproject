@@ -1,24 +1,4 @@
 id,event,kickoff_time,team_h,team_h_name,team_h_short,team_h_difficulty,team_a,team_a_name,team_a_short,team_a_difficulty
-125,13,2026-12-01T20:00:00Z,7,Coventry City,COV,2,12,Ipswich Town,IPS,2
-124,13,2026-12-02T19:30:00Z,6,Chelsea,CHE,2,8,Crystal Palace,CRY,4
-126,13,2026-12-02T19:30:00Z,11,Hull City,HUL,3,18,Nott'm Forest,NFO,2
-127,13,2026-12-02T19:30:00Z,14,Liverpool,LIV,2,20,Sunderland,SUN,4
-128,13,2026-12-02T19:30:00Z,15,Man City,MCI,3,13,Leeds,LEE,5
-121,13,2026-12-02T20:15:00Z,2,Aston Villa,AVL,3,9,Everton,EVE,3
-122,13,2026-12-02T20:15:00Z,3,Bournemouth,BOU,4,5,Brighton,BHA,4
-123,13,2026-12-02T20:15:00Z,4,Brentford,BRE,4,1,Arsenal,ARS,4
-129,13,2026-12-02T20:15:00Z,17,Newcastle,NEW,3,16,Man Utd,MUN,3
-130,13,2026-12-03T20:00:00Z,19,Spurs,TOT,2,10,Fulham,FUL,3
-134,14,2026-12-05T12:30:00Z,6,Chelsea,CHE,4,14,Liverpool,LIV,4
-131,14,2026-12-05T15:00:00Z,2,Aston Villa,AVL,2,8,Crystal Palace,CRY,3
-132,14,2026-12-05T15:00:00Z,3,Bournemouth,BOU,2,11,Hull City,HUL,4
-136,14,2026-12-05T15:00:00Z,13,Leeds,LEE,2,12,Ipswich Town,IPS,3
-137,14,2026-12-05T15:00:00Z,16,Man Utd,MUN,2,7,Coventry City,COV,3
-139,14,2026-12-05T17:30:00Z,18,Nott'm Forest,NFO,4,5,Brighton,BHA,2
-133,14,2026-12-05T20:00:00Z,4,Brentford,BRE,4,15,Man City,MCI,4
-135,14,2026-12-06T14:00:00Z,9,Everton,EVE,2,10,Fulham,FUL,3
-138,14,2026-12-06T14:00:00Z,17,Newcastle,NEW,2,20,Sunderland,SUN,3
-140,14,2026-12-06T16:30:00Z,19,Spurs,TOT,4,1,Arsenal,ARS,3
 145,15,2026-12-12T15:00:00Z,10,Fulham,FUL,3,4,Brentford,BRE,3
 147,15,2026-12-12T15:00:00Z,12,Ipswich Town,IPS,3,17,Newcastle,NEW,2
 148,15,2026-12-12T15:00:00Z,14,Liverpool,LIV,3,13,Leeds,LEE,4
