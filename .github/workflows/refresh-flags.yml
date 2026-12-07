@@ -2,7 +2,8 @@ name: Refresh injury flags
 
 # Between the weekly refreshes: latest status / chance of playing / news / prices from FPL,
 # then re-run the projections (scripts/refresh_flags.py, under a minute). Commits only when a flag
-# or price moved, and does nothing once the gameweek deadline has passed.
+# or price moved, and does nothing once the gameweek deadline has passed. When FPL has results this data
+# lacks (midweek rounds, late games), it runs the full weekly refresh instead.
 on:
   workflow_dispatch:
   schedule:
@@ -44,9 +45,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/current/ docs/
+          git add data/ docs/
           git diff --staged --quiet && exit 0
-          git commit -m "Injury flags refresh"
+          if git diff --staged --quiet -- data/current/player_history.csv; then msg="Injury flags refresh"; else msg="Results refresh"; fi
+          git commit -m "$msg"
           for attempt in 1 2 3; do
             git pull --rebase origin main && git push && break
             echo "push attempt $attempt failed, retrying…"; sleep 15
