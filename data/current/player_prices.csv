@@ -25,14 +25,14 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 12,Saka,Arsenal,ARS,3,9.4,0,-1
 6,Saliba,Arsenal,ARS,2,5.9,0,-1
 557,Tzolis,Arsenal,ARS,3,6.0,-1,-5
-10,White,Arsenal,ARS,2,5.3,0,-2
+10,White,Arsenal,ARS,2,5.2,-1,-3
 19,Zubimendi,Arsenal,ARS,3,5.2,0,-3
 15,Ødegaard,Arsenal,ARS,3,6.6,0,1
 38,A.García,Aston Villa,AVL,2,4.0,0,0
 56,Abraham,Aston Villa,AVL,4,5.5,0,0
 52,Alysson,Aston Villa,AVL,3,5.0,0,0
 44,Bailey,Aston Villa,AVL,3,5.4,0,-1
-46,Barkley,Aston Villa,AVL,3,4.9,0,-1
+46,Barkley,Aston Villa,AVL,3,4.8,-1,-2
 35,Bogarde,Aston Villa,AVL,3,4.8,0,-2
 41,Buendía,Aston Villa,AVL,3,5.7,0,-3
 50,Burrowes,Aston Villa,AVL,3,4.3,0,-2
@@ -140,7 +140,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 127,Gomez,Brighton,BHA,3,5.1,0,1
 124,Groß,Brighton,BHA,3,6.4,0,9
 614,Hadjam,Brighton,BHA,2,4.5,0,0
-123,Hinshelwood,Brighton,BHA,3,5.9,0,-1
+123,Hinshelwood,Brighton,BHA,3,5.8,-1,-2
 132,Howell,Brighton,BHA,3,4.5,0,0
 658,Ibrahim,Brighton,BHA,3,4.5,0,0
 118,Igor,Brighton,BHA,2,4.5,0,0
@@ -196,7 +196,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 670,Subuloye,Chelsea,CHE,2,4.0,0,0
 140,Sánchez,Chelsea,CHE,1,4.9,0,-1
 136,Welbeck,Chelsea,CHE,4,5.7,0,-3
-182,Amenda,Coventry City,COV,2,3.9,0,-1
+182,Amenda,Coventry City,COV,2,3.8,-1,-2
 192,Andrews,Coventry City,COV,3,4.5,0,0
 492,Awoniyi,Coventry City,COV,4,5.4,0,-1
 197,Bassette,Coventry City,COV,4,4.5,0,0
@@ -227,7 +227,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 190,Tchaouna,Coventry City,COV,3,5.2,0,-3
 173,Thomas,Coventry City,COV,2,4.0,0,0
 194,Thomas-Asante,Coventry City,COV,4,5.0,0,0
-188,Torp,Coventry City,COV,3,5.3,0,-2
+188,Torp,Coventry City,COV,3,5.2,-1,-3
 172,Wilson,Coventry City,COV,1,4.4,0,-1
 180,Woolfenden,Coventry City,COV,2,3.9,0,-1
 193,Wright,Coventry City,COV,4,5.3,0,-2
@@ -304,7 +304,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 258,Castagne,Fulham,FUL,2,4.5,0,0
 580,Charles,Fulham,FUL,3,4.9,0,-1
 610,De Fougerolles,Fulham,FUL,2,4.0,0,0
-569,Gonzalo,Fulham,FUL,4,5.7,0,-3
+569,Gonzalo,Fulham,FUL,4,5.6,-1,-4
 261,Iwobi,Fulham,FUL,3,5.4,0,-1
 255,J.Cuenca,Fulham,FUL,2,4.4,0,-1
 674,Kaiser,Fulham,FUL,1,4.0,0,0
@@ -318,7 +318,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 271,Muniz,Fulham,FUL,4,5.3,0,-2
 570,Palacios,Fulham,FUL,3,5.2,0,-3
 270,Reed,Fulham,FUL,3,4.3,0,-2
-254,Robinson,Fulham,FUL,2,4.4,0,-1
+254,Robinson,Fulham,FUL,2,4.3,-1,-2
 269,Sessegnon,Fulham,FUL,2,4.3,0,-2
 262,Smith Rowe,Fulham,FUL,3,5.2,0,-3
 256,Tete,Fulham,FUL,2,4.4,0,-1
@@ -580,7 +580,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 167,Delap,Nott'm Forest,NFO,4,5.3,0,-2
 581,Diomande,Nott'm Forest,NFO,2,5.3,0,-2
 487,Dominguez,Nott'm Forest,NFO,3,4.7,-1,-3
-480,Gibbs-White,Nott'm Forest,NFO,3,7.9,0,-1
+480,Gibbs-White,Nott'm Forest,NFO,3,8.0,1,0
 482,Hudson-Odoi,Nott'm Forest,NFO,3,5.7,0,-3
 484,Hutchinson,Nott'm Forest,NFO,3,5.4,0,-1
 488,I.Sangaré,Nott'm Forest,NFO,3,4.6,0,-4

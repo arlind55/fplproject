@@ -1,0 +1,184 @@
+{
+  "generated_at": "2026-12-08T17:44:54Z",
+  "gws": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "first_gw": 15,
+  "last_season_prior": "2026-07-20",
+  "params": {
+    "k_xg": 4.0,
+    "k_xa": 2.0,
+    "k_saves": 16.0,
+    "k_bonus": 12.0,
+    "k_cards": 40.0,
+    "k_defcon": 4.0,
+    "k_min": 0.25,
+    "lam": 0.25,
+    "decay": 0.5,
+    "n_recent": 10,
+    "absence_run": 2,
+    "absence_w": 0.25,
+    "goal_cal": {
+      "GKP": 0.85,
+      "DEF": 0.85,
+      "MID": 1.03,
+      "FWD": 1.04
+    },
+    "pen_conv": 0.8,
+    "k_pens": 20.0,
+    "assist_cal": 1.38,
+    "cs_cal": 1.1,
+    "horizon": 5
+  },
+  "squad": {
+    "cost": 99.9,
+    "budget": 100.0,
+    "xi_value": 223.3,
+    "xi_next_gw": 60.9,
+    "extra_transfers": 0
+  },
+  "long_gws": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "backtest": {
+    "last_season": {
+      "label": "2025/26",
+      "regulars": {
+        "model": {
+          "weeks": 34.0,
+          "mae": 2.156,
+          "rmse": 2.934,
+          "bias": 0.077,
+          "spearman": 0.382,
+          "top20_actual": 4.626
+        },
+        "ppm": {
+          "weeks": 34.0,
+          "mae": 2.268,
+          "rmse": 3.099,
+          "bias": 0.028,
+          "spearman": 0.257,
+          "top20_actual": 4.237
+        },
+        "form": {
+          "weeks": 34.0,
+          "mae": 2.438,
+          "rmse": 3.275,
+          "bias": 0.357,
+          "spearman": 0.253,
+          "top20_actual": 3.937
+        },
+        "ep_next": {
+          "weeks": 7.0,
+          "mae": 2.278,
+          "rmse": 3.194,
+          "bias": 0.222,
+          "spearman": 0.384,
+          "top20_actual": 4.614
+        }
+      },
+      "vs_fpl": {
+        "model": {
+          "weeks": 7.0,
+          "mae": 2.022,
+          "rmse": 2.819,
+          "bias": 0.096,
+          "spearman": 0.487,
+          "top20_actual": 5.0
+        },
+        "ep_next": {
+          "weeks": 7.0,
+          "mae": 2.278,
+          "rmse": 3.194,
+          "bias": 0.222,
+          "spearman": 0.384,
+          "top20_actual": 4.614
+        },
+        "form": {
+          "weeks": 7.0,
+          "mae": 2.355,
+          "rmse": 3.205,
+          "bias": 0.45,
+          "spearman": 0.337,
+          "top20_actual": 4.264
+        }
+      }
+    },
+    "this_season": {
+      "label": "2026/27",
+      "regulars": {
+        "model": {
+          "weeks": 13.0,
+          "mae": 2.183,
+          "rmse": 2.946,
+          "bias": 0.018,
+          "spearman": 0.366,
+          "top20_actual": 4.835
+        },
+        "ppm": {
+          "weeks": 13.0,
+          "mae": 2.494,
+          "rmse": 3.354,
+          "bias": 0.278,
+          "spearman": 0.229,
+          "top20_actual": 3.881
+        },
+        "form": {
+          "weeks": 13.0,
+          "mae": 2.545,
+          "rmse": 3.424,
+          "bias": 0.367,
+          "spearman": 0.23,
+          "top20_actual": 3.927
+        },
+        "ep_next": {
+          "weeks": 13.0,
+          "mae": 2.421,
+          "rmse": 3.348,
+          "bias": 0.13,
+          "spearman": 0.289,
+          "top20_actual": 4.281
+        }
+      },
+      "vs_fpl": {
+        "model": {
+          "weeks": 13.0,
+          "mae": 2.183,
+          "rmse": 2.946,
+          "bias": 0.018,
+          "spearman": 0.366,
+          "top20_actual": 4.835
+        },
+        "ep_next": {
+          "weeks": 13.0,
+          "mae": 2.421,
+          "rmse": 3.348,
+          "bias": 0.13,
+          "spearman": 0.289,
+          "top20_actual": 4.281
+        },
+        "form": {
+          "weeks": 13.0,
+          "mae": 2.545,
+          "rmse": 3.424,
+          "bias": 0.367,
+          "spearman": 0.23,
+          "top20_actual": 3.927
+        }
+      }
+    }
+  }
+}
