@@ -1,0 +1,62 @@
+name: Deadline snapshot
+
+# Hourly check; in the 3 hours before a gameweek deadline it refreshes injury flags / news / prices and saves
+# the projections to data/deadline/gw<N>/ (scripts/deadline_snapshot.py). The track record scores these, so it
+# reflects what the site showed at the deadline instead of the Tuesday snapshot. Outside the window the job
+# stops after the first step.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '40 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  deadline-snapshot:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Is a deadline close?
+        id: check
+        run: python3 scripts/deadline_snapshot.py --check
+
+      - name: Set up Python
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Refresh and snapshot
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: python scripts/deadline_snapshot.py
+
+      - name: Pre-render data snapshot into the pages
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: python scripts/prerender.py
+
+      - name: Commit
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/
+          git diff --staged --quiet && exit 0
+          git commit -m "Deadline snapshot"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            echo "push attempt $attempt failed, retrying…"; sleep 15
+          done
