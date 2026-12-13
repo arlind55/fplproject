@@ -12,14 +12,30 @@ g's deadline. FPL's ep_next from that same snapshot is the comparison, when it w
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-from .load import Snapshot, load, snapshot_dirs
+from .load import DATA, Snapshot, load, snapshot_dirs
+
+
+def _deadline_copy(gw: int, deadline: pd.Timestamp) -> tuple[str, Path] | None:
+    """data/deadline/gw<g>/ (scripts/deadline_snapshot.py): the projections as they stood just before the deadline."""
+    p = DATA / 'deadline' / f'gw{gw}'
+    info = p / 'snapshot.json'
+    if not info.exists() or not (p / 'projections.csv').exists():
+        return None
+    taken = pd.Timestamp(json.loads(info.read_text())['taken_at'])
+    if taken >= deadline or f'gw_{gw}' not in pd.read_csv(p / 'projections.csv', nrows=0).columns:
+        return None
+    return taken.strftime('%Y-%m-%d'), p
 
 
 def _forecast_for(gw: int, deadline: pd.Timestamp) -> tuple[str, pd.DataFrame] | None:
+    got = _deadline_copy(gw, deadline)
+    if got is not None:
+        return got[0], _read(got[1], gw)
     best = None
     for p in snapshot_dirs():
         if pd.Timestamp(p.name, tz='UTC') >= deadline.normalize():
@@ -29,6 +45,10 @@ def _forecast_for(gw: int, deadline: pd.Timestamp) -> tuple[str, pd.DataFrame] |
             best = p
     if best is None:
         return None
+    return best.name, _read(best, gw)
+
+
+def _read(best: Path, gw: int) -> pd.DataFrame:
     proj = pd.read_csv(best / 'projections.csv')
     out = proj[['id', 'web_name', 'team_short_name', 'pos', 'price']].copy()
     out['model'] = proj[f'gw_{gw}']
@@ -38,7 +58,7 @@ def _forecast_for(gw: int, deadline: pd.Timestamp) -> tuple[str, pd.DataFrame] |
         out['fpl'] = out['id'].map(players.set_index('id')['ep_next'])
     else:
         out['fpl'] = np.nan
-    return best.name, out
+    return out
 
 
 def _metrics(df: pd.DataFrame, col: str) -> dict:
