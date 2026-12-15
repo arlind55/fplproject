@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 146,
-      "code": 2645340,
-      "team_h": 11,
-      "team_h_score": null,
-      "team_a": 19,
-      "team_a_score": null,
-      "event": 15,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-14T20:00:00Z",
-      "event_name": "Gameweek 15",
-      "is_home": true,
-      "difficulty": 3
-    },
-    {
       "id": 158,
       "code": 2645352,
       "team_h": 15,
@@ -94,7 +78,7 @@
       "kickoff_time": "2027-01-05T19:30:00Z",
       "event_name": "Gameweek 20",
       "is_home": false,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 206,
@@ -222,7 +206,7 @@
       "kickoff_time": "2027-03-03T20:00:00Z",
       "event_name": "Gameweek 28",
       "is_home": false,
-      "difficulty": 3
+      "difficulty": 4
     },
     {
       "id": 281,
@@ -254,7 +238,7 @@
       "kickoff_time": "2027-03-20T15:00:00Z",
       "event_name": "Gameweek 30",
       "is_home": true,
-      "difficulty": 4
+      "difficulty": 3
     },
     {
       "id": 308,
@@ -906,17 +890,17 @@
       "element": 642,
       "fixture": 146,
       "opponent_team": 19,
-      "total_points": 0,
+      "total_points": 3,
       "was_home": true,
       "kickoff_time": "2026-12-14T20:00:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 2,
+      "team_a_score": 0,
       "round": 15,
       "modified": false,
-      "minutes": 0,
+      "minutes": 68,
       "goals_scored": 0,
       "assists": 0,
-      "clean_sheets": 0,
+      "clean_sheets": 1,
       "goals_conceded": 0,
       "own_goals": 0,
       "penalties_saved": 0,
@@ -925,20 +909,20 @@
       "red_cards": 0,
       "saves": 0,
       "bonus": 0,
-      "bps": 0,
+      "bps": 9,
       "influence": "0.0",
       "creativity": "0.0",
       "threat": "0.0",
       "ict_index": "0.0",
-      "clearances_blocks_interceptions": 0,
-      "recoveries": 0,
-      "tackles": 0,
-      "defensive_contribution": 0,
-      "starts": 0,
+      "clearances_blocks_interceptions": 1,
+      "recoveries": 2,
+      "tackles": 1,
+      "defensive_contribution": 4,
+      "starts": 1,
       "expected_goals": "0.00",
       "expected_assists": "0.00",
       "expected_goal_involvements": "0.00",
-      "expected_goals_conceded": "0.00",
+      "expected_goals_conceded": "0.70",
       "value": 55,
       "transfers_balance": 144,
       "selected": 5422,

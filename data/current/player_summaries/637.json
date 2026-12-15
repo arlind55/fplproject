@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 146,
-      "code": 2645340,
-      "team_h": 11,
-      "team_h_score": null,
-      "team_a": 19,
-      "team_a_score": null,
-      "event": 15,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-14T20:00:00Z",
-      "event_name": "Gameweek 15",
-      "is_home": true,
-      "difficulty": 3
-    },
-    {
       "id": 158,
       "code": 2645352,
       "team_h": 15,
@@ -94,7 +78,7 @@
       "kickoff_time": "2027-01-05T19:30:00Z",
       "event_name": "Gameweek 20",
       "is_home": false,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 206,
@@ -222,7 +206,7 @@
       "kickoff_time": "2027-03-03T20:00:00Z",
       "event_name": "Gameweek 28",
       "is_home": false,
-      "difficulty": 3
+      "difficulty": 4
     },
     {
       "id": 281,
@@ -254,7 +238,7 @@
       "kickoff_time": "2027-03-20T15:00:00Z",
       "event_name": "Gameweek 30",
       "is_home": true,
-      "difficulty": 4
+      "difficulty": 3
     },
     {
       "id": 308,
@@ -909,8 +893,8 @@
       "total_points": 0,
       "was_home": true,
       "kickoff_time": "2026-12-14T20:00:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 2,
+      "team_a_score": 0,
       "round": 15,
       "modified": false,
       "minutes": 0,

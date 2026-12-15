@@ -14,7 +14,7 @@
       "kickoff_time": "2026-12-20T16:30:00Z",
       "event_name": "Gameweek 16",
       "is_home": true,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 163,
@@ -46,7 +46,7 @@
       "kickoff_time": "2026-12-30T19:30:00Z",
       "event_name": "Gameweek 18",
       "is_home": false,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 181,
@@ -94,7 +94,7 @@
       "kickoff_time": "2027-01-16T15:00:00Z",
       "event_name": "Gameweek 21",
       "is_home": false,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 211,
@@ -286,7 +286,7 @@
       "kickoff_time": "2027-04-24T14:00:00Z",
       "event_name": "Gameweek 33",
       "is_home": false,
-      "difficulty": 4
+      "difficulty": 3
     },
     {
       "id": 331,
@@ -318,7 +318,7 @@
       "kickoff_time": "2027-05-08T14:00:00Z",
       "event_name": "Gameweek 35",
       "is_home": false,
-      "difficulty": 3
+      "difficulty": 4
     },
     {
       "id": 351,
@@ -334,7 +334,7 @@
       "kickoff_time": "2027-05-15T14:00:00Z",
       "event_name": "Gameweek 36",
       "is_home": true,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 364,

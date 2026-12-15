@@ -62,7 +62,7 @@
       "kickoff_time": "2027-01-02T17:30:00Z",
       "event_name": "Gameweek 19",
       "is_home": false,
-      "difficulty": 4
+      "difficulty": 3
     },
     {
       "id": 194,
@@ -94,7 +94,7 @@
       "kickoff_time": "2027-01-16T17:30:00Z",
       "event_name": "Gameweek 21",
       "is_home": true,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 215,
@@ -110,7 +110,7 @@
       "kickoff_time": "2027-01-23T15:00:00Z",
       "event_name": "Gameweek 22",
       "is_home": false,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 221,
@@ -174,7 +174,7 @@
       "kickoff_time": "2027-02-20T15:00:00Z",
       "event_name": "Gameweek 26",
       "is_home": false,
-      "difficulty": 3
+      "difficulty": 4
     },
     {
       "id": 261,
@@ -190,7 +190,7 @@
       "kickoff_time": "2027-02-27T15:00:00Z",
       "event_name": "Gameweek 27",
       "is_home": true,
-      "difficulty": 4
+      "difficulty": 3
     },
     {
       "id": 277,
@@ -222,7 +222,7 @@
       "kickoff_time": "2027-03-13T15:00:00Z",
       "event_name": "Gameweek 29",
       "is_home": true,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 300,
@@ -238,7 +238,7 @@
       "kickoff_time": "2027-03-20T15:00:00Z",
       "event_name": "Gameweek 30",
       "is_home": false,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 301,

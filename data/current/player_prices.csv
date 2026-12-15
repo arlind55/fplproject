@@ -11,7 +11,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 26,Havertz,Arsenal,ARS,4,7.4,0,-1
 9,Hincapie,Arsenal,ARS,2,5.2,0,-3
 5,J.Timber,Arsenal,ARS,2,6.5,0,0
-31,Konsa,Arsenal,ARS,2,4.7,0,2
+31,Konsa,Arsenal,ARS,2,4.6,-1,1
 7,Lewis-Skelly,Arsenal,ARS,3,5.2,0,-3
 16,Madueke,Arsenal,ARS,3,6.2,0,-3
 18,Martinelli,Arsenal,ARS,3,6.3,0,-2
@@ -217,7 +217,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 196,Markelo,Coventry City,COV,4,5.0,0,0
 186,Mason-Clark,Coventry City,COV,3,5.2,0,-3
 656,Mfuni,Coventry City,COV,2,4.0,0,0
-104,Onyeka,Coventry City,COV,3,4.8,0,-2
+104,Onyeka,Coventry City,COV,3,4.7,-1,-3
 91,Pinnock,Coventry City,COV,2,4.5,0,0
 183,Rudoni,Coventry City,COV,3,5.1,0,1
 110,Rushworth,Coventry City,COV,1,4.4,-1,-1
@@ -257,7 +257,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 555,Matthews,Crystal Palace,CRY,1,3.9,-1,-1
 241,McNeil,Crystal Palace,CRY,3,5.2,0,-3
 207,Mingueza,Crystal Palace,CRY,2,4.2,0,-3
-204,Mitchell,Crystal Palace,CRY,2,4.3,0,-2
+204,Mitchell,Crystal Palace,CRY,2,4.2,-1,-3
 224,Nketiah,Crystal Palace,CRY,4,5.3,0,-2
 647,Osorio,Crystal Palace,CRY,3,5.4,0,-1
 202,Richards,Crystal Palace,CRY,2,4.8,0,-2
@@ -378,7 +378,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 316,Emersonn,Ipswich Town,IPS,4,5.3,0,-2
 591,Enciso,Ipswich Town,IPS,3,5.5,0,0
 315,Fatawu,Ipswich Town,IPS,3,5.4,0,-1
-640,Flemming,Ipswich Town,IPS,4,5.5,0,0
+640,Flemming,Ipswich Town,IPS,4,5.4,-1,-1
 571,Florentino,Ipswich Town,IPS,3,4.8,0,-2
 308,Furlong,Ipswich Town,IPS,2,3.9,0,-1
 306,Greaves,Ipswich Town,IPS,2,3.8,0,-2
@@ -424,7 +424,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 603,Lienou,Leeds,LEE,2,4.0,0,0
 339,Longstaff,Leeds,LEE,3,4.8,0,-2
 349,Mateo Joseph,Leeds,LEE,4,4.4,0,-1
-334,Muharemović,Leeds,LEE,2,5.3,0,3
+334,Muharemović,Leeds,LEE,2,5.4,1,4
 347,Nmecha,Leeds,LEE,4,5.2,0,-3
 336,Okafor,Leeds,LEE,3,5.7,-1,-3
 326,Perri,Leeds,LEE,1,4.5,0,0
@@ -471,7 +471,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 368,Szoboszlai,Liverpool,LIV,3,6.9,0,-1
 364,Tsimikas,Liverpool,LIV,2,4.8,0,-2
 356,Virgil,Liverpool,LIV,2,6.5,0,0
-366,Wirtz,Liverpool,LIV,3,8.0,0,5
+366,Wirtz,Liverpool,LIV,3,8.1,1,6
 352,Woodman,Liverpool,LIV,1,3.9,0,-1
 628,Allan,Man City,MCI,3,6.0,0,0
 394,Alleyne,Man City,MCI,2,5.0,0,0
@@ -574,7 +574,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 666,Thompson,Newcastle,NEW,3,4.5,0,0
 461,Touré,Newcastle,NEW,3,5.6,0,-4
 460,Willock,Newcastle,NEW,3,5.0,0,0
-464,Wissa,Newcastle,NEW,4,5.8,0,-2
+464,Wissa,Newcastle,NEW,4,5.7,-1,-3
 463,Woltemade,Newcastle,NEW,4,5.9,0,-1
 477,Abbott,Nott'm Forest,NFO,2,4.0,0,0
 473,Aina,Nott'm Forest,NFO,2,4.1,0,-4
