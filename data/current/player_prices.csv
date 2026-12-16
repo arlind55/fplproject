@@ -411,7 +411,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 327,Bijol,Leeds,LEE,2,4.9,0,-1
 330,Bogle,Leeds,LEE,2,4.9,0,4
 333,Bornauw,Leeds,LEE,2,4.5,0,0
-625,Cairns,Leeds,LEE,1,4.0,0,0
+625,Cairns,Leeds,LEE,1,3.9,-1,-1
 346,Calvert-Lewin,Leeds,LEE,4,6.4,1,4
 604,Cresswell,Leeds,LEE,3,4.4,0,-1
 598,Elvedi,Leeds,LEE,2,4.5,0,0
@@ -444,7 +444,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,cost_change_event,co
 678,Chambers,Liverpool,LIV,2,4.0,0,0
 370,Chiesa,Liverpool,LIV,3,5.3,0,-2
 382,Danns,Liverpool,LIV,4,4.5,0,0
-355,Davies,Liverpool,LIV,1,4.0,0,0
+355,Davies,Liverpool,LIV,1,3.9,-1,-1
 380,Ekitiké,Liverpool,LIV,4,7.4,0,-1
 383,Elliott,Liverpool,LIV,3,5.4,0,-1
 374,Endo,Liverpool,LIV,3,4.8,0,-2
