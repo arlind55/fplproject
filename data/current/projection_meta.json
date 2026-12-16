@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:57:56Z",
+  "generated_at": "2026-12-16T03:50:36Z",
   "gws": [
     16,
     17,
@@ -38,7 +38,7 @@
     "cost": 99.9,
     "budget": 100.0,
     "xi_value": 221.8,
-    "xi_next_gw": 67.1,
+    "xi_next_gw": 67.0,
     "extra_transfers": 0
   },
   "long_gws": [
