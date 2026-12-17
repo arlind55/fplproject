@@ -2,15 +2,15 @@ id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_capt
 109,Verbruggen,BHA,GKP,4.9,IPS (H),4.16,17.9,True,False
 4,Gabriel,ARS,DEF,8.3,MUN (H),5.15,26.53,True,False
 115,De Cuyper,BHA,DEF,5.7,IPS (H),6.02,23.61,True,False
-566,Silva,BOU,DEF,5.2,COV (H),5.28,21.4,True,False
+60,Hill,BOU,DEF,5.9,COV (H),5.34,21.65,True,False
 480,Gibbs-White,NFO,MID,8.0,EVE (H),5.62,26.85,True,False
 124,Groß,BHA,MID,6.3,IPS (H),6.31,26.73,True,False
 15,Ødegaard,ARS,MID,6.7,MUN (H),5.34,24.57,True,False
 68,Tavernier,BOU,MID,6.9,COV (H),5.63,23.57,True,False
 453,Barnes,NEW,MID,6.5,BRE (A),4.6,23.5,True,False
 411,Haaland,MCI,FWD,15.8,HUL (H),7.05,31.61,True,True
-346,Calvert-Lewin,LEE,FWD,6.4,FUL (H),4.87,23.27,True,False
-385,Trafford,LEE,GKP,5.2,FUL (H),3.76,17.99,False,False
-598,Elvedi,LEE,DEF,4.5,FUL (H),4.11,19.18,False,False
-539,O'Nien,SUN,DEF,3.9,CRY (H),3.93,17.65,False,False
-249,Barry,EVE,FWD,5.7,NFO (A),4.29,22.32,False,False
+249,Barry,EVE,FWD,5.7,NFO (A),4.29,22.32,True,False
+572,Tzolakis,HUL,GKP,4.7,MCI (A),3.21,17.18,False,False
+566,Silva,BOU,DEF,5.2,COV (H),5.28,21.4,False,False
+534,Hume,SUN,DEF,4.1,CRY (H),4.37,17.77,False,False
+271,Muniz,FUL,FWD,5.3,LEE (A),3.56,18.7,False,False
