@@ -1,16 +1,16 @@
 id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_captain
-109,Verbruggen,BHA,GKP,4.9,IPS (H),4.16,17.9,True,False
-4,Gabriel,ARS,DEF,8.3,MUN (H),5.15,26.53,True,False
-115,De Cuyper,BHA,DEF,5.7,IPS (H),6.02,23.61,True,False
-60,Hill,BOU,DEF,5.9,COV (H),5.34,21.65,True,False
-480,Gibbs-White,NFO,MID,8.0,EVE (H),5.62,26.85,True,False
-124,Groß,BHA,MID,6.3,IPS (H),6.31,26.73,True,False
-15,Ødegaard,ARS,MID,6.7,MUN (H),5.34,24.57,True,False
-68,Tavernier,BOU,MID,6.9,COV (H),5.63,23.57,True,False
-453,Barnes,NEW,MID,6.5,BRE (A),4.6,23.5,True,False
-411,Haaland,MCI,FWD,15.8,HUL (H),7.05,31.61,True,True
-249,Barry,EVE,FWD,5.7,NFO (A),4.29,22.32,True,False
-572,Tzolakis,HUL,GKP,4.7,MCI (A),3.21,17.18,False,False
-566,Silva,BOU,DEF,5.2,COV (H),5.28,21.4,False,False
-534,Hume,SUN,DEF,4.1,CRY (H),4.37,17.77,False,False
-271,Muniz,FUL,FWD,5.3,LEE (A),3.56,18.7,False,False
+109,Verbruggen,BHA,GKP,4.9,IPS (H),4.16,17.89,True,False
+4,Gabriel,ARS,DEF,8.3,MUN (H),5.33,26.7,True,False
+115,De Cuyper,BHA,DEF,5.7,IPS (H),6.0,23.58,True,False
+60,Hill,BOU,DEF,5.9,COV (H),5.41,21.72,True,False
+124,Groß,BHA,MID,6.3,IPS (H),6.28,26.7,True,False
+480,Gibbs-White,NFO,MID,8.0,EVE (H),5.22,26.45,True,False
+15,Ødegaard,ARS,MID,6.7,MUN (H),5.33,24.56,True,False
+68,Tavernier,BOU,MID,6.9,COV (H),5.45,23.39,True,False
+453,Barnes,NEW,MID,6.5,BRE (A),4.56,23.46,True,False
+411,Haaland,MCI,FWD,15.8,HUL (H),7.96,32.51,True,True
+249,Barry,EVE,FWD,5.7,NFO (A),4.12,22.15,True,False
+572,Tzolakis,HUL,GKP,4.7,MCI (A),3.15,17.11,False,False
+566,Silva,BOU,DEF,5.2,COV (H),5.33,21.45,False,False
+539,O'Nien,SUN,DEF,3.9,CRY (H),3.91,17.64,False,False
+271,Muniz,FUL,FWD,5.3,LEE (A),3.46,18.6,False,False
