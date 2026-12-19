@@ -4,14 +4,14 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 480,Gibbs-White,18,NFO,MID,8.0,15.8,a,1.0,0.97,5.29,4.87,5.75,5.57,4.4,5.43,4.88,5.73,5.07,6.03,53.03,
 4,Gabriel,1,ARS,DEF,8.3,30.2,a,1.0,0.99,5.02,5.01,6.34,5.2,5.45,5.56,4.05,4.9,5.69,5.66,52.88,
 124,Groß,5,BHA,MID,6.4,49.6,a,1.0,0.98,5.03,4.38,5.94,5.37,5.01,4.9,4.85,5.53,5.23,4.88,51.11,
-346,Calvert-Lewin,13,LEE,FWD,6.4,26.6,a,1.0,0.98,4.77,4.71,5.44,4.82,4.2,5.37,5.26,5.31,4.83,5.36,50.08,
+346,Calvert-Lewin,13,LEE,FWD,6.4,26.8,a,1.0,0.98,4.77,4.71,5.44,4.82,4.2,5.37,5.26,5.31,4.83,5.36,50.08,
 68,Tavernier,3,BOU,MID,6.9,37.5,a,1.0,0.93,4.11,5.06,5.07,4.17,5.84,4.5,5.28,4.1,4.52,5.73,48.39,
-379,Isak,14,LIV,FWD,9.3,24.6,a,1.0,0.93,4.43,4.48,5.52,4.51,5.66,4.88,5.06,3.76,4.91,4.94,48.16,
+379,Isak,14,LIV,FWD,9.3,24.4,a,1.0,0.93,4.43,4.48,5.52,4.51,5.66,4.88,5.06,3.76,4.91,4.94,48.16,
 366,Wirtz,14,LIV,MID,8.1,37.0,a,1.0,0.96,4.49,4.41,5.54,4.5,5.58,4.75,5.06,3.72,4.91,5.02,48.0,
 154,Palmer,6,CHE,MID,9.5,16.9,a,1.0,0.99,4.81,4.94,4.86,4.84,4.94,3.91,4.83,4.65,4.33,5.6,47.72,
-453,Barnes,17,NEW,MID,6.5,23.4,a,1.0,0.94,4.63,5.15,4.58,4.96,5.4,3.8,4.71,4.68,5.18,4.14,47.22,
-15,Ødegaard,1,ARS,MID,6.7,19.4,a,1.0,0.93,4.9,4.38,5.43,4.89,4.29,4.73,3.82,4.4,4.78,4.88,46.51,
-106,Thiago,4,BRE,FWD,7.8,8.0,a,1.0,0.96,4.78,4.66,5.41,3.51,4.32,4.28,5.25,4.2,4.77,5.27,46.44,
+453,Barnes,17,NEW,MID,6.5,23.5,a,1.0,0.94,4.63,5.15,4.58,4.96,5.4,3.8,4.71,4.68,5.18,4.14,47.22,
+15,Ødegaard,1,ARS,MID,6.7,19.5,a,1.0,0.93,4.9,4.38,5.43,4.89,4.29,4.73,3.82,4.4,4.78,4.88,46.51,
+106,Thiago,4,BRE,FWD,7.8,8.1,a,1.0,0.96,4.78,4.66,5.41,3.51,4.32,4.28,5.25,4.2,4.77,5.27,46.44,
 12,Saka,1,ARS,MID,9.4,4.6,i,0.0,0.96,0.0,4.5,5.67,5.09,4.38,5.08,4.29,5.22,5.86,6.12,46.21,Thigh injury - Expected back 27 Dec
 368,Szoboszlai,14,LIV,MID,6.9,17.1,a,1.0,0.98,4.29,4.21,5.21,4.29,5.24,4.5,4.79,3.61,4.66,4.76,45.56,
 249,Barry,9,EVE,FWD,5.7,11.4,a,1.0,0.91,4.86,4.35,3.86,4.82,4.73,5.04,4.05,4.78,4.28,4.33,45.11,
@@ -21,23 +21,23 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 566,Silva,3,BOU,DEF,5.2,7.4,a,1.0,0.95,4.13,4.38,4.58,3.64,5.66,4.0,4.97,3.79,3.95,5.06,44.15,
 367,Gakpo,14,LIV,MID,7.0,4.8,a,1.0,0.92,4.14,4.06,5.07,4.14,5.1,4.35,4.64,3.45,4.51,4.61,44.08,
 166,N.Jackson,2,AVL,FWD,7.1,31.2,a,1.0,0.9,4.02,4.23,4.01,4.09,4.98,4.17,5.14,4.07,4.48,3.64,42.82,
-334,Muharemović,13,LEE,DEF,5.4,14.5,a,1.0,0.96,3.84,4.58,4.69,3.91,4.11,4.38,4.62,4.13,4.18,4.36,42.8,
+334,Muharemović,13,LEE,DEF,5.4,14.6,a,1.0,0.96,3.84,4.58,4.69,3.91,4.11,4.38,4.62,4.13,4.18,4.36,42.8,
 223,Mateta,8,CRY,FWD,6.4,3.7,a,1.0,0.88,3.72,4.52,4.24,4.57,3.83,3.99,4.03,5.07,4.77,4.04,42.76,
-60,Hill,3,BOU,DEF,5.9,13.0,a,1.0,0.99,4.03,4.13,4.35,3.5,5.38,3.83,4.73,3.67,3.77,4.74,42.14,
+60,Hill,3,BOU,DEF,5.9,13.1,a,1.0,0.99,4.03,4.13,4.35,3.5,5.38,3.83,4.73,3.67,3.77,4.74,42.14,
 236,Dewsbury-Hall,9,EVE,MID,6.7,6.9,a,1.0,0.98,4.52,4.06,3.7,4.44,4.42,4.58,3.81,4.46,4.06,4.08,42.13,
 183,Rudoni,7,COV,MID,5.1,4.4,a,1.0,0.92,4.39,4.54,3.72,4.46,4.48,4.0,3.97,4.38,4.12,4.06,42.12,
-79,Evanilson,3,BOU,FWD,6.8,32.9,a,1.0,0.98,3.54,4.37,4.35,3.66,4.89,3.92,4.49,3.58,3.94,4.88,41.62,
+79,Evanilson,3,BOU,FWD,6.8,32.8,a,1.0,0.98,3.54,4.37,4.35,3.66,4.89,3.92,4.49,3.58,3.94,4.88,41.62,
 16,Madueke,1,ARS,MID,6.2,0.8,a,1.0,0.94,4.16,3.9,4.76,4.3,3.85,4.2,3.44,3.93,4.26,4.34,41.15,
 165,João Pedro,6,CHE,FWD,7.5,22.6,d,0.75,0.85,3.24,3.88,4.1,4.28,4.37,3.54,4.36,4.3,3.92,4.99,40.97,Thigh injury - 75% chance of playing
 53,Manzambi,2,AVL,MID,6.2,8.2,a,1.0,0.93,3.84,3.99,3.77,3.89,4.61,3.95,4.87,3.88,4.2,3.48,40.48,
 156,Neto,6,CHE,MID,6.5,5.1,a,1.0,0.92,4.07,4.17,4.1,4.07,4.16,3.39,4.07,3.93,3.7,4.67,40.33,
 155,Enzo,15,MCI,MID,6.8,4.1,a,1.0,0.96,4.05,4.12,4.09,3.69,4.48,3.74,3.76,4.18,3.71,4.51,40.32,
-362,Jacquet,14,LIV,DEF,5.2,8.2,a,1.0,0.95,4.19,3.46,4.73,3.81,4.3,3.31,4.3,3.02,4.22,4.68,40.03,
+362,Jacquet,14,LIV,DEF,5.2,8.3,a,1.0,0.95,4.19,3.46,4.73,3.81,4.3,3.31,4.3,3.02,4.22,4.68,40.03,
 45,McGinn,2,AVL,MID,5.4,3.5,a,1.0,0.92,3.77,3.92,3.68,3.82,4.53,3.88,4.83,3.81,4.12,3.4,39.77,
 542,E.Le Fée,20,SUN,MID,5.6,1.7,d,0.5,0.96,2.1,3.3,4.07,4.03,3.99,5.01,3.76,4.55,4.18,4.67,39.66,Knee injury - 50% chance of playing
 13,Rice,1,ARS,MID,7.4,11.7,a,1.0,0.81,3.99,3.79,4.48,4.11,3.76,4.03,3.42,3.81,4.08,4.14,39.6,
 481,Anderson,15,MCI,MID,6.2,3.6,a,1.0,0.97,3.93,3.98,4.0,3.71,4.19,3.73,3.76,4.01,3.75,4.23,39.29,
-95,O.Dango,4,BRE,MID,6.3,3.0,a,1.0,0.96,4.05,3.95,4.46,3.07,3.68,3.66,4.3,3.57,3.97,4.43,39.14,
+95,O.Dango,4,BRE,MID,6.3,3.1,a,1.0,0.96,4.05,3.95,4.46,3.07,3.68,3.66,4.3,3.57,3.97,4.43,39.14,
 239,Garner,9,EVE,MID,6.0,0.2,a,1.0,0.98,4.11,3.79,3.59,4.03,4.04,4.1,3.64,4.06,3.82,3.83,39.01,
 452,Bruno G.,1,ARS,MID,6.7,1.8,a,1.0,0.94,3.92,3.72,4.42,4.03,3.69,3.96,3.34,3.74,4.01,4.07,38.9,
 127,Gomez,5,BHA,MID,5.0,4.7,a,1.0,0.94,3.83,3.46,4.34,4.01,3.78,3.73,3.72,4.17,3.91,3.77,38.71,
@@ -80,7 +80,7 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 210,Wharton,8,CRY,MID,5.3,0.5,a,1.0,0.93,3.08,3.41,3.26,3.46,3.09,3.27,3.28,3.75,3.52,3.17,33.3,
 445,Thiaw,17,NEW,DEF,4.9,2.2,a,1.0,0.97,3.22,3.76,3.17,3.03,4.06,2.65,3.42,3.48,3.72,2.7,33.2,
 238,Grealish,9,EVE,MID,6.5,0.3,a,1.0,0.87,3.5,3.16,2.92,3.44,3.43,3.53,2.98,3.46,3.17,3.19,32.78,
-512,Kudus,19,TOT,MID,6.5,1.4,a,1.0,0.85,3.42,3.24,2.92,3.27,3.2,3.46,3.55,3.55,3.19,2.96,32.77,
+512,Kudus,19,TOT,MID,6.5,1.3,a,1.0,0.85,3.42,3.24,2.92,3.27,3.2,3.46,3.55,3.55,3.19,2.96,32.77,
 201,Muñoz,18,NFO,DEF,5.2,3.7,a,1.0,0.97,2.82,3.16,3.82,4.16,2.44,3.24,2.92,3.43,3.24,3.41,32.65,
 98,Janelt,4,BRE,MID,5.0,1.4,a,1.0,0.91,3.35,3.3,3.5,2.85,3.14,3.14,3.39,3.08,3.26,3.53,32.53,
 85,Van den Berg,4,BRE,DEF,4.9,0.4,a,1.0,0.97,3.68,3.55,3.63,2.33,3.04,3.1,3.17,2.84,3.09,4.08,32.5,
@@ -96,7 +96,7 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 261,Iwobi,10,FUL,MID,5.4,1.0,a,1.0,0.84,3.25,2.97,3.14,3.21,3.17,3.46,3.11,3.18,3.45,2.75,31.69,
 112,Van Hecke,19,TOT,DEF,5.2,20.6,a,1.0,0.76,3.2,3.14,2.55,3.21,3.26,3.23,3.66,3.68,2.98,2.7,31.61,
 237,Ndiaye,15,MCI,MID,5.6,4.4,a,1.0,0.75,3.17,3.22,3.2,2.92,3.47,2.95,2.97,3.26,2.93,3.49,31.56,
-565,M.Sangaré,4,BRE,MID,5.2,4.6,a,1.0,0.9,3.24,3.19,3.38,2.77,3.05,3.04,3.29,2.99,3.16,3.41,31.53,
+565,M.Sangaré,4,BRE,MID,5.2,4.5,a,1.0,0.9,3.24,3.19,3.38,2.77,3.05,3.04,3.29,2.99,3.16,3.41,31.53,
 350,A.Becker,14,LIV,GKP,5.5,4.9,a,1.0,0.94,3.3,2.83,3.56,3.03,3.22,2.71,3.29,2.67,3.26,3.6,31.46,
 529,Roefs,20,SUN,GKP,4.8,2.2,a,1.0,0.96,3.01,2.72,3.63,2.94,2.84,3.58,3.03,3.08,3.3,3.3,31.44,
 214,Kamada,8,CRY,MID,5.0,0.4,a,1.0,0.94,2.91,3.21,3.07,3.25,2.92,3.09,3.1,3.53,3.31,2.99,31.4,
@@ -223,7 +223,7 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 93,Schuster,4,BRE,DEF,4.3,0.3,i,0.0,0.85,0.0,1.03,1.81,1.57,2.28,2.53,2.79,2.6,2.89,3.72,21.21,Ankle injury - Unknown return date
 25,Gyökeres,1,ARS,FWD,6.9,2.8,a,1.0,0.17,2.24,2.02,2.39,2.23,1.96,2.14,1.83,2.03,2.15,2.2,21.18,
 643,Chilwell,8,CRY,DEF,4.3,0.2,a,1.0,0.76,1.86,2.07,1.8,2.26,1.65,2.41,2.4,2.85,2.2,1.68,21.17,
-129,Ayari,5,BHA,MID,5.3,1.7,a,1.0,0.36,2.1,1.94,2.31,2.18,2.08,2.06,2.05,2.23,2.13,2.07,21.16,
+129,Ayari,5,BHA,MID,5.3,1.6,a,1.0,0.36,2.1,1.94,2.31,2.18,2.08,2.06,2.05,2.23,2.13,2.07,21.16,
 257,Bassey,10,FUL,DEF,4.5,1.0,a,1.0,0.76,2.16,2.01,2.01,2.56,2.18,2.33,1.79,2.01,2.38,1.66,21.1,
 108,Wilson,4,BRE,FWD,5.3,0.2,i,0.0,0.69,0.0,0.94,1.82,1.62,2.23,2.42,3.06,2.63,3.01,3.34,21.07,Hamstring injury - Unknown return date
 592,Ouattara,12,IPS,DEF,4.0,1.0,a,1.0,0.91,2.15,2.23,1.42,2.89,1.59,2.86,1.79,2.45,1.83,1.8,21.02,
@@ -253,7 +253,7 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 5,J.Timber,1,ARS,DEF,6.5,1.6,a,1.0,0.38,1.68,1.65,2.12,1.75,1.78,1.85,1.32,1.62,1.89,1.89,17.55,
 415,Dorgu,16,MUN,MID,5.7,0.3,a,1.0,0.22,1.81,1.84,1.61,1.82,1.69,1.74,1.73,1.82,1.72,1.69,17.47,
 551,N.Angulo,20,SUN,MID,4.9,0.1,a,1.0,0.49,1.7,1.73,1.82,1.72,1.67,1.91,1.61,1.78,1.71,1.81,17.44,
-31,Konsa,1,ARS,DEF,4.6,17.1,a,1.0,0.4,1.62,1.65,2.06,1.68,1.82,1.82,1.33,1.6,1.87,1.85,17.29,
+31,Konsa,1,ARS,DEF,4.6,17.0,a,1.0,0.4,1.62,1.65,2.06,1.68,1.82,1.82,1.33,1.6,1.87,1.85,17.29,
 32,Cash,2,AVL,DEF,4.3,2.9,a,1.0,0.43,1.75,1.67,1.46,1.71,1.76,1.72,2.22,1.72,1.7,1.52,17.23,
 432,Mainoo,16,MUN,MID,5.5,1.0,a,1.0,0.29,1.76,1.78,1.63,1.77,1.68,1.72,1.7,1.77,1.7,1.68,17.2,
 421,Heaven,16,MUN,DEF,4.2,0.2,a,1.0,0.51,1.83,1.98,1.45,1.95,1.56,1.67,1.52,1.81,1.69,1.59,17.05,
@@ -276,7 +276,7 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 269,Sessegnon,10,FUL,DEF,4.3,0.2,i,0.0,0.88,0.0,0.66,1.14,1.78,1.82,2.17,1.8,2.07,2.49,1.75,15.69,Thigh injury - Unknown return date
 655,Gboho,7,COV,MID,5.5,0.0,a,1.0,0.23,1.6,1.63,1.47,1.61,1.62,1.52,1.51,1.59,1.54,1.53,15.62,
 102,Yarmoliuk,4,BRE,MID,4.6,0.3,a,1.0,0.3,1.56,1.54,1.63,1.37,1.48,1.48,1.59,1.46,1.54,1.63,15.27,
-387,O'Reilly,15,MCI,DEF,6.2,7.5,a,1.0,0.21,1.52,1.55,1.63,1.39,1.65,1.36,1.42,1.56,1.47,1.7,15.26,
+387,O'Reilly,15,MCI,DEF,6.2,7.4,a,1.0,0.21,1.52,1.55,1.63,1.39,1.65,1.36,1.42,1.56,1.47,1.7,15.26,
 576,Stroud,11,HUL,MID,4.9,0.1,i,0.0,0.9,0.0,0.67,1.14,1.45,1.63,1.97,2.16,1.95,2.23,2.05,15.25,Calf injury - Unknown return date
 206,Chadi Riad,8,CRY,DEF,4.3,0.0,i,0.0,0.87,0.0,0.64,0.94,1.52,1.29,2.1,2.21,2.7,2.11,1.65,15.17,Knee injury - Unknown return date
 516,Bentancur,19,TOT,MID,5.4,0.1,a,1.0,0.42,1.54,1.5,1.41,1.51,1.5,1.54,1.59,1.59,1.48,1.42,15.08,
@@ -291,6 +291,7 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 588,Khalaili,8,CRY,DEF,4.9,0.2,a,1.0,0.2,1.32,1.46,1.35,1.53,1.26,1.52,1.52,1.76,1.53,1.29,14.54,
 371,Gravenberch,14,LIV,MID,5.8,0.7,i,0.0,0.66,0.0,0.61,1.19,1.36,1.76,1.74,1.95,1.71,2.05,2.14,14.52,Foot injury - Unknown return date
 144,Gusto,6,CHE,DEF,4.7,0.7,a,1.0,0.2,1.49,1.53,1.5,1.4,1.52,1.27,1.45,1.29,1.37,1.67,14.49,
+593,Dedić,17,NEW,DEF,4.3,0.7,d,0.75,0.36,1.1,1.45,1.36,1.35,1.73,1.28,1.54,1.57,1.64,1.29,14.31,Hamstring injury - 75% chance of playing
 347,Nmecha,13,LEE,FWD,5.2,0.3,a,1.0,0.04,1.37,1.36,1.46,1.37,1.29,1.45,1.43,1.44,1.37,1.44,13.98,
 569,Gonzalo,10,FUL,FWD,5.6,2.1,a,1.0,0.07,1.41,1.3,1.38,1.37,1.38,1.51,1.38,1.4,1.5,1.23,13.86,
 74,Brooks,3,BOU,MID,4.9,0.0,a,1.0,0.02,1.24,1.41,1.41,1.27,1.51,1.32,1.43,1.25,1.32,1.51,13.68,
@@ -411,7 +412,6 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 644,Timber,8,CRY,MID,4.9,0.0,i,0.0,0.07,0.0,0.0,0.54,0.56,0.52,0.56,0.59,0.67,0.67,0.64,4.76,Ankle injury - Expected back 2 Jan
 478,Netz,18,NFO,DEF,4.4,0.0,a,1.0,0.04,0.44,0.46,0.49,0.51,0.42,0.46,0.45,0.47,0.46,0.47,4.63,
 291,Matazo,11,HUL,MID,4.5,0.0,i,0.0,0.17,0.0,0.2,0.34,0.43,0.48,0.6,0.67,0.58,0.68,0.61,4.59,Knee injury - Unknown return date
-593,Dedić,17,NEW,DEF,4.3,0.7,a,1.0,0.11,0.44,0.5,0.43,0.41,0.53,0.38,0.46,0.47,0.49,0.38,4.5,
 89,Henry,4,BRE,DEF,4.3,0.1,i,0.0,0.02,0.0,0.2,0.34,0.39,0.48,0.53,0.57,0.57,0.6,0.65,4.34,Hip injury - Unknown return date
 72,Gannon-Doak,3,BOU,MID,4.7,0.0,a,1.0,0.01,0.4,0.43,0.43,0.4,0.45,0.41,0.43,0.4,0.41,0.45,4.21,
 329,Rodon,13,LEE,DEF,4.2,0.4,a,1.0,0.12,0.37,0.45,0.45,0.38,0.4,0.42,0.45,0.4,0.41,0.42,4.15,
@@ -496,8 +496,8 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 374,Endo,14,LIV,MID,4.8,0.1,i,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.19,0.16,0.2,0.21,0.76,Muscular injury - Expected back 30 Jan
 446,Schär,17,NEW,DEF,4.8,0.2,a,1.0,0.02,0.07,0.08,0.07,0.07,0.09,0.06,0.08,0.08,0.08,0.06,0.76,
 278,Hughes,11,HUL,DEF,3.9,0.1,a,1.0,0.02,0.07,0.08,0.08,0.07,0.07,0.09,0.09,0.06,0.09,0.06,0.75,
-659,Miley,17,NEW,MID,4.5,0.1,a,1.0,0.02,0.07,0.08,0.07,0.08,0.08,0.07,0.07,0.07,0.08,0.07,0.75,
 666,Thompson,17,NEW,MID,4.5,0.0,a,1.0,0.02,0.07,0.08,0.07,0.08,0.08,0.07,0.07,0.07,0.08,0.07,0.75,
+659,Miley,17,NEW,MID,4.5,0.1,a,1.0,0.02,0.07,0.08,0.07,0.08,0.08,0.07,0.07,0.07,0.08,0.07,0.75,
 665,Mills,17,NEW,MID,4.5,0.0,a,1.0,0.02,0.07,0.08,0.07,0.08,0.08,0.07,0.07,0.07,0.08,0.07,0.75,
 3,Meslier,1,ARS,GKP,4.9,0.0,a,1.0,0.02,0.07,0.07,0.08,0.07,0.07,0.07,0.06,0.07,0.07,0.07,0.71,
 294,Zambrano,11,HUL,MID,4.4,0.1,a,1.0,0.02,0.07,0.07,0.07,0.07,0.07,0.07,0.08,0.07,0.07,0.07,0.7,
@@ -575,109 +575,109 @@ id,web_name,team,team_short_name,pos,price,selected_by_percent,status,avail_next
 58,Forster,3,BOU,GKP,3.9,2.9,a,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.04,
 555,Matthews,8,CRY,GKP,3.9,1.4,a,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.03,
 111,Steele,5,BHA,GKP,3.8,3.0,a,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,
-168,Marc Guiu,6,CHE,FWD,5.0,0.1,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined RB Leipzig permanently
-394,Alleyne,15,MCI,DEF,5.0,0.0,u,0.0,0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Burnley on loan for the rest of the season
-537,Seelt,20,SUN,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Swansea City on loan for the rest of the season
-275,Cartwright,11,HUL,GKP,4.0,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Grimsby Town on loan for the rest of the season
-276,Lo-Tutala,11,HUL,GKP,4.0,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Colchester United on loan for the rest of the season
+299,Burstow,11,HUL,FWD,4.5,0.0,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
+296,Akintola,11,HUL,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Omonoia FC permanently
+293,Kamara,11,HUL,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Portsmouth permanently
 283,Jacob,11,HUL,DEF,4.0,0.0,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Newport County on loan until January
 281,Drameh,11,HUL,DEF,4.0,0.0,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Genoa permanently
+276,Lo-Tutala,11,HUL,GKP,4.0,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Colchester United on loan for the rest of the season
 287,Millar,11,HUL,MID,5.0,0.0,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Birmingham on loan for the rest of the season
-293,Kamara,11,HUL,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Portsmouth permanently
-296,Akintola,11,HUL,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Omonoia FC permanently
 298,Destan,11,HUL,FWD,4.5,0.1,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Konyaspor permanently
-530,Patterson,20,SUN,GKP,4.0,0.1,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Wrexham permanently
-540,Masuaku,20,SUN,DEF,4.0,0.1,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Konyaspor permanently
-163,D.Essugo,6,CHE,MID,4.5,0.1,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined RC Strasbourg on loan for the rest of the season
-150,M.Sarr,6,CHE,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Real Sociedad on loan for the rest of the season
-143,Chalobah,6,CHE,DEF,5.5,0.1,u,0.0,0.47,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Como permanently
-146,B.Badiashile,6,CHE,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Napoli on loan for the rest of the season
-141,Jörgensen,6,CHE,GKP,5.0,0.0,u,0.0,0.33,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined RC Strasbourg on loan for the rest of the season
-140,Sánchez,6,CHE,GKP,4.9,0.5,u,0.0,0.95,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Como on loan for the rest of the season
-507,Phillips,19,TOT,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Middlesbrough permanently
-511,Souza,19,TOT,DEF,4.0,0.1,u,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Porto on loan for the rest of the season
-39,Nedeljkovic,2,AVL,DEF,4.0,0.1,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Rangers on loan for the rest of the season
-160,Garnacho,2,AVL,MID,5.6,0.2,n,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Ineligible to face parent club - Expected back 21 Dec
-607,Lynch,2,AVL,MID,4.5,0.0,u,0.0,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Oxford United on loan until January
-494,Vicario,19,TOT,GKP,4.5,0.1,u,0.0,0.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Juventus on loan for the rest of the season
-500,Romero,19,TOT,DEF,5.0,0.1,u,0.0,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Atletico Madrid permanently
-505,Spence,19,TOT,DEF,4.5,0.2,u,0.0,0.39,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Internazionale permanently
-38,A.García,2,AVL,DEF,4.0,0.9,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Getafe on loan for the rest of the season
-299,Burstow,11,HUL,FWD,4.5,0.0,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
-44,Bailey,2,AVL,MID,5.4,0.0,u,0.0,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Olympiakos permanently
-55,Watkins,2,AVL,FWD,7.8,2.1,u,0.0,0.78,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Al Hilal permanently
-49,Iling Jr,2,AVL,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Bolton Wanderers on loan for the rest of the season
 538,Hjelde,20,SUN,DEF,4.0,0.0,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined KV Mechelen on loan for the rest of the season
-546,Adingra,20,SUN,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Ajax on loan for the rest of the season
+275,Cartwright,11,HUL,GKP,4.0,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Grimsby Town on loan for the rest of the season
+537,Seelt,20,SUN,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Swansea City on loan for the rest of the season
+505,Spence,19,TOT,DEF,4.5,0.2,u,0.0,0.39,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Internazionale permanently
+500,Romero,19,TOT,DEF,5.0,0.1,u,0.0,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Atletico Madrid permanently
+518,P.M.Sarr,19,TOT,MID,4.9,0.0,u,0.0,0.28,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Juventus on loan for the rest of the season
+507,Phillips,19,TOT,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Middlesbrough permanently
+413,Bayindir,16,MUN,GKP,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Celta Vigo on loan for the rest of the season
 118,Igor,5,BHA,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Burnley permanently
-624,Cozier-Duberry,5,BHA,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Middlesbrough on loan for the rest of the season
-133,Watson,5,BHA,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Leicester City on loan for the rest of the season
 128,Buonanotte,5,BHA,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Elche on loan for the rest of the season
+511,Souza,19,TOT,DEF,4.0,0.1,u,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Porto on loan for the rest of the season
 132,Howell,5,BHA,MID,4.5,0.0,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Leicester City on loan for the rest of the season
-407,Echeverri,15,MCI,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Benfica on loan for the rest of the season
-410,Monga,15,MCI,MID,4.9,0.0,u,0.0,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Swansea City on loan for the rest of the season
-174,Kitching,7,COV,DEF,4.0,0.2,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield United on loan for the rest of the season
-409,Mukasa,15,MCI,MID,4.5,0.1,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined West Ham on loan for the rest of the seaon.
-353,Pecsi,14,LIV,GKP,4.0,0.0,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined TSV Hartberg on loan for the rest of the season
-216,Esse,8,CRY,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Millwall on loan for the rest of the season
-219,J.Rak-Sakyi,8,CRY,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined  Kasimpasa on loan for the rest of the seaon.
-217,M.França,8,CRY,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Alverca on loan for the rest of the season
+133,Watson,5,BHA,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Leicester City on loan for the rest of the season
+425,Fredricson,16,MUN,DEF,4.0,0.0,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Lausanne-Sport permanently
+624,Cozier-Duberry,5,BHA,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Middlesbrough on loan for the rest of the season
 436,Collyer,16,MUN,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined West Brom permanently
 441,Obi,16,MUN,FWD,4.5,0.6,u,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Willem II on loan for the rest of the season
-205,Sosa,8,CRY,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Cologne on loan for the rest of the season
-425,Fredricson,16,MUN,DEF,4.0,0.0,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Lausanne-Sport permanently
-215,Devenny,8,CRY,MID,5.0,0.0,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Stoke City permanently
-341,Gnonto,13,LEE,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined ACF Fiorentina on loan for the rest of the season
-342,Harrison,13,LEE,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined New England Revolution permanently
-348,Piroe,13,LEE,FWD,5.0,0.0,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined West Ham United on loan for the rest of the season
-220,Cardines,8,CRY,DEF,4.5,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Bristol City on loan for the rest of the season
-408,Phillips,15,MCI,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield United on loan for the rest of the season
+141,Jörgensen,6,CHE,GKP,5.0,0.0,u,0.0,0.33,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined RC Strasbourg on loan for the rest of the season
+143,Chalobah,6,CHE,DEF,5.5,0.1,u,0.0,0.47,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Como permanently
+146,B.Badiashile,6,CHE,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Napoli on loan for the rest of the season
+150,M.Sarr,6,CHE,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Real Sociedad on loan for the rest of the season
+163,D.Essugo,6,CHE,MID,4.5,0.1,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined RC Strasbourg on loan for the rest of the season
+168,Marc Guiu,6,CHE,FWD,5.0,0.1,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined RB Leipzig permanently
+394,Alleyne,15,MCI,DEF,5.0,0.0,u,0.0,0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Burnley on loan for the rest of the season
 402,Rodrigo,15,MCI,MID,6.5,0.0,u,0.0,0.48,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Barcelona permanently
 404,Reijnders,15,MCI,MID,6.0,0.0,u,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Al Qadsiah permanently
+407,Echeverri,15,MCI,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Benfica on loan for the rest of the season
+49,Iling Jr,2,AVL,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Bolton Wanderers on loan for the rest of the season
+248,Beto,9,EVE,FWD,5.4,0.4,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Fiorentina permanently
+160,Garnacho,2,AVL,MID,5.6,0.2,n,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Ineligible to face parent club - Expected back 21 Dec
+55,Watkins,2,AVL,FWD,7.8,2.1,u,0.0,0.78,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Al Hilal permanently
+607,Lynch,2,AVL,MID,4.5,0.0,u,0.0,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Oxford United on loan until January
+494,Vicario,19,TOT,GKP,4.5,0.1,u,0.0,0.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Juventus on loan for the rest of the season
+540,Masuaku,20,SUN,DEF,4.0,0.1,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Konyaspor permanently
+546,Adingra,20,SUN,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Ajax on loan for the rest of the season
 196,Markelo,7,COV,FWD,5.0,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Shabab Al-Ahli Dubai permanently
 192,Andrews,7,COV,MID,4.5,0.2,u,0.0,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Oxford United on loan for the rest of the season
 191,Borges Rodrigues,7,COV,MID,4.5,0.0,u,0.0,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Burton Albion on loan for the rest of the season
 181,Brau,7,COV,DEF,4.0,0.0,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Academico de Viseu on loan for the rest of the season
-171,Dovin,7,COV,GKP,4.0,0.6,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not included in squad.
-376,Bajcetic,14,LIV,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Celta Vigo permanently
-197,Bassette,7,COV,FWD,4.5,0.0,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined KVC Westerlo on loan for the rest of the season
-365,Ramsay,14,LIV,DEF,4.0,0.1,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined St Mirren on loan for the rest of the season
-413,Bayindir,16,MUN,GKP,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Celta Vigo on loan for the rest of the season
+174,Kitching,7,COV,DEF,4.0,0.2,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield United on loan for the rest of the season
+410,Monga,15,MCI,MID,4.9,0.0,u,0.0,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Swansea City on loan for the rest of the season
+409,Mukasa,15,MCI,MID,4.5,0.1,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined West Ham on loan for the rest of the seaon.
+408,Phillips,15,MCI,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield United on loan for the rest of the season
+140,Sánchez,6,CHE,GKP,4.9,0.5,u,0.0,0.95,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Como on loan for the rest of the season
 383,Elliott,14,LIV,MID,5.4,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Valencia on loan for the rest of the season
+463,Woltemade,17,NEW,FWD,5.9,0.4,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Juventus on loan for the rest of the season
+451,A.Murphy,17,NEW,DEF,4.0,0.0,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Kaiserslautern on loan for the rest of the season
+466,Neave,17,NEW,FWD,4.5,0.3,u,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Wolves on loan for the rest of the season
 373,C.Jones,14,LIV,MID,5.5,0.0,u,0.0,0.58,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Internazionale permanently
-322,Al-Hamadi,12,IPS,FWD,5.0,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
+197,Bassette,7,COV,FWD,4.5,0.0,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined KVC Westerlo on loan for the rest of the season
+376,Bajcetic,14,LIV,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Celta Vigo permanently
+215,Devenny,8,CRY,MID,5.0,0.0,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Stoke City permanently
+59,Dennis,3,BOU,GKP,4.0,0.1,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined MK Dons permanently
+609,Shahar,17,NEW,DEF,4.0,0.1,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined Arouca on loan for the rest of the seaon.
+216,Esse,8,CRY,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Millwall on loan for the rest of the season
+220,Cardines,8,CRY,DEF,4.5,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Bristol City on loan for the rest of the season
+341,Gnonto,13,LEE,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined ACF Fiorentina on loan for the rest of the season
+219,J.Rak-Sakyi,8,CRY,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined  Kasimpasa on loan for the rest of the seaon.
+217,M.França,8,CRY,MID,4.9,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Alverca on loan for the rest of the season
+348,Piroe,13,LEE,FWD,5.0,0.0,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined West Ham United on loan for the rest of the season
+342,Harrison,13,LEE,MID,5.0,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined New England Revolution permanently
+353,Pecsi,14,LIV,GKP,4.0,0.0,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined TSV Hartberg on loan for the rest of the season
+171,Dovin,7,COV,GKP,4.0,0.6,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not included in squad.
 234,Patterson,9,EVE,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Torino permanently
-319,Szmodics,12,IPS,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Derby County on loan for the rest of the season
-317,Hirst,12,IPS,FWD,5.0,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Stoke City permanently
 235,Aznou,9,EVE,DEF,4.0,0.1,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Malaga on loan for the rest of the season
-610,De Fougerolles,10,FUL,DEF,4.0,0.1,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.
-252,McNally,10,FUL,GKP,4.0,0.1,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined York City on loan for the rest of the season
-248,Beto,9,EVE,FWD,5.4,0.4,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Fiorentina permanently
-326,Perri,13,LEE,GKP,4.5,0.2,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Torino on loan for the rest of the season
+317,Hirst,12,IPS,FWD,5.0,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Stoke City permanently
+365,Ramsay,14,LIV,DEF,4.0,0.1,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined St Mirren on loan for the rest of the season
+319,Szmodics,12,IPS,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Derby County on loan for the rest of the season
+322,Al-Hamadi,12,IPS,FWD,5.0,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
 602,Humphreys,12,IPS,MID,4.5,0.0,u,0.0,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Huddersfield Town on loan for the rest of the season
 554,Van Oevelen,12,IPS,GKP,4.5,0.0,u,0.0,0.36,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Valencia on loan for the rest of the season
 333,Bornauw,13,LEE,DEF,4.5,0.0,u,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Hamburg SV on loan for the rest of the season
-466,Neave,17,NEW,FWD,4.5,0.3,u,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Wolves on loan for the rest of the season
-609,Shahar,17,NEW,DEF,4.0,0.1,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined Arouca on loan for the rest of the seaon.
-451,A.Murphy,17,NEW,DEF,4.0,0.0,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Kaiserslautern on loan for the rest of the season
-463,Woltemade,17,NEW,FWD,5.9,0.4,u,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Juventus on loan for the rest of the season
-311,Burns,12,IPS,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Leicester City permanently
-59,Dennis,3,BOU,GKP,4.0,0.1,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined MK Dons permanently
-225,Uche,8,CRY,FWD,5.0,0.0,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has returned to Getafe CF
-314,Ogbene,12,IPS,MID,4.9,0.0,u,0.0,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Lincoln City on loan until January
+205,Sosa,8,CRY,DEF,4.5,0.0,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Cologne on loan for the rest of the season
+252,McNally,10,FUL,GKP,4.0,0.1,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined York City on loan for the rest of the season
+326,Perri,13,LEE,GKP,4.5,0.2,u,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Torino on loan for the rest of the season
+610,De Fougerolles,10,FUL,DEF,4.0,0.1,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.
 307,Johnson,12,IPS,DEF,4.0,0.0,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Stoke City on loan for the rest of the season
-479,Bindon,18,NFO,DEF,4.0,0.1,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Charlton Athletic on loan for the rest of the season
-477,Abbott,18,NFO,DEF,4.0,0.1,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Southampton on loan for the rest of the season
-470,Morato,18,NFO,DEF,5.0,0.0,u,0.0,0.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined West Ham on loan for the rest of the season
+314,Ogbene,12,IPS,MID,4.9,0.0,u,0.0,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Lincoln City on loan until January
+311,Burns,12,IPS,MID,5.0,0.0,u,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Leicester City permanently
+225,Uche,8,CRY,FWD,5.0,0.0,u,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has returned to Getafe CF
 80,Enes Ünal,3,BOU,FWD,5.5,0.0,u,0.0,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Getafe permanently
-518,P.M.Sarr,19,TOT,MID,4.9,0.0,u,0.0,0.28,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Juventus on loan for the rest of the season
-528,Scarlett,19,TOT,FWD,4.5,0.7,u,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Leyton Orient permanently
-485,Bakwa,18,NFO,MID,5.5,0.0,u,0.0,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Lille on loan for the rest of the season
+470,Morato,18,NFO,DEF,5.0,0.0,u,0.0,0.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined West Ham on loan for the rest of the season
+477,Abbott,18,NFO,DEF,4.0,0.1,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Southampton on loan for the rest of the season
+479,Bindon,18,NFO,DEF,4.0,0.1,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Charlton Athletic on loan for the rest of the season
 484,Hutchinson,18,NFO,MID,5.4,0.1,u,0.0,0.51,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined AC Milan on loan for the rest of the season
+485,Bakwa,18,NFO,MID,5.5,0.0,u,0.0,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Lille on loan for the rest of the season
+38,A.García,2,AVL,DEF,4.0,0.9,u,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Getafe on loan for the rest of the season
+39,Nedeljkovic,2,AVL,DEF,4.0,0.1,u,0.0,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Rangers on loan for the rest of the season
+44,Bailey,2,AVL,MID,5.4,0.0,u,0.0,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Olympiakos permanently
 523,Moore,19,TOT,MID,5.0,0.0,u,0.0,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Köln on loan for the rest of the season
+530,Patterson,20,SUN,GKP,4.0,0.1,u,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Wrexham permanently
+528,Scarlett,19,TOT,FWD,4.5,0.7,u,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Leyton Orient permanently
 527,Richarlison,19,TOT,FWD,5.9,0.5,u,0.0,0.91,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not included in squad.
-27,G.Jesus,1,ARS,FWD,5.9,0.1,u,0.0,0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Barcelona permanently
 30,Digne,2,AVL,DEF,4.5,0.0,u,0.0,0.46,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Paris Saint-Germain permanently
+27,G.Jesus,1,ARS,FWD,5.9,0.1,u,0.0,0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined FC Barcelona permanently
 24,Nelson,1,ARS,MID,5.5,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,has departed the club as a free agent.
 23,Fábio Vieira,1,ARS,MID,5.5,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Hamburger SV permanently
 22,Nwaneri,1,ARS,MID,5.4,0.0,u,0.0,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Has joined Borussia Dortmund on loan for the rest of the season
