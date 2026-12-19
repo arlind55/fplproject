@@ -3,7 +3,7 @@ id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_capt
 4,Gabriel,ARS,DEF,8.3,MUN (H),5.33,26.7,True,False
 115,De Cuyper,BHA,DEF,5.7,IPS (H),6.0,23.58,True,False
 60,Hill,BOU,DEF,5.9,COV (H),5.41,21.72,True,False
-124,Groß,BHA,MID,6.3,IPS (H),6.28,26.7,True,False
+124,Groß,BHA,MID,6.4,IPS (H),6.29,26.76,True,False
 480,Gibbs-White,NFO,MID,8.0,EVE (H),5.22,26.45,True,False
 15,Ødegaard,ARS,MID,6.7,MUN (H),5.33,24.56,True,False
 68,Tavernier,BOU,MID,6.9,COV (H),5.45,23.4,True,False
