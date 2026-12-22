@@ -1,10 +1,10 @@
 id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game,total_points,selected_by_percent,minutes,goals_scored,assists,clean_sheets,bonus,status
-453,Barnes,Newcastle,NEW,3,6.5,9.4,6.1,98,24.4,1411,8,4,4,11,a
+453,Barnes,Newcastle,NEW,3,6.5,9.4,6.1,98,24.5,1411,8,4,4,11,a
 411,Haaland,Man City,MCI,4,15.9,8.4,7.1,114,78.8,1429,15,0,4,22,a
-52,Alysson,Aston Villa,AVL,3,5.0,8.4,4.9,73,2.6,663,8,2,2,9,a
+52,Alysson,Aston Villa,AVL,3,5.0,8.4,4.9,73,2.8,663,8,2,2,9,a
 366,Wirtz,Liverpool,LIV,3,8.1,7.0,5.5,88,37.2,1321,3,8,6,12,a
-346,Calvert-Lewin,Leeds,LEE,4,6.5,7.0,5.2,83,28.4,1389,9,2,8,14,a
-95,O.Dango,Brentford,BRE,3,6.3,7.0,4.2,68,3.8,893,3,5,5,8,a
+346,Calvert-Lewin,Leeds,LEE,4,6.5,7.0,5.2,83,28.5,1389,9,2,8,14,a
+95,O.Dango,Brentford,BRE,3,6.3,7.0,4.2,68,3.9,893,3,5,5,8,a
 223,Mateta,Crystal Palace,CRY,4,6.4,7.0,4.8,38,3.4,489,5,0,2,7,d
 426,B.Fernandes,Man Utd,MUN,3,11.7,6.8,5.7,86,20.1,1350,7,4,0,10,a
 53,Manzambi,Aston Villa,AVL,3,6.2,6.8,5.8,75,8.3,871,3,7,3,12,a
@@ -14,23 +14,23 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 156,Neto,Chelsea,CHE,3,6.6,6.2,4.6,73,5.3,1206,3,6,3,9,a
 534,Hume,Sunderland,SUN,2,4.1,6.0,4.1,62,2.4,1180,1,4,5,4,a
 155,Enzo,Man City,MCI,3,6.8,6.0,3.6,54,4.1,1004,3,1,6,3,a
-572,Tzolakis,Hull City,HUL,1,4.7,5.8,5.2,84,14.7,1440,0,0,6,15,a
+572,Tzolakis,Hull City,HUL,1,4.7,5.8,5.2,84,14.8,1440,0,0,6,15,a
 295,McBurnie,Hull City,HUL,4,5.5,5.8,5.2,73,2.5,1204,7,4,5,12,i
 515,Maddison,Spurs,TOT,3,6.2,5.8,4.1,45,1.4,565,4,0,3,7,a
-86,Lewis-Potter,Brentford,BRE,3,5.7,5.7,4.6,73,4.2,1217,5,1,6,9,a
-480,Gibbs-White,Nott'm Forest,NFO,3,8.0,5.6,4.6,69,15.3,1350,3,4,2,10,a
+86,Lewis-Potter,Brentford,BRE,3,5.7,5.7,4.6,73,4.3,1217,5,1,6,9,a
+480,Gibbs-White,Nott'm Forest,NFO,3,8.0,5.6,4.6,69,15.2,1350,3,4,2,10,a
 598,Elvedi,Leeds,LEE,2,4.5,5.6,4.1,58,0.7,1208,0,1,5,1,a
 159,Caicedo,Chelsea,CHE,3,5.3,5.6,3.6,43,1.2,896,1,1,3,3,a
-109,Verbruggen,Brighton,BHA,1,5.0,5.5,5.6,90,28.4,1440,0,0,10,12,a
-334,Muharemović,Leeds,LEE,2,5.4,5.4,5.3,85,15.1,1440,0,2,7,3,a
-166,N.Jackson,Aston Villa,AVL,4,7.1,5.4,5.5,83,31.1,1185,9,2,5,15,a
+109,Verbruggen,Brighton,BHA,1,5.0,5.5,5.6,90,28.5,1440,0,0,10,12,a
+334,Muharemović,Leeds,LEE,2,5.4,5.4,5.3,85,15.2,1440,0,2,7,3,a
+166,N.Jackson,Aston Villa,AVL,4,7.1,5.4,5.5,83,31.0,1185,9,2,5,15,a
 385,Trafford,Leeds,LEE,1,5.2,5.4,5.2,83,11.2,1440,0,0,7,14,a
 331,Gudmundsson,Leeds,LEE,2,4.5,5.4,4.3,56,0.2,1044,0,2,6,4,a
 339,Longstaff,Leeds,LEE,3,4.8,5.4,2.9,35,0.3,582,2,1,5,3,a
 60,Hill,Bournemouth,BOU,2,5.9,5.2,5.1,82,13.3,1440,1,2,5,7,a
 566,Silva,Bournemouth,BOU,2,5.3,5.2,4.6,74,7.6,1440,1,0,5,6,a
 279,Ajayi,Hull City,HUL,2,4.2,5.2,4.6,73,12.1,1391,1,0,7,3,a
-115,De Cuyper,Brighton,BHA,2,5.8,5.0,6.6,105,54.7,1314,2,6,10,11,a
+115,De Cuyper,Brighton,BHA,2,5.8,5.0,6.6,105,54.8,1314,2,6,10,11,a
 124,Groß,Brighton,BHA,3,6.4,5.0,6.2,100,49.8,1420,6,6,10,14,a
 26,Havertz,Arsenal,ARS,4,7.4,5.0,4.1,65,6.7,1147,6,1,6,9,a
 586,Mendy,Hull City,HUL,2,4.1,5.0,4.9,64,4.4,1059,1,1,5,1,a
@@ -38,9 +38,9 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 54,Gomes,Aston Villa,AVL,3,5.5,5.0,3.2,38,0.1,748,2,2,2,6,s
 183,Rudoni,Coventry City,COV,3,5.1,4.8,4.6,73,4.2,1215,4,3,3,7,a
 105,Anthony,Brentford,BRE,3,5.9,4.8,3.7,56,0.5,963,2,4,5,5,a
-167,Delap,Nott'm Forest,NFO,4,5.3,4.8,3.9,55,1.8,1060,5,2,2,8,a
-82,Kelleher,Brentford,BRE,1,5.0,4.7,3.9,63,6.2,1380,0,0,6,5,s
-368,Szoboszlai,Liverpool,LIV,3,6.9,4.7,4.1,57,16.8,1098,3,1,6,6,a
+167,Delap,Nott'm Forest,NFO,4,5.3,4.8,3.9,55,1.9,1060,5,2,2,8,a
+82,Kelleher,Brentford,BRE,1,5.0,4.7,3.9,63,6.1,1380,0,0,6,5,s
+368,Szoboszlai,Liverpool,LIV,3,6.9,4.7,4.1,57,16.7,1098,3,1,6,6,a
 211,Yeremy,Crystal Palace,CRY,3,5.5,4.6,4.2,63,0.5,1070,3,5,3,8,a
 533,Mukiele,Sunderland,SUN,2,5.3,4.6,4.3,60,1.6,1220,1,1,4,3,a
 567,Horníček,Newcastle,NEW,1,5.0,4.6,3.4,54,1.2,1440,0,0,4,4,a
@@ -49,12 +49,12 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 15,Ødegaard,Arsenal,ARS,3,6.8,4.4,4.8,77,19.8,1293,5,1,7,12,a
 483,Ndoye,Nott'm Forest,NFO,3,5.4,4.4,3.5,52,0.4,880,4,1,2,5,a
 362,Jacquet,Liverpool,LIV,2,5.3,4.3,4.4,70,8.5,1402,0,0,6,3,a
-87,Ajer,Brentford,BRE,2,4.7,4.3,4.5,68,6.3,1350,2,0,5,1,a
+87,Ajer,Brentford,BRE,2,4.7,4.3,4.5,68,6.4,1350,2,0,5,1,a
 113,F.Kadıoğlu,Brighton,BHA,2,4.3,4.3,4.2,55,1.3,915,0,0,7,3,a
 290,Slater,Hull City,HUL,3,4.5,4.3,3.1,50,3.6,1390,1,2,7,2,a
-504,Vuskovic,Brighton,BHA,2,5.6,4.2,5.9,95,14.7,1380,1,2,10,8,a
+504,Vuskovic,Brighton,BHA,2,5.6,4.2,5.9,95,14.8,1380,1,2,10,8,a
 391,Gvardiol,Man City,MCI,2,5.5,4.2,4.1,66,17.6,1096,1,7,3,6,a
-88,Kayode,Brentford,BRE,2,4.5,4.2,3.7,59,7.2,1281,1,1,6,1,a
+88,Kayode,Brentford,BRE,2,4.5,4.2,3.7,59,7.3,1281,1,1,6,1,a
 553,Isidor,Sunderland,SUN,4,5.3,4.2,3.2,42,0.7,629,3,2,2,6,d
 85,Van den Berg,Brentford,BRE,2,4.9,4.2,3.9,39,0.5,858,0,0,4,3,a
 448,Burn,Newcastle,NEW,2,4.8,4.2,3.3,36,0.8,777,0,0,3,0,d
@@ -82,13 +82,13 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 286,Belloumi,Hull City,HUL,3,5.0,3.7,4.7,70,6.7,1071,4,4,5,4,a
 98,Janelt,Brentford,BRE,3,5.0,3.7,3.9,59,1.4,1330,3,0,6,5,a
 4,Gabriel,Arsenal,ARS,2,8.3,3.6,5.3,85,30.6,1440,2,1,7,7,a
-68,Tavernier,Bournemouth,BOU,3,6.8,3.6,5.2,84,35.9,1274,6,1,5,17,a
-10,White,Arsenal,ARS,2,5.2,3.6,6.0,60,3.4,756,0,5,5,7,a
+68,Tavernier,Bournemouth,BOU,3,6.8,3.6,5.2,84,35.7,1274,6,1,5,17,a
+10,White,Arsenal,ARS,2,5.2,3.6,6.0,60,3.5,756,0,5,5,7,a
 597,Suzuki,Aston Villa,AVL,1,5.1,3.6,3.7,55,3.7,1350,0,0,5,6,a
 472,Murillo,Nott'm Forest,NFO,2,5.5,3.6,3.5,53,1.7,1349,0,1,2,3,a
 452,Bruno G.,Arsenal,ARS,3,6.7,3.6,3.4,48,1.8,856,3,0,4,6,a
 73,Adams,Bournemouth,BOU,3,5.0,3.6,2.9,47,0.3,1217,0,0,5,2,a
-149,Colwill,Chelsea,CHE,2,4.8,3.6,2.5,38,1.0,1230,2,0,3,0,s
+149,Colwill,Chelsea,CHE,2,4.8,3.6,2.5,38,0.9,1230,2,0,3,0,s
 613,Ahoka,Sunderland,SUN,3,4.4,3.6,3.5,28,0.3,651,0,0,3,0,a
 249,Barry,Everton,EVE,4,5.7,3.5,4.8,76,11.3,1332,7,2,4,10,a
 230,Branthwaite,Everton,EVE,2,5.5,3.5,4.3,64,2.3,1339,0,1,4,3,a
@@ -102,7 +102,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 571,Florentino,Ipswich Town,IPS,3,4.8,3.4,2.9,38,0.1,716,2,0,0,3,a
 256,Tete,Fulham,FUL,2,4.4,3.4,2.3,25,0.2,601,1,0,0,0,a
 456,J.Ramsey,Newcastle,NEW,3,4.8,3.4,2.2,24,0.2,545,1,1,3,2,a
-579,Araujo,Liverpool,LIV,2,5.5,3.3,4.0,64,5.1,1109,0,0,7,3,s
+579,Araujo,Liverpool,LIV,2,5.5,3.3,4.0,64,5.0,1109,0,0,7,3,s
 388,Guéhi,Man City,MCI,2,5.9,3.2,3.7,55,11.3,1260,1,1,4,5,a
 64,Smith,Bournemouth,BOU,2,4.5,3.2,2.8,45,0.3,1297,0,0,6,0,a
 358,Kerkez,Liverpool,LIV,2,5.2,3.2,2.8,44,1.7,1299,0,0,5,2,a
@@ -111,10 +111,10 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 213,Lerma,Crystal Palace,CRY,3,4.8,3.2,2.6,31,0.1,508,1,1,0,2,a
 369,Ngumoha,Liverpool,LIV,3,5.7,3.2,2.0,28,0.7,435,1,1,1,2,a
 631,Mbaye,Aston Villa,AVL,3,6.0,3.2,2.1,27,0.1,337,1,2,1,1,a
-79,Evanilson,Bournemouth,BOU,4,6.8,3.0,5.1,82,31.1,1314,6,5,8,12,a
+79,Evanilson,Bournemouth,BOU,4,6.8,3.0,5.1,82,30.9,1314,6,5,8,12,a
 428,Cunha,Man Utd,MUN,3,7.7,3.0,4.2,63,5.3,883,3,4,1,9,a
 114,Boscagli,Brighton,BHA,2,4.5,3.0,4.4,62,0.6,1063,0,2,9,2,a
-367,Gakpo,Liverpool,LIV,3,7.0,3.0,5.8,58,5.2,778,3,3,5,8,a
+367,Gakpo,Liverpool,LIV,3,7.0,3.0,5.8,58,5.3,778,3,3,5,8,a
 173,Thomas,Coventry City,COV,2,3.9,3.0,3.6,50,6.1,1216,0,0,3,3,a
 282,Giles,Hull City,HUL,2,4.0,3.0,3.3,49,1.7,934,0,2,5,4,i
 580,Charles,Fulham,FUL,3,4.9,3.0,2.7,43,0.1,1237,0,1,4,3,s
@@ -139,12 +139,12 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 232,O'Brien,Everton,EVE,2,4.8,2.8,3.0,30,0.3,531,1,0,1,1,a
 153,Disasi,Crystal Palace,CRY,2,4.4,2.8,2.3,25,0.1,859,0,1,0,0,a
 581,Diomande,Nott'm Forest,NFO,2,5.3,2.8,2.7,24,0.5,703,0,0,1,0,a
-427,Mbeumo,Man Utd,MUN,3,7.5,2.7,3.9,62,11.4,1246,5,2,0,5,a
+427,Mbeumo,Man Utd,MUN,3,7.5,2.7,3.9,62,11.3,1246,5,2,0,5,a
 43,Tielemans,Man Utd,MUN,3,5.6,2.7,3.1,47,1.0,1049,1,1,0,3,a
-106,Thiago,Brentford,BRE,4,7.8,2.7,3.5,46,8.7,1084,3,4,4,6,a
+106,Thiago,Brentford,BRE,4,7.8,2.7,3.5,46,8.8,1084,3,4,4,6,a
 280,Coyle,Hull City,HUL,2,4.0,2.7,2.7,41,0.6,1027,0,0,5,0,a
 639,Andrés,Brighton,BHA,3,5.5,2.7,3.0,36,0.0,900,1,2,7,0,a
-642,Thomas,Hull City,HUL,3,5.5,2.7,2.6,29,0.1,665,1,1,3,2,a
+642,Thomas,Hull City,HUL,3,5.5,2.7,2.6,29,0.0,665,1,1,3,2,a
 289,Crooks,Hull City,HUL,3,4.3,2.7,1.8,22,0.5,768,0,1,4,0,a
 45,McGinn,Aston Villa,AVL,3,5.3,2.6,3.6,58,3.4,1241,2,5,4,5,a
 250,Leno,Fulham,FUL,1,4.5,2.6,3.4,54,3.8,1440,0,0,3,4,a
@@ -152,15 +152,15 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 57,Petrović,Bournemouth,BOU,1,4.5,2.6,3.1,49,3.9,1440,0,0,5,0,a
 503,Van de Ven,Spurs,TOT,2,5.0,2.6,3.1,44,3.6,1186,0,0,5,3,a
 41,Buendía,Aston Villa,AVL,3,5.7,2.6,3.1,43,0.8,823,1,4,2,3,a
-305,Davis,Ipswich Town,IPS,2,3.9,2.6,2.6,42,5.1,1361,3,2,0,1,d
+305,Davis,Ipswich Town,IPS,2,3.9,2.6,2.6,42,5.0,1361,3,2,0,1,d
 467,Sels,Nott'm Forest,NFO,1,4.9,2.6,2.4,38,1.2,1440,0,0,2,0,a
 389,Matheus N.,Man City,MCI,2,5.9,2.6,3.2,35,0.9,790,0,0,3,2,a
 616,Bouaddi,Man City,MCI,3,5.5,2.6,1.8,20,0.3,563,0,1,1,1,a
 582,Madjo,Aston Villa,AVL,4,5.3,2.6,2.5,15,0.2,82,2,0,0,2,a
-379,Isak,Liverpool,LIV,4,9.2,2.5,5.1,76,23.5,1229,7,1,7,16,a
+379,Isak,Liverpool,LIV,4,9.2,2.5,5.1,76,23.4,1229,7,1,7,16,a
 277,Egan,Hull City,HUL,2,3.9,2.5,3.8,53,5.0,1194,0,0,5,1,a
 565,M.Sangaré,Brentford,BRE,3,5.2,2.5,2.9,47,4.5,993,0,2,4,3,a
-112,Van Hecke,Spurs,TOT,2,5.2,2.4,5.0,75,20.3,1305,2,0,6,7,a
+112,Van Hecke,Spurs,TOT,2,5.2,2.4,5.0,75,20.2,1305,2,0,6,7,a
 70,Kluivert,Bournemouth,BOU,3,5.9,2.4,4.0,52,1.4,859,3,3,6,2,a
 47,Kamara,Aston Villa,AVL,3,4.9,2.4,3.3,49,0.3,1286,0,1,6,0,a
 460,Willock,Newcastle,NEW,3,5.0,2.4,3.1,47,0.4,875,2,2,4,3,a
@@ -181,7 +181,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 108,Wilson,Brentford,BRE,4,5.3,2.3,2.2,20,0.2,199,2,0,1,3,i
 245,Dibling,Everton,EVE,3,5.3,2.3,2.4,19,0.0,411,1,1,0,0,a
 1,Raya,Arsenal,ARS,1,6.2,2.2,4.5,72,42.7,1419,0,0,7,6,a
-356,Virgil,Liverpool,LIV,2,6.4,2.2,4.0,56,12.2,1260,0,0,5,1,d
+356,Virgil,Liverpool,LIV,2,6.4,2.2,4.0,56,12.1,1260,0,0,5,1,d
 469,N.Williams,Nott'm Forest,NFO,2,4.8,2.2,2.9,46,4.3,1308,1,1,2,1,a
 69,Scott,Bournemouth,BOU,3,5.9,2.2,3.7,41,2.1,772,1,3,2,5,d
 16,Madueke,Arsenal,ARS,3,6.2,2.2,3.2,41,0.8,889,2,1,4,4,a
@@ -244,13 +244,13 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 440,Zirkzee,Man Utd,MUN,4,5.3,1.5,1.5,18,0.4,346,1,0,0,1,a
 638,Norton-Cuffy,Hull City,HUL,2,3.9,1.5,1.2,14,0.4,451,0,0,1,0,a
 122,Minteh,Brighton,BHA,3,5.8,1.5,2.0,10,0.1,86,1,0,0,0,a
-8,Calafiori,Arsenal,ARS,2,5.5,1.4,4.6,65,39.0,1032,1,3,6,3,a
+8,Calafiori,Arsenal,ARS,2,5.5,1.4,4.6,65,38.9,1032,1,3,6,3,a
 222,Strand Larsen,Crystal Palace,CRY,4,5.9,1.4,3.3,40,0.4,712,3,2,1,3,a
 254,Robinson,Fulham,FUL,2,4.3,1.4,2.7,40,1.0,1157,0,1,3,3,s
 267,Lukić,Ipswich Town,IPS,3,4.9,1.4,2.4,26,0.1,874,0,1,0,0,a
 33,Mings,Aston Villa,AVL,2,4.4,1.4,3.1,25,0.3,527,0,0,3,1,a
 203,Canvot,Crystal Palace,CRY,2,4.7,1.4,1.9,23,0.1,1007,0,0,1,0,d
-601,Williams-Barnett,Spurs,TOT,3,4.4,1.4,3.1,22,0.6,340,1,1,1,3,i
+601,Williams-Barnett,Spurs,TOT,3,4.4,1.4,3.1,22,0.5,340,1,1,1,3,i
 300,Walton,Ipswich Town,IPS,1,4.4,1.4,1.8,22,0.5,1080,0,0,0,0,a
 516,Bentancur,Spurs,TOT,3,5.4,1.4,2.1,21,0.1,676,0,0,3,0,a
 655,Gboho,Coventry City,COV,3,5.5,1.4,2.4,19,0.0,386,1,0,1,1,a
@@ -337,7 +337,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 447,Botman,Newcastle,NEW,2,5.0,0.4,2.9,29,0.6,664,1,0,1,0,d
 514,Tel,Spurs,TOT,3,5.6,0.4,2.6,26,0.2,565,1,0,3,3,a
 588,Khalaili,Crystal Palace,CRY,2,4.9,0.4,1.6,26,0.2,904,1,0,1,0,a
-464,Wissa,Newcastle,NEW,4,5.7,0.4,1.7,25,5.8,776,1,1,2,2,s
+464,Wissa,Newcastle,NEW,4,5.7,0.4,1.7,25,5.7,776,1,1,2,2,s
 519,Gallagher,Spurs,TOT,3,5.2,0.4,1.8,20,0.2,470,1,0,2,0,a
 224,Nketiah,Crystal Palace,CRY,4,5.3,0.4,1.7,20,0.3,317,1,1,0,0,a
 320,Akpom,Ipswich Town,IPS,4,4.9,0.4,1.4,14,0.6,151,1,0,0,0,a
@@ -360,7 +360,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 285,McNair,Hull City,HUL,2,3.9,0.3,1.0,3,0.1,34,0,0,0,0,a
 378,McConnell,Liverpool,LIV,3,4.3,0.3,1.0,2,0.2,2,0,0,0,0,a
 542,E.Le Fée,Sunderland,SUN,3,5.6,0.2,4.2,50,1.6,1021,3,1,4,5,d
-165,João Pedro,Chelsea,CHE,4,7.5,0.2,6.9,48,23.3,549,5,3,1,9,a
+165,João Pedro,Chelsea,CHE,4,7.5,0.2,6.9,48,23.6,549,5,3,1,9,a
 116,Dunk,Brighton,BHA,2,4.5,0.2,4.2,42,0.9,839,1,0,5,1,i
 552,Brobbey,Sunderland,SUN,4,5.6,0.2,3.7,33,3.2,664,3,1,3,3,d
 593,Dedić,Newcastle,NEW,2,4.3,0.2,2.5,30,0.7,794,0,2,2,4,d
