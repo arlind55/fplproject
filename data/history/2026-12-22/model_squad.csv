@@ -1,0 +1,16 @@
+id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_captain
+385,Trafford,LEE,GKP,5.2,AVL (A),3.37,18.13,True,False
+115,De Cuyper,BHA,DEF,5.8,FUL (A),4.52,22.2,True,False
+566,Silva,BOU,DEF,5.3,TOT (A),4.17,22.38,True,False
+334,Muharemović,LEE,DEF,5.4,AVL (A),3.82,21.18,True,False
+426,B.Fernandes,MUN,MID,11.7,NFO (H),6.67,31.56,True,True
+480,Gibbs-White,NFO,MID,8.0,MUN (A),5.13,25.63,True,False
+124,Groß,BHA,MID,6.4,FUL (A),5.05,25.62,True,False
+453,Barnes,NEW,MID,6.5,MCI (H),4.65,24.58,True,False
+411,Haaland,MCI,FWD,15.9,NEW (A),6.34,32.06,True,False
+346,Calvert-Lewin,LEE,FWD,6.5,AVL (A),4.7,24.05,True,False
+249,Barry,EVE,FWD,5.7,SUN (H),4.72,22.11,True,False
+572,Tzolakis,HUL,GKP,4.7,LIV (H),3.36,16.92,False,False
+539,O'Nien,SUN,DEF,3.9,EVE (A),3.38,16.66,False,False
+173,Thomas,COV,DEF,3.9,CHE (H),3.3,16.15,False,False
+183,Rudoni,COV,MID,5.1,CHE (H),4.4,21.69,False,False

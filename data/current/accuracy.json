@@ -1,12 +1,12 @@
 {
   "summary": {
-    "weeks": 10,
-    "model_mae": 2.023,
-    "captain_points": 60,
-    "head_to_head_weeks": 9,
-    "model_wins": 9,
-    "fpl_mae": 2.233,
-    "model_mae_same_weeks": 2.037
+    "weeks": 11,
+    "model_mae": 2.02,
+    "captain_points": 73,
+    "head_to_head_weeks": 10,
+    "model_wins": 10,
+    "fpl_mae": 2.216,
+    "model_mae_same_weeks": 2.031
   },
   "weeks": [
     {
@@ -287,7 +287,36 @@
           "actual": 3
         }
       }
+    },
+    {
+      "gw": 16,
+      "snapshot": "2026-12-19",
+      "n": 342,
+      "model": {
+        "mae": 1.98,
+        "bias": -0.227,
+        "spearman": 0.419,
+        "top20_actual": 6.35,
+        "captain": {
+          "name": "Haaland",
+          "team": "MCI",
+          "projected": 7.95,
+          "actual": 13
+        }
+      },
+      "fpl": {
+        "mae": 2.056,
+        "bias": -0.258,
+        "spearman": 0.396,
+        "top20_actual": 4.4,
+        "captain": {
+          "name": "Wirtz",
+          "team": "LIV",
+          "projected": 7.2,
+          "actual": 6
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-21T18:02:15Z"
+  "generated_at": "2026-12-22T02:48:26Z"
 }
