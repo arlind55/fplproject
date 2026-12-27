@@ -1,12 +1,12 @@
 {
   "summary": {
-    "weeks": 11,
-    "model_mae": 2.02,
-    "captain_points": 73,
-    "head_to_head_weeks": 10,
-    "model_wins": 10,
-    "fpl_mae": 2.216,
-    "model_mae_same_weeks": 2.031
+    "weeks": 12,
+    "model_mae": 2.014,
+    "captain_points": 85,
+    "head_to_head_weeks": 11,
+    "model_wins": 11,
+    "fpl_mae": 2.204,
+    "model_mae_same_weeks": 2.024
   },
   "weeks": [
     {
@@ -316,7 +316,36 @@
           "actual": 6
         }
       }
+    },
+    {
+      "gw": 17,
+      "snapshot": "2026-12-26",
+      "n": 339,
+      "model": {
+        "mae": 1.955,
+        "bias": -0.286,
+        "spearman": 0.394,
+        "top20_actual": 3.85,
+        "captain": {
+          "name": "Haaland",
+          "team": "MCI",
+          "projected": 6.71,
+          "actual": 12
+        }
+      },
+      "fpl": {
+        "mae": 2.084,
+        "bias": -0.308,
+        "spearman": 0.317,
+        "top20_actual": 4.0,
+        "captain": {
+          "name": "Barnes",
+          "team": "NEW",
+          "projected": 9.4,
+          "actual": 2
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-27T00:59:31Z"
+  "generated_at": "2026-12-27T21:31:51Z"
 }
