@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T09:05:32Z",
+  "generated_at": "2026-12-27T00:59:31Z",
   "gws": [
-    17,
     18,
     19,
     20,
-    21
+    21,
+    22
   ],
-  "first_gw": 17,
+  "first_gw": 18,
   "last_season_prior": "2026-07-20",
   "params": {
     "k_xg": 4.0,
@@ -35,14 +35,13 @@
     "horizon": 5
   },
   "squad": {
-    "cost": 100.0,
+    "cost": 99.8,
     "budget": 100.0,
-    "xi_value": 220.4,
-    "xi_next_gw": 58.9,
+    "xi_value": 221.3,
+    "xi_next_gw": 59.6,
     "extra_transfers": 0
   },
   "long_gws": [
-    17,
     18,
     19,
     20,
@@ -51,7 +50,8 @@
     23,
     24,
     25,
-    26
+    26,
+    27
   ],
   "backtest": {
     "last_season": {
@@ -71,7 +71,7 @@
           "rmse": 3.099,
           "bias": 0.028,
           "spearman": 0.257,
-          "top20_actual": 4.237
+          "top20_actual": 4.231
         },
         "form": {
           "weeks": 34.0,
@@ -79,7 +79,7 @@
           "rmse": 3.275,
           "bias": 0.357,
           "spearman": 0.253,
-          "top20_actual": 3.937
+          "top20_actual": 3.881
         },
         "ep_next": {
           "weeks": 7.0,
@@ -87,7 +87,7 @@
           "rmse": 3.194,
           "bias": 0.222,
           "spearman": 0.384,
-          "top20_actual": 4.614
+          "top20_actual": 4.707
         }
       },
       "vs_fpl": {
@@ -95,7 +95,7 @@
           "weeks": 7.0,
           "mae": 2.022,
           "rmse": 2.819,
-          "bias": 0.096,
+          "bias": 0.095,
           "spearman": 0.487,
           "top20_actual": 5.0
         },
@@ -105,7 +105,7 @@
           "rmse": 3.194,
           "bias": 0.222,
           "spearman": 0.384,
-          "top20_actual": 4.614
+          "top20_actual": 4.707
         },
         "form": {
           "weeks": 7.0,
@@ -113,7 +113,7 @@
           "rmse": 3.205,
           "bias": 0.45,
           "spearman": 0.337,
-          "top20_actual": 4.264
+          "top20_actual": 4.286
         }
       }
     },
@@ -134,7 +134,7 @@
           "rmse": 3.325,
           "bias": 0.231,
           "spearman": 0.242,
-          "top20_actual": 4.04
+          "top20_actual": 4.01
         },
         "form": {
           "weeks": 15.0,
@@ -142,7 +142,7 @@
           "rmse": 3.404,
           "bias": 0.346,
           "spearman": 0.241,
-          "top20_actual": 4.0
+          "top20_actual": 3.94
         },
         "ep_next": {
           "weeks": 15.0,
@@ -150,7 +150,7 @@
           "rmse": 3.334,
           "bias": 0.127,
           "spearman": 0.298,
-          "top20_actual": 4.22
+          "top20_actual": 4.213
         }
       },
       "vs_fpl": {
@@ -168,7 +168,7 @@
           "rmse": 3.334,
           "bias": 0.127,
           "spearman": 0.298,
-          "top20_actual": 4.22
+          "top20_actual": 4.213
         },
         "form": {
           "weeks": 15.0,
@@ -176,7 +176,7 @@
           "rmse": 3.404,
           "bias": 0.346,
           "spearman": 0.241,
-          "top20_actual": 4.0
+          "top20_actual": 3.94
         }
       }
     }
