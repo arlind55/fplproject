@@ -1,16 +1,16 @@
 id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_captain
 1,Raya,ARS,GKP,6.2,FUL (A),3.52,18.55,True,False
 4,Gabriel,ARS,DEF,8.4,FUL (A),4.89,26.19,True,False
-115,De Cuyper,BHA,DEF,5.8,TOT (A),4.3,22.65,True,False
+115,De Cuyper,BHA,DEF,5.8,TOT (A),4.3,22.64,True,False
 566,Silva,BOU,DEF,5.3,CRY (A),4.37,21.49,True,False
 426,B.Fernandes,MUN,MID,11.7,SUN (H),6.75,30.94,True,True
 480,Gibbs-White,NFO,MID,7.9,NEW (A),4.96,26.61,True,False
-124,Groß,BHA,MID,6.4,TOT (A),4.41,25.6,True,False
-368,Szoboszlai,LIV,MID,6.9,AVL (A),4.37,24.42,True,False
+124,Groß,BHA,MID,6.4,TOT (A),4.41,25.61,True,False
+368,Szoboszlai,LIV,MID,6.9,AVL (A),4.37,24.41,True,False
 68,Tavernier,BOU,MID,6.7,CRY (A),4.99,24.26,True,False
 379,Isak,LIV,FWD,9.1,AVL (A),4.55,25.62,True,False
 346,Calvert-Lewin,LEE,FWD,6.5,HUL (A),4.87,24.44,True,False
-109,Verbruggen,BHA,GKP,5.0,TOT (A),3.6,17.27,False,False
-598,Elvedi,LEE,DEF,4.5,HUL (A),4.05,19.32,False,False
-539,O'Nien,SUN,DEF,3.9,MUN (A),2.83,17.32,False,False
+109,Verbruggen,BHA,GKP,5.0,TOT (A),3.6,17.26,False,False
+598,Elvedi,LEE,DEF,4.5,HUL (A),4.05,19.33,False,False
+539,O'Nien,SUN,DEF,3.9,MUN (A),2.83,17.33,False,False
 249,Barry,EVE,FWD,5.7,MCI (H),4.27,22.39,False,False
