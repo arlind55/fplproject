@@ -1,294 +1,293 @@
 id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game,total_points,selected_by_percent,minutes,goals_scored,assists,clean_sheets,bonus,status
-411,Haaland,Man City,MCI,4,15.9,9.0,7.4,126,79.0,1519,16,1,4,25,a
-453,Barnes,Newcastle,NEW,3,6.6,8.2,5.9,100,26.5,1495,8,4,4,11,a
-426,B.Fernandes,Man Utd,MUN,3,11.7,7.5,5.8,92,21.2,1440,7,5,1,11,a
-53,Manzambi,Aston Villa,AVL,3,6.3,7.0,5.9,83,10.3,961,3,8,4,14,a
-52,Alysson,Aston Villa,AVL,3,5.1,7.0,4.9,73,4.6,663,8,2,2,9,d
-95,O.Dango,Brentford,BRE,3,6.4,6.7,4.1,69,6.4,951,3,5,5,8,a
-115,De Cuyper,Brighton,BHA,2,5.8,6.5,6.8,115,56.1,1394,2,7,11,12,a
-515,Maddison,Spurs,TOT,3,6.3,6.5,4.6,55,1.8,638,5,0,4,9,a
-109,Verbruggen,Brighton,BHA,1,5.0,6.3,5.7,97,29.2,1530,0,0,11,12,a
-127,Gomez,Brighton,BHA,3,5.1,6.2,5.4,91,7.0,1414,4,5,12,5,a
-346,Calvert-Lewin,Leeds,LEE,4,6.5,6.2,5.0,85,30.3,1479,9,2,8,14,a
-166,N.Jackson,Aston Villa,AVL,4,7.0,6.0,5.8,92,29.6,1261,10,2,6,18,a
-534,Hume,Sunderland,SUN,2,4.2,5.8,4.2,67,3.3,1270,1,4,6,4,a
-223,Mateta,Crystal Palace,CRY,4,6.3,5.8,4.8,38,2.1,489,5,0,2,7,i
-26,Havertz,Arsenal,ARS,4,7.5,5.7,4.4,74,7.6,1232,7,1,6,12,a
-647,Osorio,Crystal Palace,CRY,3,5.4,5.7,4.2,42,0.1,365,2,5,2,5,a
+411,Haaland,Man City,MCI,4,15.9,9.0,7.4,126,79.2,1519,16,1,4,25,a
+453,Barnes,Newcastle,NEW,3,6.7,8.2,5.9,100,28.3,1495,8,4,4,11,a
+426,B.Fernandes,Man Utd,MUN,3,11.7,8.2,5.8,92,22.5,1440,7,5,1,11,a
+52,Alysson,Aston Villa,AVL,3,5.1,7.0,4.9,73,4.3,663,8,2,2,9,d
+166,N.Jackson,Aston Villa,AVL,4,7.0,6.8,5.8,92,29.7,1261,10,2,6,18,a
+53,Manzambi,Aston Villa,AVL,3,6.3,6.6,5.9,83,11.3,961,3,8,4,14,a
+115,De Cuyper,Brighton,BHA,2,5.8,6.5,6.8,115,56.3,1394,2,7,11,12,a
+515,Maddison,Spurs,TOT,3,6.3,6.5,4.6,55,2.1,638,5,0,4,9,a
+109,Verbruggen,Brighton,BHA,1,5.0,6.3,5.7,97,29.0,1530,0,0,11,12,a
+127,Gomez,Brighton,BHA,3,5.1,6.2,5.4,91,7.3,1414,4,5,12,5,a
+346,Calvert-Lewin,Leeds,LEE,4,6.5,6.0,5.0,85,30.6,1479,9,2,8,14,a
+534,Hume,Sunderland,SUN,2,4.2,5.8,4.2,67,3.4,1270,1,4,6,4,a
+223,Mateta,Crystal Palace,CRY,4,6.3,5.8,4.8,38,1.8,489,5,0,2,7,i
+26,Havertz,Arsenal,ARS,4,7.5,5.7,4.4,74,8.3,1232,7,1,6,12,a
+647,Osorio,Crystal Palace,CRY,3,5.4,5.7,4.2,42,0.2,365,2,5,2,5,a
 504,Vuskovic,Brighton,BHA,2,5.6,5.5,6.1,103,15.2,1470,1,2,11,8,a
-539,O'Nien,Sunderland,SUN,2,3.9,5.5,4.9,59,3.1,997,1,2,5,2,a
-159,Caicedo,Chelsea,CHE,3,5.3,5.4,3.5,46,1.3,970,1,1,4,3,a
-449,Hall,Newcastle,NEW,2,5.2,5.3,4.6,79,18.1,1529,1,2,4,9,a
+539,O'Nien,Sunderland,SUN,2,3.9,5.5,4.9,59,3.3,997,1,2,5,2,a
+159,Caicedo,Chelsea,CHE,3,5.3,5.4,3.5,46,1.4,970,1,1,4,3,a
+449,Hall,Newcastle,NEW,2,5.2,5.3,4.6,79,18.8,1529,1,2,4,9,a
 113,F.Kadıoğlu,Brighton,BHA,2,4.3,5.3,4.4,61,1.4,1005,0,0,8,3,a
 155,Enzo,Man City,MCI,3,6.8,5.3,3.5,56,4.0,1067,3,1,6,3,a
-598,Elvedi,Leeds,LEE,2,4.5,5.2,4.1,61,0.9,1298,0,1,5,1,a
-60,Hill,Bournemouth,BOU,2,6.0,5.0,5.1,86,13.5,1530,1,2,5,7,a
-124,Groß,Brighton,BHA,3,6.4,4.8,6.1,103,50.0,1510,6,6,11,14,a
-366,Wirtz,Liverpool,LIV,3,8.1,4.8,5.2,89,36.7,1340,3,8,6,12,a
-572,Tzolakis,Hull City,HUL,1,4.7,4.8,5.2,88,15.1,1530,0,0,6,15,a
-385,Trafford,Leeds,LEE,1,5.2,4.8,5.0,85,11.5,1530,0,0,7,14,a
-279,Ajayi,Hull City,HUL,2,4.2,4.8,4.5,77,12.3,1481,1,0,7,3,a
-156,Neto,Chelsea,CHE,3,6.6,4.8,4.4,75,5.8,1296,3,6,3,9,a
-368,Szoboszlai,Liverpool,LIV,3,6.9,4.8,4.5,67,16.2,1188,3,2,6,9,a
+95,O.Dango,Brentford,BRE,3,6.4,5.2,4.1,69,6.6,951,3,5,5,8,a
+60,Hill,Bournemouth,BOU,2,6.0,5.0,5.1,86,13.6,1530,1,2,5,7,a
+124,Groß,Brighton,BHA,3,6.4,4.8,6.1,103,49.1,1510,6,6,11,14,a
+366,Wirtz,Liverpool,LIV,3,8.1,4.8,5.2,89,34.8,1340,3,8,6,12,a
+572,Tzolakis,Hull City,HUL,1,4.7,4.8,5.2,88,15.4,1530,0,0,6,15,a
+279,Ajayi,Hull City,HUL,2,4.2,4.8,4.5,77,12.6,1481,1,0,7,3,a
+156,Neto,Chelsea,CHE,3,6.6,4.8,4.4,75,6.0,1296,3,6,3,9,a
+368,Szoboszlai,Liverpool,LIV,3,6.9,4.8,4.5,67,16.1,1188,3,2,6,9,a
 533,Mukiele,Sunderland,SUN,2,5.3,4.8,4.4,66,1.6,1310,1,1,5,3,a
-85,Van den Berg,Brentford,BRE,2,4.9,4.8,4.5,49,0.7,948,0,0,5,5,a
-339,Longstaff,Leeds,LEE,3,4.8,4.8,2.8,37,0.3,672,2,1,5,3,a
-334,Muharemović,Leeds,LEE,2,5.5,4.7,5.1,86,16.2,1530,0,2,7,3,a
-15,Ødegaard,Arsenal,ARS,3,6.8,4.7,4.9,83,20.7,1383,5,2,7,13,a
+597,Suzuki,Aston Villa,AVL,1,5.1,4.8,3.9,63,3.7,1440,0,0,6,7,a
+36,Maatsen,Aston Villa,AVL,2,4.4,4.8,3.1,43,0.6,1235,0,0,5,1,a
+15,Ødegaard,Arsenal,ARS,3,6.8,4.7,4.9,83,21.4,1383,5,2,7,13,a
 566,Silva,Bournemouth,BOU,2,5.3,4.7,4.5,76,7.8,1530,1,0,5,6,a
-457,J.Murphy,Newcastle,NEW,3,5.9,4.7,3.1,50,0.2,775,2,4,2,7,a
+457,J.Murphy,Newcastle,NEW,3,5.9,4.7,3.1,50,0.3,775,2,4,2,7,a
+598,Elvedi,Leeds,LEE,2,4.5,4.6,4.1,61,1.0,1298,0,1,5,1,a
 483,Ndoye,Nott'm Forest,NFO,3,5.4,4.6,3.4,54,0.5,945,4,1,2,5,a
-87,Ajer,Brentford,BRE,2,4.7,4.5,4.7,75,7.5,1440,2,0,6,2,a
+194,Thomas-Asante,Coventry City,COV,4,5.0,4.6,3.0,51,1.0,904,2,4,3,3,a
 211,Yeremy,Crystal Palace,CRY,3,5.5,4.5,4.2,67,0.5,1160,3,5,3,8,a
-331,Gudmundsson,Leeds,LEE,2,4.5,4.5,4.3,56,0.2,1044,0,2,6,4,d
 328,Struijk,Brighton,BHA,2,4.9,4.5,3.2,32,0.2,650,0,0,5,0,a
-40,Rogers,Chelsea,CHE,3,8.1,4.4,4.8,81,42.9,1510,6,3,3,6,a
-391,Gvardiol,Man City,MCI,2,5.5,4.3,4.2,71,17.6,1186,1,8,3,6,a
-586,Mendy,Hull City,HUL,2,4.1,4.3,4.6,65,4.3,1112,1,1,5,1,d
-597,Suzuki,Aston Villa,AVL,1,5.1,4.3,3.9,63,3.7,1440,0,0,6,7,a
-445,Thiaw,Newcastle,NEW,2,4.9,4.3,3.2,51,2.1,1326,1,1,3,0,d
+385,Trafford,Leeds,LEE,1,5.2,4.4,5.0,85,11.6,1530,0,0,7,14,a
+40,Rogers,Chelsea,CHE,3,8.1,4.4,4.8,81,43.7,1510,6,3,3,6,a
+183,Rudoni,Coventry City,COV,3,5.0,4.4,4.6,73,3.2,1215,4,3,3,7,a
+85,Van den Berg,Brentford,BRE,2,4.9,4.4,4.5,49,1.0,948,0,0,5,5,a
+391,Gvardiol,Man City,MCI,2,5.5,4.3,4.2,71,17.9,1186,1,8,3,6,a
+586,Mendy,Hull City,HUL,2,4.1,4.3,4.6,65,4.2,1112,1,1,5,1,d
+445,Thiaw,Newcastle,NEW,2,4.9,4.3,3.2,51,1.9,1326,1,1,3,0,d
 501,Danso,Sunderland,SUN,2,5.0,4.3,2.7,27,0.2,826,1,0,2,0,a
-154,Palmer,Chelsea,CHE,3,9.5,4.2,4.2,72,16.7,1438,4,6,3,4,a
-88,Kayode,Brentford,BRE,2,4.5,4.2,3.8,65,7.7,1371,1,1,7,1,a
+154,Palmer,Chelsea,CHE,3,9.5,4.2,4.2,72,17.2,1438,4,6,3,4,a
 167,Delap,Nott'm Forest,NFO,4,5.3,4.2,3.7,56,2.3,1150,5,2,2,8,a
 567,Horníček,Newcastle,NEW,1,5.0,4.2,3.3,56,1.2,1530,0,0,4,4,a
-400,Doku,Man City,MCI,3,7.4,4.2,4.0,52,3.0,916,2,4,1,6,a
-36,Maatsen,Aston Villa,AVL,2,4.4,4.2,3.1,43,0.6,1235,0,0,5,1,a
-54,Gomes,Aston Villa,AVL,3,5.5,4.2,3.2,38,0.1,748,2,2,2,6,s
-183,Rudoni,Coventry City,COV,3,5.0,4.0,4.6,73,3.4,1215,4,3,3,7,a
-138,Kostoulas,Brighton,BHA,4,5.4,4.0,4.2,72,5.3,1064,5,5,8,10,a
-496,Kinsky,Spurs,TOT,1,4.5,4.0,4.2,71,16.3,1530,0,0,7,5,a
-194,Thomas-Asante,Coventry City,COV,4,5.0,4.0,3.0,51,0.9,904,2,4,3,3,a
+400,Doku,Man City,MCI,3,7.4,4.2,4.0,52,3.2,916,2,4,1,6,a
+334,Muharemović,Leeds,LEE,2,5.5,4.0,5.1,86,16.2,1530,0,2,7,3,a
+138,Kostoulas,Brighton,BHA,4,5.4,4.0,4.2,72,5.4,1064,5,5,8,10,a
+496,Kinsky,Spurs,TOT,1,4.5,4.0,4.2,71,16.1,1530,0,0,7,5,a
 290,Slater,Hull City,HUL,3,4.5,4.0,3.0,51,3.6,1476,1,2,7,2,a
-123,Hinshelwood,Brighton,BHA,3,5.8,4.0,4.5,50,0.7,505,5,0,4,6,a
-271,Muniz,Fulham,FUL,4,5.3,4.0,3.0,45,1.0,676,4,1,1,7,a
+123,Hinshelwood,Brighton,BHA,3,5.8,4.0,4.5,50,0.8,505,5,0,4,6,a
+271,Muniz,Fulham,FUL,4,5.3,4.0,3.0,45,0.9,676,4,1,1,7,a
 448,Burn,Newcastle,NEW,2,4.8,4.0,3.2,39,0.8,867,0,0,3,0,a
-157,Estêvão,Chelsea,CHE,3,6.3,4.0,2.5,32,1.0,380,2,0,1,5,a
-330,Bogle,Leeds,LEE,2,4.9,3.8,5.3,85,12.5,1345,2,1,9,8,a
-236,Dewsbury-Hall,Everton,EVE,3,6.7,3.8,4.4,75,6.2,1501,4,2,4,13,a
+188,Torp,Coventry City,COV,3,5.2,4.0,2.7,35,0.1,701,0,1,1,3,a
+157,Estêvão,Chelsea,CHE,3,6.3,4.0,2.5,32,0.9,380,2,0,1,5,a
+630,Harwood-Bellis,Aston Villa,AVL,2,4.5,4.0,3.5,28,0.1,652,0,0,4,1,a
+236,Dewsbury-Hall,Everton,EVE,3,6.6,3.8,4.4,75,5.7,1501,4,2,4,13,a
 481,Anderson,Man City,MCI,3,6.2,3.8,3.6,62,3.6,1392,1,2,5,6,a
-277,Egan,Hull City,HUL,2,3.9,3.8,4.1,61,5.0,1284,1,0,5,1,a
-512,Kudus,Spurs,TOT,3,6.4,3.8,3.3,53,1.2,1092,1,4,6,5,a
-634,Fernandez-Pardo,Newcastle,NEW,4,5.8,3.8,3.1,31,0.5,569,3,0,1,4,a
-295,McBurnie,Hull City,HUL,4,5.5,3.7,5.2,73,2.0,1204,7,4,5,12,i
-362,Jacquet,Liverpool,LIV,2,5.3,3.7,4.2,72,9.5,1492,0,0,6,3,a
-230,Branthwaite,Everton,EVE,2,5.5,3.7,4.2,67,2.4,1429,0,1,4,3,a
-82,Kelleher,Brentford,BRE,1,5.0,3.7,3.9,63,5.7,1380,0,0,6,5,a
-105,Anthony,Brentford,BRE,3,5.9,3.7,3.7,59,0.6,1051,2,4,6,5,a
+277,Egan,Hull City,HUL,2,3.9,3.8,4.1,61,5.3,1284,1,0,5,1,a
+105,Anthony,Brentford,BRE,3,5.9,3.8,3.7,59,0.7,1051,2,4,6,5,a
+43,Tielemans,Man Utd,MUN,3,5.5,3.8,3.5,56,1.0,1136,2,1,1,4,a
+512,Kudus,Spurs,TOT,3,6.4,3.8,3.3,53,1.1,1092,1,4,6,5,a
+571,Florentino,Ipswich Town,IPS,3,4.8,3.8,2.9,41,0.1,782,2,0,1,3,a
+634,Fernandez-Pardo,Newcastle,NEW,4,5.8,3.8,3.1,31,0.7,569,3,0,1,4,a
+429,Rashford,Man Utd,MUN,3,6.8,3.8,3.3,30,2.0,574,1,2,2,3,a
+295,McBurnie,Hull City,HUL,4,5.5,3.7,5.2,73,1.9,1204,7,4,5,12,i
+362,Jacquet,Liverpool,LIV,2,5.3,3.7,4.2,72,9.2,1492,0,0,6,3,a
+230,Branthwaite,Everton,EVE,2,5.5,3.7,4.2,67,2.3,1429,0,1,4,3,a
 73,Adams,Bournemouth,BOU,3,5.0,3.7,3.0,51,0.3,1307,0,0,5,2,a
 553,Isidor,Sunderland,SUN,4,5.3,3.7,3.1,43,0.7,648,3,2,2,6,a
 642,Thomas,Hull City,HUL,3,5.5,3.7,3.0,36,0.1,755,1,2,3,4,a
 153,Disasi,Crystal Palace,CRY,2,4.4,3.7,2.8,33,0.1,949,1,1,0,0,a
-165,João Pedro,Chelsea,CHE,4,7.6,3.6,8.1,65,32.6,614,8,3,2,12,d
-112,Van Hecke,Spurs,TOT,2,5.1,3.5,5.2,84,19.4,1395,2,0,7,8,a
-249,Barry,Everton,EVE,4,5.7,3.5,4.6,78,10.8,1422,7,2,4,10,a
-86,Lewis-Potter,Brentford,BRE,3,5.7,3.5,4.5,76,4.7,1288,5,1,7,9,a
+330,Bogle,Leeds,LEE,2,4.9,3.6,5.3,85,12.6,1345,2,1,9,8,a
+86,Lewis-Potter,Brentford,BRE,3,5.7,3.6,4.5,76,4.9,1288,5,1,7,9,a
+165,João Pedro,Chelsea,CHE,4,7.7,3.6,8.1,65,34.8,614,8,3,2,12,d
+106,Thiago,Brentford,BRE,4,7.9,3.6,3.4,48,12.9,1174,3,4,5,6,a
+112,Van Hecke,Spurs,TOT,2,5.1,3.5,5.2,84,19.1,1395,2,0,7,8,a
+249,Barry,Everton,EVE,4,5.7,3.5,4.6,78,10.0,1422,7,2,4,10,a
 214,Kamada,Crystal Palace,CRY,3,5.0,3.5,3.5,59,0.4,1488,1,4,1,3,a
-43,Tielemans,Man Utd,MUN,3,5.5,3.5,3.5,56,1.0,1136,2,1,1,4,a
 210,Wharton,Crystal Palace,CRY,3,5.2,3.5,3.0,51,0.5,1510,1,1,1,3,a
 545,Sadiki,Sunderland,SUN,3,4.7,3.5,3.1,49,0.2,1312,1,0,6,3,a
-188,Torp,Coventry City,COV,3,5.2,3.5,2.7,35,0.1,701,0,1,1,3,a
 613,Ahoka,Sunderland,SUN,3,4.4,3.5,3.4,31,0.4,741,0,0,4,0,a
 589,Gourna-Douath,Hull City,HUL,3,4.9,3.5,2.6,29,0.0,702,1,1,4,2,s
-630,Harwood-Bellis,Aston Villa,AVL,2,4.5,3.5,3.5,28,0.1,652,0,0,4,1,a
-480,Gibbs-White,Nott'm Forest,NFO,3,8.0,3.4,4.4,71,13.8,1440,3,4,2,10,a
-558,Schlager,Nott'm Forest,NFO,3,4.9,3.4,3.2,54,0.1,1296,0,2,2,0,a
+480,Gibbs-White,Nott'm Forest,NFO,3,7.9,3.4,4.4,71,12.7,1440,3,4,2,10,a
+427,Mbeumo,Man Utd,MUN,3,7.5,3.4,3.8,65,10.7,1324,5,2,1,5,a
+558,Schlager,Nott'm Forest,NFO,3,4.9,3.4,3.2,54,0.1,1296,0,2,2,0,d
+185,Sakamoto,Coventry City,COV,3,4.8,3.4,3.1,40,0.1,919,3,0,1,2,a
 149,Colwill,Chelsea,CHE,2,4.8,3.4,2.5,38,0.8,1230,2,0,3,0,a
-4,Gabriel,Arsenal,ARS,2,8.4,3.3,5.1,87,31.3,1530,2,1,7,7,a
-68,Tavernier,Bournemouth,BOU,3,6.7,3.3,5.1,86,30.4,1364,6,1,5,17,a
-332,Justin,Leeds,LEE,2,4.6,3.3,4.4,75,3.2,1422,1,0,7,5,a
+32,Cash,Aston Villa,AVL,2,4.3,3.4,2.5,35,2.9,988,0,1,4,0,a
+4,Gabriel,Arsenal,ARS,2,8.4,3.3,5.1,87,31.1,1530,2,1,7,7,a
+68,Tavernier,Bournemouth,BOU,3,6.7,3.3,5.1,86,28.7,1364,6,1,5,17,a
 114,Boscagli,Brighton,BHA,2,4.5,3.3,4.7,71,0.7,1125,0,3,10,2,a
-529,Roefs,Sunderland,SUN,1,4.8,3.3,3.8,64,2.2,1530,0,0,6,9,a
-502,Robertson,Spurs,TOT,2,4.3,3.3,3.9,59,3.1,1012,0,4,4,5,a
-372,Mac Allister,Liverpool,LIV,3,5.4,3.3,3.1,50,1.1,1187,2,1,4,3,a
+529,Roefs,Sunderland,SUN,1,4.8,3.3,3.8,64,2.1,1530,0,0,6,9,a
+502,Robertson,Spurs,TOT,2,4.3,3.3,3.9,59,3.0,1012,0,4,4,5,a
+372,Mac Allister,Liverpool,LIV,3,5.4,3.3,3.1,50,1.2,1187,2,1,4,3,a
 239,Garner,Everton,EVE,3,6.0,3.3,3.1,49,0.2,1312,0,1,3,1,a
 536,Reinildo,Sunderland,SUN,2,4.4,3.3,3.0,48,0.2,1422,0,0,6,0,a
 557,Tzolis,Arsenal,ARS,3,6.0,3.3,3.3,43,3.8,841,1,4,5,2,a
-571,Florentino,Ipswich Town,IPS,3,4.8,3.3,2.9,41,0.1,782,2,0,1,3,a
-350,A.Becker,Liverpool,LIV,1,5.5,3.2,4.0,68,4.9,1530,0,0,6,5,a
-338,Ampadu,Leeds,LEE,3,5.3,3.2,3.6,57,0.6,1440,0,3,7,0,a
+350,A.Becker,Liverpool,LIV,1,5.5,3.2,4.0,68,4.8,1530,0,0,6,5,a
+88,Kayode,Brentford,BRE,2,4.6,3.2,3.8,65,7.9,1371,1,1,7,1,a
+428,Cunha,Man Utd,MUN,3,7.7,3.2,4.2,63,4.8,883,3,4,1,9,d
+331,Gudmundsson,Leeds,LEE,2,4.5,3.2,4.3,56,0.2,1044,0,2,6,4,d
 472,Murillo,Nott'm Forest,NFO,2,5.5,3.2,3.4,54,1.7,1439,0,1,2,3,a
 503,Van de Ven,Spurs,TOT,2,5.0,3.2,3.3,50,3.6,1276,0,0,6,3,a
-151,Acheampong,Chelsea,CHE,2,4.5,3.2,2.8,42,0.7,1125,0,1,3,3,a
-185,Sakamoto,Coventry City,COV,3,4.8,3.2,3.1,40,0.1,919,3,0,1,2,a
-201,Muñoz,Nott'm Forest,NFO,2,5.2,3.2,2.3,37,3.6,1212,0,2,1,2,a
-429,Rashford,Man Utd,MUN,3,6.8,3.2,3.3,30,1.1,574,1,2,2,3,a
+41,Buendía,Aston Villa,AVL,3,5.6,3.2,3.1,46,0.7,888,1,4,3,3,a
+592,Ouattara,Ipswich Town,IPS,2,4.0,3.2,2.7,46,1.0,1167,1,3,1,5,a
+151,Acheampong,Chelsea,CHE,2,4.5,3.2,2.8,42,0.8,1125,0,1,3,3,a
+201,Muñoz,Nott'm Forest,NFO,2,5.2,3.2,2.3,37,3.5,1212,0,2,1,2,d
+423,Shaw,Man Utd,MUN,2,4.2,3.2,2.5,28,2.8,875,1,1,1,0,a
+631,Mbaye,Aston Villa,AVL,3,6.0,3.2,2.0,28,0.1,361,1,2,1,1,a
 581,Diomande,Nott'm Forest,NFO,2,5.3,3.2,2.6,26,0.5,793,0,0,1,0,a
 456,J.Ramsey,Newcastle,NEW,3,4.8,3.2,2.2,26,0.2,635,1,1,3,2,a
-427,Mbeumo,Man Utd,MUN,3,7.5,3.0,3.8,65,10.8,1324,5,2,1,5,a
+82,Kelleher,Brentford,BRE,1,5.0,3.0,3.9,63,5.8,1380,0,0,6,5,a
+45,McGinn,Aston Villa,AVL,3,5.3,3.0,3.6,61,3.0,1331,2,5,5,5,a
 10,White,Arsenal,ARS,2,5.2,3.0,5.5,60,4.0,811,0,5,5,7,a
-367,Gakpo,Liverpool,LIV,3,7.0,3.0,5.8,58,5.7,778,3,3,5,8,d
-388,Guéhi,Man City,MCI,2,5.8,3.0,3.6,57,11.0,1350,1,1,4,5,a
-237,Ndiaye,Man City,MCI,3,5.6,3.0,3.4,57,4.1,1183,1,5,4,1,a
-452,Bruno G.,Arsenal,ARS,3,6.7,3.0,3.4,48,1.8,856,3,0,4,6,a
-106,Thiago,Brentford,BRE,4,7.9,3.0,3.4,48,12.2,1174,3,4,5,6,a
+367,Gakpo,Liverpool,LIV,3,7.0,3.0,5.8,58,5.5,778,3,3,5,8,d
+388,Guéhi,Man City,MCI,2,5.8,3.0,3.6,57,10.9,1350,1,1,4,5,a
+237,Ndiaye,Man City,MCI,3,5.6,3.0,3.4,57,4.0,1183,1,5,4,1,a
+173,Thomas,Coventry City,COV,2,3.9,3.0,3.4,51,5.9,1306,0,0,3,3,a
+452,Bruno G.,Arsenal,ARS,3,6.7,3.0,3.4,48,1.7,856,3,0,4,6,a
 64,Smith,Bournemouth,BOU,2,4.5,3.0,2.8,47,0.3,1382,0,0,6,0,a
-305,Davis,Ipswich Town,IPS,2,3.9,3.0,2.8,47,4.8,1447,3,2,1,1,a
 551,N.Angulo,Sunderland,SUN,3,4.9,3.0,2.5,40,0.1,847,2,1,3,3,s
+412,Lammens,Man Utd,MUN,1,4.7,3.0,2.2,38,5.9,1530,0,0,1,0,a
 459,L.Miley,Newcastle,NEW,3,5.5,3.0,2.4,36,0.1,1203,0,0,3,0,a
-144,Gusto,Chelsea,CHE,2,4.7,3.0,1.8,23,0.7,549,0,1,1,2,a
-286,Belloumi,Hull City,HUL,3,5.0,2.8,4.5,72,6.3,1157,4,4,5,4,a
-428,Cunha,Man Utd,MUN,3,7.7,2.8,4.2,63,5.1,883,3,4,1,9,d
-384,Donnarumma,Man City,MCI,1,5.3,2.8,3.1,52,6.1,1530,0,0,4,1,a
-282,Giles,Hull City,HUL,2,4.0,2.8,3.3,49,1.6,934,0,2,5,4,d
-592,Ouattara,Ipswich Town,IPS,2,4.0,2.8,2.7,46,1.0,1167,1,3,1,5,a
-474,Jair Cunha,Nott'm Forest,NFO,2,4.4,2.8,2.7,41,0.3,1319,1,0,2,1,a
+144,Gusto,Chelsea,CHE,2,4.7,3.0,1.8,23,0.8,549,0,1,1,2,a
+332,Justin,Leeds,LEE,2,4.6,2.8,4.4,75,3.2,1422,1,0,7,5,a
+286,Belloumi,Hull City,HUL,3,5.0,2.8,4.5,72,6.2,1157,4,4,5,4,a
+384,Donnarumma,Man City,MCI,1,5.3,2.8,3.1,52,6.0,1530,0,0,4,1,a
+282,Giles,Hull City,HUL,2,4.0,2.8,3.3,49,1.5,934,0,2,5,4,d
+474,Jair Cunha,Nott'm Forest,NFO,2,4.4,2.8,2.7,41,0.3,1319,1,0,2,1,d
 656,Mfuni,Coventry City,COV,2,4.0,2.8,3.2,39,0.2,937,1,0,2,1,a
+54,Gomes,Aston Villa,AVL,3,5.5,2.8,3.2,38,0.1,748,2,2,2,6,s
 639,Andrés,Brighton,BHA,3,5.5,2.8,2.9,38,0.1,980,1,2,8,0,a
-14,Eze,Arsenal,ARS,3,6.2,2.8,2.6,36,1.1,554,2,1,1,4,a
-32,Cash,Aston Villa,AVL,2,4.3,2.8,2.5,35,2.9,988,0,1,4,0,a
+14,Eze,Arsenal,ARS,3,6.2,2.8,2.6,36,1.0,554,2,1,1,4,a
 213,Lerma,Crystal Palace,CRY,3,4.8,2.8,2.5,32,0.1,511,1,1,0,2,a
-631,Mbaye,Aston Villa,AVL,3,6.0,2.8,2.0,28,0.1,361,1,2,1,1,a
 256,Tete,Fulham,FUL,2,4.4,2.8,2.1,25,0.2,691,1,0,0,0,a
 489,Yates,Nott'm Forest,NFO,3,4.3,2.8,2.4,19,1.0,379,1,0,0,3,a
-79,Evanilson,Bournemouth,BOU,4,6.6,2.7,4.9,83,23.6,1341,6,5,8,12,a
-13,Rice,Arsenal,ARS,3,7.4,2.7,4.3,69,11.4,1301,0,6,7,9,a
-45,McGinn,Aston Villa,AVL,3,5.3,2.7,3.6,61,3.1,1331,2,5,5,5,a
+79,Evanilson,Bournemouth,BOU,4,6.6,2.7,4.9,83,21.6,1341,6,5,8,12,a
+13,Rice,Arsenal,ARS,3,7.4,2.7,4.3,69,11.3,1301,0,6,7,9,a
 57,Petrović,Bournemouth,BOU,1,4.5,2.7,3.1,52,3.9,1530,0,0,5,0,a
-173,Thomas,Coventry City,COV,2,3.9,2.7,3.4,51,5.9,1306,0,0,3,3,a
-304,O'Shea,Ipswich Town,IPS,2,3.9,2.7,2.8,47,2.2,1530,1,0,1,3,a
-41,Buendía,Aston Villa,AVL,3,5.6,2.7,3.1,46,0.8,888,1,4,3,3,a
-96,Damsgaard,Brentford,BRE,3,5.2,2.7,2.5,38,0.3,874,0,1,6,3,a
 393,Khusanov,Man City,MCI,2,5.3,2.7,2.8,36,1.2,1092,0,0,2,0,a
-423,Shaw,Man Utd,MUN,2,4.2,2.7,2.5,28,2.7,875,1,1,1,0,a
 198,Henderson,Crystal Palace,CRY,1,4.9,2.7,2.3,28,1.0,1080,0,0,0,0,a
+87,Ajer,Brentford,BRE,2,4.8,2.6,4.7,75,8.3,1440,2,0,6,2,a
+338,Ampadu,Leeds,LEE,3,5.3,2.6,3.6,57,0.6,1440,0,3,7,0,a
+432,Mainoo,Man Utd,MUN,3,5.5,2.6,3.5,49,1.0,1027,0,1,1,3,a
+304,O'Shea,Ipswich Town,IPS,2,3.9,2.6,2.8,47,2.2,1530,1,0,1,3,a
+110,Rushworth,Coventry City,COV,1,4.4,2.6,2.5,43,0.8,1530,0,1,2,2,a
 467,Sels,Nott'm Forest,NFO,1,4.9,2.6,2.3,39,1.2,1530,0,0,2,0,a
-28,Martinez,Chelsea,CHE,1,4.9,2.6,2.8,36,3.3,1154,0,0,2,1,a
-488,I.Sangaré,Nott'm Forest,NFO,3,4.6,2.6,1.7,20,0.2,411,0,1,0,2,a
-98,Janelt,Brentford,BRE,3,5.0,2.5,3.9,62,1.3,1420,3,0,7,5,a
-432,Mainoo,Man Utd,MUN,3,5.5,2.5,3.5,49,1.0,1027,0,1,1,3,a
-565,M.Sangaré,Brentford,BRE,3,5.2,2.5,2.8,48,4.4,1024,0,2,4,3,a
+96,Damsgaard,Brentford,BRE,3,5.2,2.6,2.5,38,0.4,874,0,1,6,3,a
+28,Martinez,Chelsea,CHE,1,4.9,2.6,2.8,36,3.4,1154,0,0,2,1,a
+259,Diop,Ipswich Town,IPS,2,3.8,2.6,2.1,35,8.2,1485,0,0,1,0,a
+33,Mings,Aston Villa,AVL,2,4.4,2.6,3.4,31,0.3,617,0,0,4,1,a
+488,I.Sangaré,Nott'm Forest,NFO,3,4.6,2.6,1.7,20,0.3,411,0,1,0,2,a
+343,James,Leeds,LEE,3,4.9,2.6,2.6,18,0.1,217,1,1,0,2,a
+582,Madjo,Aston Villa,AVL,4,5.3,2.6,2.3,16,0.2,95,2,0,0,2,a
 580,Charles,Fulham,FUL,3,4.9,2.5,2.7,43,0.1,1237,0,1,4,3,a
-110,Rushworth,Coventry City,COV,1,4.4,2.5,2.5,43,0.8,1530,0,1,2,2,a
-412,Lammens,Man Utd,MUN,1,4.7,2.5,2.2,38,5.8,1530,0,0,1,0,a
-34,Pau,Aston Villa,AVL,2,4.4,2.5,2.5,32,0.4,935,0,1,2,1,a
-387,O'Reilly,Man City,MCI,2,6.1,2.5,2.3,32,7.3,581,0,1,2,2,a
+387,O'Reilly,Man City,MCI,2,6.1,2.5,2.3,32,7.2,581,0,1,2,2,a
 119,Costinha,Brighton,BHA,2,4.5,2.5,2.1,32,0.1,654,0,0,4,0,a
 232,O'Brien,Everton,EVE,2,4.8,2.5,2.7,30,0.3,576,1,0,1,1,a
 289,Crooks,Hull City,HUL,3,4.3,2.5,1.8,24,0.5,839,0,1,4,0,a
 375,Nyoni,Liverpool,LIV,3,4.8,2.5,1.6,24,0.1,630,0,0,1,0,a
 616,Bouaddi,Man City,MCI,3,5.5,2.5,1.8,22,0.3,653,0,1,1,1,a
 245,Dibling,Everton,EVE,3,5.3,2.5,2.2,20,0.0,456,1,1,0,0,a
-579,Araujo,Liverpool,LIV,2,5.5,2.3,4.0,64,4.5,1109,0,0,7,3,a
+98,Janelt,Brentford,BRE,3,5.0,2.4,3.9,62,1.3,1420,3,0,7,5,a
+565,M.Sangaré,Brentford,BRE,3,5.2,2.4,2.8,48,4.4,1024,0,2,4,3,a
+91,Pinnock,Coventry City,COV,2,4.5,2.4,2.8,44,0.1,1362,0,0,2,0,a
+175,van Ewijk,Coventry City,COV,2,3.8,2.4,2.1,34,6.2,1412,0,1,1,0,a
+418,Maguire,Man Utd,MUN,2,4.5,2.4,1.9,30,3.9,1359,0,2,1,0,a
+260,Wilson,Leeds,LEE,3,6.1,2.4,1.9,29,1.0,642,0,2,4,0,a
+584,Hamer,Coventry City,COV,3,5.2,2.4,1.6,21,0.1,450,0,1,0,0,a
+430,Mount,Man Utd,MUN,3,5.4,2.4,1.8,20,0.1,511,0,1,1,0,a
+579,Araujo,Liverpool,LIV,2,5.5,2.3,4.0,64,4.4,1109,0,0,7,3,a
 129,Ayari,Brighton,BHA,3,5.2,2.3,3.9,63,1.4,1049,4,1,9,4,a
-250,Leno,Fulham,FUL,1,4.5,2.3,3.2,55,3.7,1530,0,0,3,4,a
+250,Leno,Fulham,FUL,1,4.5,2.3,3.2,55,3.6,1530,0,0,3,4,a
 70,Kluivert,Bournemouth,BOU,3,5.9,2.3,3.9,54,1.2,920,3,3,6,2,a
-591,Enciso,Ipswich Town,IPS,3,5.5,2.3,3.2,54,0.8,1332,2,3,0,6,a
-47,Kamara,Aston Villa,AVL,3,4.9,2.3,3.2,51,0.3,1376,0,1,7,0,a
-358,Kerkez,Liverpool,LIV,2,5.2,2.3,2.6,45,1.7,1381,0,0,5,2,s
+358,Kerkez,Liverpool,LIV,2,5.2,2.3,2.6,45,1.6,1381,0,0,5,2,s
 202,Richards,Crystal Palace,CRY,2,4.8,2.3,2.6,44,0.5,1530,0,0,1,0,a
-345,Tanaka,Leeds,LEE,3,4.9,2.3,2.7,43,0.3,1137,0,2,7,0,a
 265,Berge,Fulham,FUL,3,4.8,2.3,2.5,43,0.2,1366,0,1,3,0,a
-259,Diop,Ipswich Town,IPS,2,3.8,2.3,2.1,35,8.1,1485,0,0,1,0,a
-300,Walton,Ipswich Town,IPS,1,4.4,2.3,2.2,29,0.5,1170,0,0,1,1,a
-584,Hamer,Coventry City,COV,3,5.2,2.3,1.6,21,0.1,450,0,1,0,0,a
 458,Joelinton,Newcastle,NEW,3,5.4,2.3,2.5,20,0.0,495,1,1,2,0,a
-582,Madjo,Aston Villa,AVL,4,5.3,2.3,2.3,16,0.2,95,2,0,0,2,a
-1,Raya,Arsenal,ARS,1,6.2,2.2,4.4,74,42.8,1509,0,0,7,6,a
+1,Raya,Arsenal,ARS,1,6.2,2.2,4.4,74,42.5,1509,0,0,7,6,a
+47,Kamara,Aston Villa,AVL,3,4.9,2.2,3.2,51,0.3,1376,0,1,7,0,a
 460,Willock,Newcastle,NEW,3,5.0,2.2,3.0,48,0.3,892,2,2,4,3,a
 377,Munoz,Liverpool,LIV,3,6.4,2.2,2.9,46,0.6,818,3,2,2,2,a
-91,Pinnock,Coventry City,COV,2,4.5,2.2,2.8,44,0.1,1362,0,0,2,0,a
 69,Scott,Bournemouth,BOU,3,5.9,2.2,3.6,43,2.0,852,1,3,2,5,a
+345,Tanaka,Leeds,LEE,3,4.9,2.2,2.7,43,0.3,1137,0,2,7,0,a
 161,Lavia,Chelsea,CHE,3,5.0,2.2,2.6,39,0.2,968,1,1,2,0,a
 522,Gray,Spurs,TOT,3,4.8,2.2,2.5,38,0.2,974,1,0,3,0,a
-454,Elanga,Newcastle,NEW,3,5.9,2.2,3.0,36,2.1,653,2,1,2,4,a
+454,Elanga,Newcastle,NEW,3,5.9,2.2,3.0,36,2.0,653,2,1,2,4,a
 389,Matheus N.,Man City,MCI,2,5.9,2.2,3.2,35,0.9,790,0,0,3,2,a
-175,van Ewijk,Coventry City,COV,2,3.8,2.2,2.1,34,6.0,1412,0,1,1,0,a
-33,Mings,Aston Villa,AVL,2,4.4,2.2,3.4,31,0.3,617,0,0,4,1,a
+34,Pau,Aston Villa,AVL,2,4.4,2.2,2.5,32,0.4,935,0,1,2,1,a
 506,Udogie,Spurs,TOT,2,4.4,2.2,2.6,29,0.3,451,0,0,3,0,a
-260,Wilson,Leeds,LEE,3,6.1,2.2,1.9,29,1.0,642,0,2,4,0,a
+300,Walton,Ipswich Town,IPS,1,4.4,2.2,2.2,29,0.5,1170,0,0,1,1,a
 247,Hackney,Everton,EVE,3,5.2,2.2,1.8,28,0.1,609,0,1,1,0,a
-583,Chavarria,Chelsea,CHE,2,4.9,2.2,1.7,26,0.2,986,0,1,1,0,a
-430,Mount,Man Utd,MUN,3,5.4,2.2,1.8,20,0.1,511,0,1,1,0,a
-343,James,Leeds,LEE,3,4.9,2.2,2.6,18,0.1,217,1,1,0,2,a
+417,Dalot,Man Utd,MUN,2,4.6,2.2,1.6,27,1.1,1194,0,1,0,0,a
+583,Chavarria,Chelsea,CHE,2,4.9,2.2,1.7,26,0.3,986,0,1,1,0,a
 9,Hincapie,Arsenal,ARS,2,5.2,2.2,1.6,18,0.8,374,1,0,0,0,a
-379,Isak,Liverpool,LIV,4,9.1,2.0,4.9,78,19.8,1319,7,1,7,16,a
+379,Isak,Liverpool,LIV,4,9.1,2.0,4.9,78,18.4,1319,7,1,7,16,a
 261,Iwobi,Fulham,FUL,3,5.4,2.0,3.1,53,0.9,1277,1,1,6,7,a
 455,Tonali,Spurs,TOT,3,5.1,2.0,3.1,46,1.4,1327,0,1,6,2,a
-469,N.Williams,Nott'm Forest,NFO,2,4.7,2.0,2.7,46,4.1,1353,1,1,2,1,a
-67,Rayan,Bournemouth,BOU,3,6.3,2.0,2.6,45,1.7,1375,1,0,5,0,a
-627,Barcola,Liverpool,LIV,3,8.0,2.0,3.2,42,2.2,897,1,5,5,1,d
+469,N.Williams,Nott'm Forest,NFO,2,4.7,2.0,2.7,46,3.9,1353,1,1,2,1,a
+67,Rayan,Bournemouth,BOU,3,6.3,2.0,2.6,45,1.6,1375,1,0,5,0,a
+627,Barcola,Liverpool,LIV,3,8.0,2.0,3.2,42,2.1,897,1,5,5,1,d
 16,Madueke,Arsenal,ARS,3,6.2,2.0,3.0,42,0.7,922,2,1,4,4,a
 244,Armstrong,Everton,EVE,3,5.0,2.0,2.5,42,0.2,1155,1,1,4,1,a
+339,Longstaff,Leeds,LEE,3,4.8,2.0,2.8,37,0.3,672,2,1,5,3,a
 405,N.Gonzalez,Newcastle,NEW,3,5.5,2.0,2.8,36,0.2,829,0,1,4,2,a
 315,Fatawu,Ipswich Town,IPS,3,5.3,2.0,1.9,30,0.1,1039,0,2,1,0,a
 246,Röhl,Everton,EVE,3,4.9,2.0,2.1,29,0.0,1013,0,1,2,0,a
-108,Wilson,Brentford,BRE,4,5.3,2.0,2.2,20,0.2,199,2,0,1,3,i
 632,Ansah,Hull City,HUL,4,4.9,2.0,2.4,12,0.1,175,1,0,0,2,a
-94,Schade,Brentford,BRE,3,5.7,1.8,3.4,58,6.1,1038,4,2,3,6,a
+305,Davis,Ipswich Town,IPS,2,3.9,1.8,2.8,47,4.7,1447,3,2,1,1,a
 390,Rúben,Man City,MCI,2,5.4,1.8,2.7,41,1.6,1342,0,0,4,0,a
 525,Fernandes,Spurs,TOT,3,5.5,1.8,2.6,39,0.6,874,0,1,6,0,a
-313,Clarke,Ipswich Town,IPS,3,5.2,1.8,2.4,38,0.1,572,2,2,1,3,a
-418,Maguire,Man Utd,MUN,2,4.5,1.8,1.9,30,3.8,1359,0,2,1,0,a
-417,Dalot,Man Utd,MUN,2,4.6,1.8,1.6,27,1.1,1194,0,1,0,0,a
+313,Clarke,Ipswich Town,IPS,3,5.1,1.8,2.4,38,0.1,572,2,2,1,3,a
 5,J.Timber,Arsenal,ARS,2,6.5,1.8,2.2,26,1.5,683,1,0,2,0,a
+186,Mason-Clark,Coventry City,COV,3,5.2,1.8,1.7,19,0.1,407,1,0,1,0,a
+422,Mazraoui,Man Utd,MUN,2,4.3,1.8,2.0,18,0.4,436,0,1,1,2,a
 359,Gomez,Liverpool,LIV,2,4.9,1.8,1.9,15,0.1,197,0,0,1,0,a
 207,Mingueza,Crystal Palace,CRY,2,4.2,1.8,1.8,14,0.0,482,0,0,1,0,a
-226,Pickford,Everton,EVE,1,5.5,1.7,2.9,50,7.5,1530,0,0,4,2,a
-61,Truffert,Bournemouth,BOU,2,5.4,1.7,2.9,49,3.0,1513,0,1,5,3,s
+226,Pickford,Everton,EVE,1,5.5,1.7,2.9,50,7.3,1530,0,0,4,2,a
+61,Truffert,Bournemouth,BOU,2,5.4,1.7,2.9,49,2.8,1513,0,1,5,3,s
 650,Affengruber,Fulham,FUL,2,4.3,1.7,3.3,46,0.3,1251,0,0,3,0,a
-316,Emersonn,Ipswich Town,IPS,4,5.3,1.7,3.0,45,2.1,930,3,1,0,6,d
-280,Coyle,Hull City,HUL,2,4.0,1.7,2.7,41,0.5,1027,0,0,5,0,i
+280,Coyle,Hull City,HUL,2,4.0,1.7,2.7,41,0.5,1027,0,0,5,0,d
 526,Solanke,Spurs,TOT,4,5.8,1.7,2.4,39,1.0,998,2,1,5,2,a
 401,Marmoush,Spurs,TOT,4,7.0,1.7,2.3,35,1.5,862,1,1,6,3,a
-415,Dorgu,Man Utd,MUN,3,5.7,1.7,2.5,33,0.3,534,1,2,1,2,d
-267,Lukić,Ipswich Town,IPS,3,4.9,1.7,2.4,29,0.1,964,0,1,1,0,a
-601,Williams-Barnett,Spurs,TOT,3,4.4,1.7,3.1,25,0.5,413,1,1,2,3,a
+601,Williams-Barnett,Spurs,TOT,3,4.4,1.7,3.1,25,0.6,413,1,1,2,3,a
 17,Merino,Arsenal,ARS,3,5.6,1.7,1.4,22,0.3,463,0,1,2,0,a
 238,Grealish,Everton,EVE,3,6.5,1.7,1.6,21,0.3,814,0,0,1,1,n
 548,Rigg,Sunderland,SUN,3,4.7,1.7,1.8,18,0.0,520,0,0,2,0,d
 520,Bergvall,Spurs,TOT,3,5.3,1.7,1.9,17,0.1,250,1,0,1,1,a
-268,King,Fulham,FUL,3,5.1,1.5,3.6,50,1.0,1063,2,2,6,4,i
+591,Enciso,Ipswich Town,IPS,3,5.5,1.6,3.2,54,0.8,1332,2,3,0,6,a
+415,Dorgu,Man Utd,MUN,3,5.7,1.6,2.5,33,0.3,534,1,2,1,2,d
+347,Nmecha,Leeds,LEE,4,5.2,1.6,1.5,22,0.3,274,0,2,1,0,a
+655,Gboho,Coventry City,COV,3,5.5,1.6,2.3,21,0.0,460,1,0,1,1,a
+162,Andrey Santos,Man Utd,MUN,3,4.6,1.6,1.6,19,0.4,582,0,0,0,0,a
+310,Matusiwa,Ipswich Town,IPS,3,4.9,1.6,1.8,14,0.0,288,0,1,1,0,a
+268,King,Fulham,FUL,3,5.1,1.5,3.6,50,0.9,1063,2,2,6,4,i
 499,Pedro Porro,Spurs,TOT,2,5.3,1.5,3.0,36,5.1,825,0,1,4,3,a
 203,Canvot,Crystal Palace,CRY,2,4.7,1.5,1.9,25,0.1,1093,0,0,1,0,a
-347,Nmecha,Leeds,LEE,4,5.2,1.5,1.5,22,0.3,274,0,2,1,0,a
-655,Gboho,Coventry City,COV,3,5.5,1.5,2.3,21,0.0,460,1,0,1,1,a
-186,Mason-Clark,Coventry City,COV,3,5.2,1.5,1.7,19,0.1,407,1,0,1,0,a
-440,Zirkzee,Man Utd,MUN,4,5.3,1.5,1.5,19,0.4,348,1,0,0,1,a
-422,Mazraoui,Man Utd,MUN,2,4.3,1.5,2.0,18,0.3,436,0,1,1,2,a
 635,Larsson,Fulham,FUL,3,5.0,1.5,1.6,18,0.0,216,1,0,1,0,a
 638,Norton-Cuffy,Hull City,HUL,2,3.9,1.5,1.2,15,0.4,541,0,0,1,0,s
 450,Livramento,Newcastle,NEW,2,4.8,1.5,2.3,14,0.0,183,0,1,1,1,i
 668,Tutierov,Sunderland,SUN,3,4.6,1.5,2.2,11,0.0,224,0,1,1,0,a
 122,Minteh,Brighton,BHA,3,5.8,1.5,1.8,11,0.1,95,1,0,0,0,a
-6,Saliba,Arsenal,ARS,2,5.9,1.5,3.0,9,1.5,270,0,0,0,0,a
-170,Emegha,Chelsea,CHE,4,4.9,1.4,4.7,28,0.5,255,4,0,0,5,i
+6,Saliba,Arsenal,ARS,2,6.0,1.5,3.0,9,1.8,270,0,0,0,0,a
+267,Lukić,Ipswich Town,IPS,3,4.9,1.4,2.4,29,0.1,964,0,1,1,0,a
+170,Emegha,Chelsea,CHE,4,4.9,1.4,4.7,28,0.4,255,4,0,0,5,i
+102,Yarmoliuk,Brentford,BRE,3,4.6,1.4,1.9,26,0.3,630,1,2,2,1,a
+640,Flemming,Ipswich Town,IPS,4,5.4,1.4,1.6,24,0.1,466,2,0,1,0,a
+440,Zirkzee,Man Utd,MUN,4,5.3,1.4,1.5,19,0.4,348,1,0,0,1,a
 152,Palestra,Chelsea,CHE,2,5.2,1.4,2.2,18,0.5,330,0,0,2,0,a
-136,Welbeck,Chelsea,CHE,4,5.7,1.4,1.2,18,0.6,424,0,0,1,0,a
-233,Mykolenko,Everton,EVE,2,4.5,1.3,3.2,51,2.0,1416,0,1,4,4,a
+136,Welbeck,Chelsea,CHE,4,5.7,1.4,1.2,18,0.7,424,0,0,1,0,a
+233,Mykolenko,Everton,EVE,2,4.4,1.3,3.2,51,1.9,1416,0,1,4,4,a
 397,Semenyo,Man City,MCI,3,8.1,1.3,3.8,45,5.1,765,2,3,4,2,a
-222,Strand Larsen,Crystal Palace,CRY,4,5.9,1.3,3.2,41,0.4,735,3,2,1,3,a
+222,Strand Larsen,Crystal Palace,CRY,4,5.8,1.3,3.2,41,0.4,735,3,2,1,3,a
 369,Ngumoha,Liverpool,LIV,3,5.7,1.3,2.0,30,0.7,516,1,1,1,2,a
-640,Flemming,Ipswich Town,IPS,4,5.4,1.3,1.6,24,0.1,466,2,0,1,0,a
 77,Adli,Bournemouth,BOU,3,4.8,1.3,2.1,19,0.0,212,1,0,2,2,a
-162,Andrey Santos,Man Utd,MUN,3,4.6,1.3,1.6,19,0.4,582,0,0,0,0,a
 241,McNeil,Crystal Palace,CRY,3,5.2,1.3,1.4,18,0.1,585,0,0,1,0,a
 549,Talbi,Sunderland,SUN,3,5.2,1.3,1.9,17,0.1,501,0,0,3,0,i
 643,Chilwell,Crystal Palace,CRY,2,4.3,1.3,2.7,16,0.2,314,1,0,1,0,i
 78,Kroupi.Jr,Bournemouth,BOU,3,7.3,1.3,1.5,15,0.6,328,0,1,1,0,a
-310,Matusiwa,Ipswich Town,IPS,3,4.9,1.3,1.8,14,0.0,288,0,1,1,0,a
-8,Calafiori,Arsenal,ARS,2,5.5,1.2,4.3,65,36.5,1088,1,3,6,3,a
-356,Virgil,Liverpool,LIV,2,6.4,1.2,4.0,56,11.2,1260,0,0,5,1,d
+8,Calafiori,Arsenal,ARS,2,5.5,1.2,4.3,65,34.8,1088,1,3,6,3,a
+356,Virgil,Liverpool,LIV,2,6.4,1.2,4.0,56,10.9,1260,0,0,5,1,d
 258,Castagne,Fulham,FUL,2,4.5,1.2,3.6,51,0.8,1007,0,2,5,4,a
 257,Bassey,Fulham,FUL,2,4.5,1.2,2.8,44,0.9,1440,0,1,3,1,a
 254,Robinson,Fulham,FUL,2,4.3,1.2,2.7,40,0.9,1157,0,1,3,3,a
-242,George,Everton,EVE,3,5.5,1.2,2.2,38,0.3,867,1,1,3,3,a
+242,George,Everton,EVE,3,5.4,1.2,2.2,38,0.3,867,1,1,3,3,a
 465,Osula,Newcastle,NEW,4,5.8,1.2,2.5,30,0.4,670,1,2,3,3,a
-599,Cherif,Coventry City,COV,4,5.0,1.2,2.0,26,0.3,471,1,1,1,3,a
-102,Yarmoliuk,Brentford,BRE,3,4.6,1.2,1.9,26,0.3,630,1,2,2,1,a
 491,Igor Jesus,Nott'm Forest,NFO,4,5.6,1.2,2.1,25,1.1,573,2,0,1,2,a
 125,Georginio,Brighton,BHA,4,5.1,1.2,1.8,23,0.3,442,0,2,3,0,a
 471,Milenković,Nott'm Forest,NFO,2,5.4,1.2,2.2,22,0.7,834,0,1,1,0,a
 516,Bentancur,Spurs,TOT,3,5.4,1.2,2.1,21,0.1,676,0,0,3,0,a
 617,Cho,Hull City,HUL,3,5.0,1.2,1.5,20,0.0,348,1,0,1,0,a
 568,Barco,Chelsea,CHE,3,5.3,1.2,1.2,10,0.1,142,0,1,0,0,a
-229,Tarkowski,Everton,EVE,2,6.1,1.0,4.1,58,10.8,1209,1,1,4,7,a
-336,Okafor,Leeds,LEE,3,5.6,1.0,3.5,49,0.6,763,4,0,4,4,a
-37,Lindelöf,Aston Villa,AVL,2,4.5,1.0,2.3,32,0.4,1226,0,0,2,1,i
+661,Balcombe,Brentford,BRE,1,4.0,1.2,6.0,6,0.2,90,0,0,1,0,a
+229,Tarkowski,Everton,EVE,2,6.1,1.0,4.1,58,10.5,1209,1,1,4,7,a
+94,Schade,Brentford,BRE,3,5.7,1.0,3.4,58,6.0,1038,4,2,3,6,a
+316,Emersonn,Ipswich Town,IPS,4,5.3,1.0,3.0,45,2.0,930,3,1,0,6,d
 588,Khalaili,Crystal Palace,CRY,2,4.9,1.0,1.8,30,0.2,994,1,0,1,0,a
 644,Timber,Crystal Palace,CRY,3,4.9,1.0,2.6,26,0.0,598,0,2,1,0,i
+599,Cherif,Coventry City,COV,4,5.0,1.0,2.0,26,0.3,471,1,1,1,3,a
 184,Grimes,Coventry City,COV,3,4.7,1.0,1.9,26,0.1,958,0,0,2,0,a
 97,Jensen,Brentford,BRE,3,5.4,1.0,1.8,24,0.1,445,0,2,2,0,a
+100,Carvalho,Brentford,BRE,3,5.0,1.0,2.8,17,0.0,25,2,1,0,0,a
 25,Gyökeres,Arsenal,ARS,4,6.9,1.0,1.3,17,2.7,338,0,1,2,0,a
 585,Herrington,Hull City,HUL,2,3.9,1.0,1.5,16,0.5,500,0,0,0,0,a
 543,Diarra,Sunderland,SUN,3,5.3,1.0,1.9,13,0.0,240,0,1,1,0,a
@@ -296,55 +295,51 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 521,Kulusevski,Spurs,TOT,3,6.5,1.0,1.0,10,0.0,83,0,0,0,0,a
 42,Guessand,Crystal Palace,CRY,3,5.3,1.0,1.5,9,0.0,157,0,0,0,0,a
 266,Cairney,Fulham,FUL,3,4.9,1.0,0.9,9,0.0,204,0,0,0,0,a
-661,Balcombe,Brentford,BRE,1,4.0,1.0,6.0,6,0.1,90,0,0,1,0,a
-31,Konsa,Arsenal,ARS,2,4.5,0.8,4.8,63,15.8,1091,1,0,5,7,a
-399,Cherki,Man City,MCI,3,7.4,0.8,4.3,60,17.2,695,5,2,3,9,a
+416,De Ligt,Man Utd,MUN,2,4.9,1.0,2.3,7,0.1,256,0,0,0,0,d
+31,Konsa,Arsenal,ARS,2,4.5,0.8,4.8,63,15.2,1091,1,0,5,7,a
+399,Cherki,Man City,MCI,3,7.4,0.8,4.3,60,16.9,695,5,2,3,9,a
 101,Henderson,Chelsea,CHE,3,4.9,0.8,3.4,34,0.7,773,2,1,1,3,a
+562,Maeda,Ipswich Town,IPS,3,5.1,0.8,1.9,26,0.1,676,1,0,0,0,a
 570,Palacios,Fulham,FUL,3,5.2,0.8,1.8,25,0.1,478,1,1,0,1,a
 46,Barkley,Aston Villa,AVL,3,4.8,0.8,1.4,21,0.2,517,0,0,2,0,a
-100,Carvalho,Brentford,BRE,3,5.0,0.8,2.8,17,0.0,25,2,1,0,0,a
 381,Koumas,Liverpool,LIV,3,4.8,0.8,1.1,15,0.0,186,0,0,0,0,a
+420,Yoro,Man Utd,MUN,2,4.8,0.8,1.1,12,0.4,630,0,0,0,0,i
 263,Kevin,Fulham,FUL,3,5.1,0.8,1.2,10,0.0,235,0,0,0,0,a
 478,Netz,Nott'm Forest,NFO,2,4.4,0.8,1.0,9,0.0,270,0,0,0,0,a
 74,Brooks,Bournemouth,BOU,3,4.9,0.8,0.9,9,0.0,171,0,0,0,0,a
+306,Greaves,Ipswich Town,IPS,2,3.8,0.8,0.9,9,1.1,727,0,0,0,0,a
 641,Bard,Leeds,LEE,2,4.5,0.8,1.1,8,0.0,250,0,0,0,0,a
-416,De Ligt,Man Utd,MUN,2,4.9,0.8,2.3,7,0.1,256,0,0,0,0,d
+421,Heaven,Man Utd,MUN,2,4.2,0.8,0.7,6,0.2,352,0,0,0,0,a
 204,Mitchell,Crystal Palace,CRY,2,4.2,0.7,2.7,38,2.4,1188,2,0,1,3,a
-335,Stach,Leeds,LEE,3,5.9,0.7,2.7,38,1.3,799,1,0,3,3,d
-619,Palacios,Ipswich Town,IPS,3,4.9,0.7,2.8,34,0.0,868,0,0,0,0,i
 75,Christie,Bournemouth,BOU,3,5.0,0.7,1.9,29,0.0,623,0,1,4,1,a
-569,Gonzalo,Fulham,FUL,4,5.6,0.7,1.8,29,2.0,1021,1,0,6,0,a
-562,Maeda,Ipswich Town,IPS,3,5.1,0.7,1.9,26,0.1,676,1,0,0,0,a
+569,Gonzalo,Fulham,FUL,4,5.5,0.7,1.8,29,2.0,1021,1,0,6,0,a
 224,Nketiah,Crystal Palace,CRY,4,5.2,0.7,1.7,22,0.3,383,1,1,1,0,a
 7,Lewis-Skelly,Arsenal,ARS,3,5.2,0.7,1.5,18,0.4,501,0,0,3,0,a
-618,Goretzka,Aston Villa,AVL,3,5.9,0.7,1.9,17,0.0,304,1,0,1,0,i
-104,Onyeka,Coventry City,COV,3,4.7,0.7,1.5,17,0.1,518,0,0,1,0,a
-431,Amad,Man Utd,MUN,3,5.6,0.7,1.6,13,0.3,474,0,0,0,0,a
 130,Wieffer,Brighton,BHA,2,4.8,0.7,1.7,12,0.1,358,0,0,1,1,a
-306,Greaves,Ipswich Town,IPS,2,3.8,0.7,0.9,9,1.1,727,0,0,0,0,a
 357,Frimpong,Liverpool,LIV,2,5.1,0.7,0.8,9,1.1,381,0,0,0,0,a
 231,Keane,Everton,EVE,2,4.6,0.7,1.1,8,0.5,323,0,0,0,0,a
-435,Lacey,Man Utd,MUN,3,4.9,0.7,1.0,7,0.1,98,0,0,0,0,a
 559,Bamba,Newcastle,NEW,3,4.7,0.7,1.0,7,0.1,77,0,0,0,0,a
-421,Heaven,Man Utd,MUN,2,4.2,0.7,0.7,6,0.2,352,0,0,0,0,a
-626,Zepa,Fulham,FUL,3,4.4,0.7,1.3,4,0.3,82,0,0,0,0,a
-200,Lacroix,Chelsea,CHE,2,5.8,0.6,3.0,27,3.7,724,0,1,1,0,a
+626,Zepa,Fulham,FUL,3,4.3,0.7,1.3,4,0.3,82,0,0,0,0,a
+336,Okafor,Leeds,LEE,3,5.6,0.6,3.5,49,0.6,763,4,0,4,4,a
+335,Stach,Leeds,LEE,3,5.9,0.6,2.7,38,1.2,799,1,0,3,3,d
+176,Dasilva,Coventry City,COV,2,4.0,0.6,2.4,33,1.0,1109,1,1,1,3,a
+37,Lindelöf,Aston Villa,AVL,2,4.5,0.6,2.3,32,0.4,1226,0,0,2,1,i
+200,Lacroix,Chelsea,CHE,2,5.8,0.6,3.0,27,3.8,724,0,1,1,0,a
+618,Goretzka,Aston Villa,AVL,3,5.9,0.6,1.9,17,0.0,304,1,0,1,0,i
+320,Akpom,Ipswich Town,IPS,4,4.9,0.6,1.4,15,0.6,174,1,0,0,0,a
+431,Amad,Man Utd,MUN,3,5.6,0.6,1.6,13,0.3,474,0,0,0,0,a
 490,Wood,Nott'm Forest,NFO,4,5.6,0.6,1.0,13,0.6,204,0,0,0,0,i
-176,Dasilva,Coventry City,COV,2,4.0,0.5,2.4,33,1.0,1109,1,1,1,3,a
+182,Amenda,Coventry City,COV,2,3.8,0.6,1.2,7,0.5,497,0,0,0,0,a
+435,Lacey,Man Utd,MUN,3,4.9,0.6,1.0,7,0.1,98,0,0,0,0,a
 514,Tel,Spurs,TOT,3,5.6,0.5,2.5,27,0.2,581,1,0,3,3,a
 398,Foden,Man City,MCI,3,6.7,0.5,2.2,26,1.4,494,1,2,0,3,a
 576,Stroud,Hull City,HUL,3,4.8,0.5,2.2,24,0.1,700,0,1,3,0,i
-337,Aaronson,Leeds,LEE,3,5.1,0.5,1.8,22,0.3,379,1,0,2,1,i
 519,Gallagher,Spurs,TOT,3,5.2,0.5,1.8,21,0.1,471,1,0,2,0,a
 209,Johnson,Everton,EVE,3,5.7,0.5,1.3,19,0.1,444,0,0,2,0,a
-320,Akpom,Ipswich Town,IPS,4,4.9,0.5,1.4,15,0.6,174,1,0,0,0,a
 269,Sessegnon,Fulham,FUL,2,4.3,0.5,1.4,14,0.2,402,1,0,0,0,i
 614,Hadjam,Brighton,BHA,2,4.5,0.5,1.7,12,0.0,115,1,0,0,0,a
-318,Philogene,Ipswich Town,IPS,3,5.3,0.5,1.3,12,0.1,380,0,0,0,0,a
-420,Yoro,Man Utd,MUN,2,4.8,0.5,1.1,12,0.4,630,0,0,0,0,i
 406,Kovačić,Man City,MCI,3,5.3,0.5,1.7,10,0.1,173,0,1,0,1,i
 81,Rodríguez,Bournemouth,BOU,4,6.0,0.5,1.0,9,0.2,78,0,0,0,0,a
-182,Amenda,Coventry City,COV,2,3.8,0.5,1.2,7,0.4,497,0,0,0,0,a
 364,Tsimikas,Liverpool,LIV,2,4.8,0.5,1.2,7,0.1,144,0,0,0,0,a
 243,Alcaraz,Everton,EVE,3,4.7,0.5,0.8,7,0.1,64,0,0,0,0,a
 120,Svoboda,Brighton,BHA,2,5.0,0.5,1.2,5,0.1,96,0,0,0,0,a
@@ -352,15 +347,20 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 20,Dowman,Arsenal,ARS,3,5.2,0.5,0.8,5,0.1,123,0,0,0,0,a
 285,McNair,Hull City,HUL,2,3.9,0.5,1.0,4,0.1,70,0,0,0,0,a
 636,Ángel,Fulham,FUL,3,5.0,0.5,0.8,3,0.0,99,0,0,0,0,a
+619,Palacios,Ipswich Town,IPS,3,4.9,0.4,2.8,34,0.0,868,0,0,0,0,i
+611,Wan-Bissaka,Aston Villa,AVL,2,4.5,0.4,2.6,23,0.2,389,0,0,2,2,a
+337,Aaronson,Leeds,LEE,3,5.1,0.4,1.8,22,0.3,379,1,0,2,1,i
+104,Onyeka,Coventry City,COV,3,4.7,0.4,1.5,17,0.1,518,0,0,1,0,a
+318,Philogene,Ipswich Town,IPS,3,5.3,0.4,1.3,12,0.1,380,0,0,0,0,a
+419,Martinez,Man Utd,MUN,2,4.8,0.4,0.9,10,0.8,791,0,0,0,0,d
+309,Núñez,Ipswich Town,IPS,3,4.7,0.4,2.0,8,0.1,152,0,0,0,0,a
 482,Hudson-Odoi,Nott'm Forest,NFO,3,5.7,0.4,0.9,6,0.1,89,0,0,0,0,a
 593,Dedić,Newcastle,NEW,2,4.3,0.3,2.4,31,0.7,811,0,2,2,4,a
 447,Botman,Newcastle,NEW,2,5.0,0.3,2.9,29,0.5,664,1,0,1,0,a
-649,Maitland-Niles,Everton,EVE,2,4.3,0.3,4.7,28,0.9,374,1,1,2,2,a
+649,Maitland-Niles,Everton,EVE,2,4.3,0.3,4.7,28,0.8,374,1,1,2,2,a
 464,Wissa,Newcastle,NEW,4,5.7,0.3,1.7,25,5.5,776,1,1,2,2,a
-611,Wan-Bissaka,Aston Villa,AVL,2,4.5,0.3,2.6,23,0.2,389,0,0,2,2,a
 340,Gelhardt,Hull City,HUL,3,5.0,0.3,1.9,15,0.0,138,1,0,0,1,a
 72,Gannon-Doak,Bournemouth,BOU,3,4.7,0.3,1.0,10,0.0,105,0,0,0,0,a
-309,Núñez,Ipswich Town,IPS,3,4.7,0.3,2.0,8,0.1,152,0,0,0,0,a
 62,Diakité,Bournemouth,BOU,2,4.9,0.3,1.0,7,0.1,57,0,0,0,0,a
 646,Fofana,Sunderland,SUN,3,5.3,0.3,1.0,7,0.0,195,0,0,0,0,a
 600,Osman,Brighton,BHA,3,4.9,0.3,1.0,6,0.0,56,0,0,0,0,a
@@ -371,7 +371,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 542,E.Le Fée,Sunderland,SUN,3,5.6,0.2,4.2,50,1.5,1021,3,1,4,5,d
 486,McAtee,Nott'm Forest,NFO,3,5.5,0.2,2.8,36,0.1,1019,0,0,2,1,a
 552,Brobbey,Sunderland,SUN,4,5.6,0.2,3.7,33,3.1,664,3,1,3,3,i
-327,Bijol,Leeds,LEE,2,4.9,0.2,3.7,22,0.5,259,0,0,2,2,a
+327,Bijol,Leeds,LEE,2,4.8,0.2,3.7,22,0.4,259,0,0,2,2,a
 145,Fofana,Chelsea,CHE,2,5.0,0.2,2.4,22,0.2,652,0,1,1,2,a
 71,Cook,Bournemouth,BOU,3,4.8,0.2,1.6,21,0.1,458,0,1,4,0,a
 575,Yirenkyi,Coventry City,COV,3,4.6,0.2,1.5,20,0.1,725,0,0,3,0,s
@@ -379,14 +379,12 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 498,Senesi,Spurs,TOT,2,5.6,0.2,2.8,14,2.6,358,0,0,1,0,a
 446,Schär,Newcastle,NEW,2,4.8,0.2,2.2,13,0.2,228,0,0,1,0,a
 461,Touré,Newcastle,NEW,3,5.6,0.2,1.7,12,0.1,132,1,0,0,0,a
-195,Simms,Coventry City,COV,4,4.7,0.2,2.2,11,0.5,143,1,0,0,1,a
-51,George Hemmings,Aston Villa,AVL,3,4.2,0.2,1.6,11,0.7,317,0,0,1,0,a
+51,George Hemmings,Aston Villa,AVL,3,4.2,0.2,1.6,11,0.8,317,0,0,1,0,a
 164,Quenda,Chelsea,CHE,3,5.2,0.2,1.2,11,0.0,134,0,0,1,0,a
 329,Rodon,Leeds,LEE,2,4.2,0.2,2.0,10,0.4,218,0,0,1,0,a
-419,Martinez,Man Utd,MUN,2,4.8,0.2,0.9,10,0.8,791,0,0,0,0,d
 19,Zubimendi,Arsenal,ARS,3,5.2,0.2,1.0,8,0.4,107,0,0,0,0,a
 596,Ruggeri,Aston Villa,AVL,2,4.3,0.2,1.4,7,0.0,159,0,0,0,0,a
-212,Hughes,Crystal Palace,CRY,3,4.2,0.2,1.0,5,4.5,44,0,0,0,0,a
+212,Hughes,Crystal Palace,CRY,3,4.1,0.2,1.0,5,4.6,44,0,0,0,0,a
 493,Kalimuendo,Nott'm Forest,NFO,4,5.3,0.2,1.0,5,0.0,67,0,0,0,0,a
 648,Bahoya,Leeds,LEE,3,4.7,0.2,1.0,4,0.0,12,0,0,0,0,a
 628,Allan,Man City,MCI,3,6.0,0.2,1.0,4,0.0,41,0,0,0,0,a
@@ -406,20 +404,22 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 12,Saka,Arsenal,ARS,3,9.4,0.0,5.3,37,4.5,596,3,0,4,4,i
 544,Xhaka,Sunderland,SUN,3,5.2,0.0,3.3,33,1.5,813,0,1,2,5,i
 148,Hato,Chelsea,CHE,2,4.4,0.0,4.2,25,0.4,412,0,3,2,2,i
-605,Yalcouyé,Brighton,BHA,3,4.2,0.0,2.5,25,1.3,322,2,0,1,1,i
+605,Yalcouyé,Brighton,BHA,3,4.2,0.0,2.5,25,1.2,322,2,0,1,1,i
 240,Iroegbunam,Hull City,HUL,3,4.9,0.0,2.7,24,0.0,405,1,1,0,3,i
 93,Schuster,Brentford,BRE,2,4.3,0.0,5.5,22,0.3,298,0,1,1,3,i
 492,Awoniyi,Coventry City,COV,4,5.3,0.0,2.3,21,0.2,487,2,0,0,3,i
+108,Wilson,Brentford,BRE,4,5.3,0.0,2.2,20,0.2,199,2,0,1,3,i
 462,Steur,Newcastle,NEW,3,4.6,0.0,1.6,14,0.0,372,0,0,2,0,a
 199,Benitez,Crystal Palace,CRY,1,4.4,0.0,2.6,13,0.1,450,0,0,1,0,a
 11,Mosquera,Arsenal,ARS,2,5.0,0.0,6.0,12,1.0,168,0,0,2,0,a
 84,Collins,Brentford,BRE,2,5.4,0.0,2.8,11,0.6,241,0,0,1,0,i
+195,Simms,Coventry City,COV,4,4.7,0.0,2.2,11,0.5,143,1,0,0,1,a
 403,Sávio,Spurs,TOT,3,6.4,0.0,2.2,11,0.2,355,0,0,2,0,i
 371,Gravenberch,Liverpool,LIV,3,5.8,0.0,1.6,11,0.7,341,0,1,1,0,i
 473,Aina,Nott'm Forest,NFO,2,4.0,0.0,1.4,10,1.0,441,0,0,1,0,a
 560,Penders,Chelsea,CHE,1,4.4,0.0,2.2,9,0.2,285,0,0,1,0,a
 90,Hickey,Brentford,BRE,2,4.4,0.0,0.9,9,0.0,350,0,0,0,0,i
-508,Davies,Spurs,TOT,2,3.8,0.0,4.0,8,0.9,22,1,0,0,0,a
+508,Davies,Spurs,TOT,2,3.8,0.0,4.0,8,1.0,22,1,0,0,0,a
 131,Baleba,Man Utd,MUN,3,4.8,0.0,2.0,8,0.1,232,0,0,0,0,i
 439,Šeško,Man Utd,MUN,4,6.8,0.0,2.0,8,0.9,76,1,0,0,0,i
 564,Scherpen,Ipswich Town,IPS,1,4.3,0.0,1.8,7,0.4,360,0,0,0,0,a
@@ -428,7 +428,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 563,Morita,Hull City,HUL,3,4.9,0.0,1.0,5,0.0,106,0,0,0,0,i
 637,Vaz,Hull City,HUL,4,5.0,0.0,1.0,5,0.1,50,0,0,0,0,a
 463,Woltemade,Newcastle,NEW,4,5.9,0.0,4.0,4,0.4,19,0,1,0,0,u
-487,Dominguez,Nott'm Forest,NFO,3,4.7,0.0,2.0,4,0.0,74,0,0,1,0,d
+487,Dominguez,Nott'm Forest,NFO,3,4.7,0.0,2.0,4,0.0,74,0,0,1,0,a
 56,Abraham,Aston Villa,AVL,4,5.5,0.0,1.0,4,0.2,71,0,0,0,0,a
 160,Garnacho,Aston Villa,AVL,3,5.6,0.0,1.0,4,0.2,34,0,0,0,0,a
 255,J.Cuenca,Fulham,FUL,2,4.4,0.0,1.5,3,0.0,156,0,0,0,0,a
@@ -447,12 +447,12 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 208,Sarr,Crystal Palace,CRY,3,6.1,0.0,1.0,2,0.5,15,0,0,0,0,i
 248,Beto,Everton,EVE,4,5.4,0.0,1.0,2,0.4,31,0,0,0,0,u
 281,Drameh,Hull City,HUL,2,4.0,0.0,1.0,2,0.0,65,0,0,0,0,u
-308,Furlong,Ipswich Town,IPS,2,3.9,0.0,1.0,2,0.4,107,0,0,0,0,i
+308,Furlong,Ipswich Town,IPS,2,3.8,0.0,1.0,2,0.4,107,0,0,0,0,i
 321,Walle Egeli,Ipswich Town,IPS,4,4.3,0.0,1.0,2,2.0,19,0,0,0,0,a
 395,Lewis,Man City,MCI,2,4.2,0.0,1.0,2,0.2,101,0,0,0,0,a
 621,McAidoo,Man City,MCI,3,4.3,0.0,0.7,2,0.1,32,0,0,0,0,a
 2,Arrizabalaga,Arsenal,ARS,1,4.9,0.0,1.0,1,0.1,20,0,0,0,0,a
-29,M.Bizot,Aston Villa,AVL,1,4.5,0.0,1.0,1,0.1,90,0,0,0,0,a
+29,M.Bizot,Aston Villa,AVL,1,4.4,0.0,1.0,1,0.1,90,0,0,0,0,a
 35,Bogarde,Aston Villa,AVL,3,4.8,0.0,1.0,1,0.0,16,0,0,0,0,a
 573,Sanchez,Bournemouth,BOU,2,4.3,0.0,1.0,1,0.1,18,0,0,0,0,i
 89,Henry,Brentford,BRE,2,4.3,0.0,1.0,1,0.1,2,0,0,0,0,i
@@ -461,15 +461,15 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 177,Kesler-Hayden,Coventry City,COV,2,3.9,0.0,1.0,1,0.0,3,0,0,0,0,a
 179,Latibeaudiere,Coventry City,COV,2,3.9,0.0,1.0,1,0.0,1,0,0,0,0,a
 206,Chadi Riad,Crystal Palace,CRY,2,4.3,0.0,1.0,1,0.0,72,0,0,0,0,i
-556,Targett,Hull City,HUL,2,3.8,0.0,1.0,1,0.9,5,0,0,0,0,i
+556,Targett,Hull City,HUL,2,3.8,0.0,1.0,1,1.0,5,0,0,0,0,i
 396,Vitor Reis,Man City,MCI,2,4.4,0.0,1.0,1,0.0,1,0,0,0,0,a
 622,Braithwaite,Man City,MCI,2,3.9,0.0,1.0,1,0.2,1,0,0,0,0,a
 578,Mudryk,Spurs,TOT,3,5.2,0.0,1.0,1,0.0,16,0,0,0,0,i
 547,Mundle,Sunderland,SUN,3,4.8,0.0,1.0,1,0.0,1,0,0,0,0,i
 594,David,Brighton,BHA,4,5.9,0.0,0.5,1,0.2,23,0,0,0,0,a
 21,Nørgaard,Everton,EVE,3,4.8,0.0,0.5,1,0.0,10,0,0,0,0,i
-535,Alderete,Sunderland,SUN,2,4.8,0.0,0.2,1,0.1,209,0,0,0,0,d
-3,Meslier,Arsenal,ARS,1,4.9,0.0,0.0,0,0.0,0,0,0,0,0,a
+535,Alderete,Sunderland,SUN,2,4.7,0.0,0.2,1,0.1,209,0,0,0,0,d
+3,Meslier,Arsenal,ARS,1,4.8,0.0,0.0,0,0.0,0,0,0,0,0,a
 18,Martinelli,Arsenal,ARS,3,6.3,0.0,0.0,0,0.1,0,0,0,0,0,u
 22,Nwaneri,Arsenal,ARS,3,5.4,0.0,0.0,0,0.0,0,0,0,0,0,u
 23,Fábio Vieira,Arsenal,ARS,3,5.5,0.0,0.0,0,0.0,0,0,0,0,0,u
@@ -483,7 +483,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 49,Iling Jr,Aston Villa,AVL,3,5.0,0.0,0.0,0,0.0,0,0,0,0,0,u
 50,Burrowes,Aston Villa,AVL,3,4.3,0.0,0.0,0,0.4,0,0,0,0,0,a
 55,Watkins,Aston Villa,AVL,4,7.8,0.0,0.0,0,2.1,0,0,0,0,0,u
-606,Rowe,Aston Villa,AVL,2,4.0,0.0,0.0,0,0.1,0,0,0,0,0,a
+606,Rowe,Aston Villa,AVL,2,3.9,0.0,0.0,0,0.1,0,0,0,0,0,a
 607,Lynch,Aston Villa,AVL,3,4.5,0.0,0.0,0,0.0,0,0,0,0,0,u
 667,Wright,Aston Villa,AVL,1,4.0,0.0,0.0,0,0.4,0,0,0,0,0,a
 672,Cissé,Aston Villa,AVL,2,4.5,0.0,0.0,0,0.0,0,0,0,0,0,a
@@ -499,7 +499,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 103,Dasilva,Brentford,BRE,3,4.8,0.0,0.0,0,0.0,0,0,0,0,0,a
 107,Furo,Brentford,BRE,4,4.4,0.0,0.0,0,0.4,0,0,0,0,0,d
 660,Fredrick,Brentford,BRE,2,4.0,0.0,0.0,0,0.0,0,0,0,0,0,a
-111,Steele,Brighton,BHA,1,3.8,0.0,0.0,0,2.9,0,0,0,0,0,a
+111,Steele,Brighton,BHA,1,3.8,0.0,0.0,0,3.1,0,0,0,0,0,a
 117,Coppola,Brighton,BHA,2,4.5,0.0,0.0,0,0.0,0,0,0,0,0,a
 118,Igor,Brighton,BHA,2,4.5,0.0,0.0,0,0.0,0,0,0,0,0,u
 121,Mitoma,Brighton,BHA,3,5.9,0.0,0.0,0,0.0,0,0,0,0,0,i
@@ -522,6 +522,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 561,Anselmino,Chelsea,CHE,2,4.5,0.0,0.0,0,0.0,0,0,0,0,0,i
 669,Sharman-Lowe,Chelsea,CHE,1,3.9,0.0,0.0,0,0.1,0,0,0,0,0,a
 670,Subuloye,Chelsea,CHE,2,4.0,0.0,0.0,0,0.0,0,0,0,0,0,a
+690,Watson,Chelsea,CHE,3,4.5,0.0,0.0,0,0.0,0,0,0,0,0,a
 171,Dovin,Coventry City,COV,1,4.0,0.0,0.0,0,0.6,0,0,0,0,0,u
 172,Wilson,Coventry City,COV,1,4.3,0.0,0.0,0,0.3,0,0,0,0,0,a
 174,Kitching,Coventry City,COV,2,4.0,0.0,0.0,0,0.2,0,0,0,0,0,u
@@ -547,6 +548,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 225,Uche,Crystal Palace,CRY,4,5.0,0.0,0.0,0,0.0,0,0,0,0,0,u
 555,Matthews,Crystal Palace,CRY,1,3.9,0.0,0.0,0,1.4,0,0,0,0,0,a
 686,Benetton,Crystal Palace,CRY,1,4.0,0.0,0.0,0,0.0,0,0,0,0,0,a
+691,Benamar,Crystal Palace,CRY,2,4.0,0.0,0.0,0,0.0,0,0,0,0,0,a
 227,Travers,Everton,EVE,1,5.0,0.0,0.0,0,0.0,0,0,0,0,0,a
 228,King,Everton,EVE,1,4.4,0.0,0.0,0,0.0,0,0,0,0,0,a
 234,Patterson,Everton,EVE,2,4.5,0.0,0.0,0,0.0,0,0,0,0,0,u
@@ -555,7 +557,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 676,G. Pickford,Everton,EVE,1,4.0,0.0,0.0,0,0.1,0,0,0,0,0,a
 251,Lecomte,Fulham,FUL,1,3.9,0.0,0.0,0,0.8,0,0,0,0,0,i
 252,McNally,Fulham,FUL,1,4.0,0.0,0.0,0,0.1,0,0,0,0,0,u
-272,Kusi-Asare,Fulham,FUL,4,4.2,0.0,0.0,0,3.6,0,0,0,0,0,a
+272,Kusi-Asare,Fulham,FUL,4,4.2,0.0,0.0,0,3.8,0,0,0,0,0,a
 610,De Fougerolles,Fulham,FUL,2,4.0,0.0,0.0,0,0.0,0,0,0,0,0,u
 674,Kaiser,Fulham,FUL,1,4.0,0.0,0.0,0,0.0,0,0,0,0,0,a
 680,Casey,Fulham,FUL,3,4.5,0.0,0.0,0,0.0,0,0,0,0,0,a
@@ -566,7 +568,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 278,Hughes,Hull City,HUL,2,3.9,0.0,0.0,0,0.1,0,0,0,0,0,a
 283,Jacob,Hull City,HUL,2,4.0,0.0,0.0,0,0.0,0,0,0,0,0,u
 284,McCarthy,Hull City,HUL,2,4.0,0.0,0.0,0,0.1,0,0,0,0,0,a
-288,Dowell,Hull City,HUL,3,4.2,0.0,0.0,0,0.2,0,0,0,0,0,a
+288,Dowell,Hull City,HUL,3,4.2,0.0,0.0,0,0.3,0,0,0,0,0,a
 291,Matazo,Hull City,HUL,3,4.5,0.0,0.0,0,0.0,0,0,0,0,0,i
 292,Ömür,Hull City,HUL,3,4.8,0.0,0.0,0,0.0,0,0,0,0,0,a
 293,Kamara,Hull City,HUL,3,5.0,0.0,0.0,0,0.0,0,0,0,0,0,u
@@ -575,7 +577,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 297,Gyabi,Hull City,HUL,3,4.4,0.0,0.0,0,0.0,0,0,0,0,0,d
 298,Destan,Hull City,HUL,4,4.5,0.0,0.0,0,0.1,0,0,0,0,0,u
 299,Burstow,Hull City,HUL,4,4.5,0.0,0.0,0,0.0,0,0,0,0,0,u
-301,Palmer,Ipswich Town,IPS,1,3.8,0.0,0.0,0,2.8,0,0,0,0,0,a
+301,Palmer,Ipswich Town,IPS,1,3.8,0.0,0.0,0,3.0,0,0,0,0,0,a
 302,Button,Ipswich Town,IPS,1,3.9,0.0,0.0,0,0.5,0,0,0,0,0,a
 307,Johnson,Ipswich Town,IPS,2,4.0,0.0,0.0,0,0.0,0,0,0,0,0,u
 311,Burns,Ipswich Town,IPS,3,5.0,0.0,0.0,0,0.0,0,0,0,0,0,u
@@ -663,7 +665,7 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 679,McDonnell,Nott'm Forest,NFO,3,4.5,0.0,0.0,0,0.0,0,0,0,0,0,a
 494,Vicario,Spurs,TOT,1,4.5,0.0,0.0,0,0.1,0,0,0,0,0,u
 495,Austin,Spurs,TOT,1,4.0,0.0,0.0,0,0.8,0,0,0,0,0,a
-497,Dubravka,Spurs,TOT,1,3.8,0.0,0.0,0,12.8,0,0,0,0,0,a
+497,Dubravka,Spurs,TOT,1,3.8,0.0,0.0,0,12.7,0,0,0,0,0,i
 500,Romero,Spurs,TOT,2,5.0,0.0,0.0,0,0.1,0,0,0,0,0,u
 505,Spence,Spurs,TOT,2,4.5,0.0,0.0,0,0.2,0,0,0,0,0,u
 507,Phillips,Spurs,TOT,2,4.5,0.0,0.0,0,0.0,0,0,0,0,0,u
@@ -673,9 +675,9 @@ id,web_name,team_name,team_short_name,element_type,now_cost,form,points_per_game
 513,Xavi,Spurs,TOT,3,5.9,0.0,0.0,0,0.0,0,0,0,0,0,i
 517,Odobert,Spurs,TOT,3,5.5,0.0,0.0,0,0.0,0,0,0,0,0,i
 518,P.M.Sarr,Spurs,TOT,3,4.9,0.0,0.0,0,0.0,0,0,0,0,0,u
-524,Olusesi,Spurs,TOT,3,4.3,0.0,0.0,0,0.7,0,0,0,0,0,a
+524,Olusesi,Spurs,TOT,3,4.3,0.0,0.0,0,0.6,0,0,0,0,0,a
 528,Scarlett,Spurs,TOT,4,4.5,0.0,0.0,0,0.6,0,0,0,0,0,u
-671,Gunter,Spurs,TOT,1,4.0,0.0,0.0,0,0.0,0,0,0,0,0,a
+671,Gunter,Spurs,TOT,1,3.9,0.0,0.0,0,0.0,0,0,0,0,0,a
 689,Knightbridge,Spurs,TOT,1,4.0,0.0,0.0,0,0.0,0,0,0,0,0,a
 530,Patterson,Sunderland,SUN,1,4.0,0.0,0.0,0,0.1,0,0,0,0,0,u
 531,Ellborg,Sunderland,SUN,1,4.4,0.0,0.0,0,0.1,0,0,0,0,0,a

@@ -1,14 +1,4 @@
 id,event,kickoff_time,team_h,team_h_name,team_h_short,team_h_difficulty,team_a,team_a_name,team_a_short,team_a_difficulty
-161,17,2026-12-26T12:30:00Z,2,Aston Villa,AVL,3,13,Leeds,LEE,3
-164,17,2026-12-26T15:00:00Z,9,Everton,EVE,2,20,Sunderland,SUN,3
-165,17,2026-12-26T15:00:00Z,10,Fulham,FUL,4,5,Brighton,BHA,2
-167,17,2026-12-26T15:00:00Z,12,Ipswich Town,IPS,3,4,Brentford,BRE,2
-170,17,2026-12-26T15:00:00Z,19,Spurs,TOT,3,3,Bournemouth,BOU,3
-166,17,2026-12-26T17:30:00Z,11,Hull City,HUL,4,14,Liverpool,LIV,3
-169,17,2026-12-26T20:00:00Z,17,Newcastle,NEW,4,15,Man City,MCI,3
-162,17,2026-12-27T14:00:00Z,7,Coventry City,COV,3,6,Chelsea,CHE,2
-168,17,2026-12-27T16:30:00Z,16,Man Utd,MUN,2,18,Nott'm Forest,NFO,3
-163,17,2026-12-27T19:00:00Z,8,Crystal Palace,CRY,4,1,Arsenal,ARS,2
 176,18,2026-12-29T19:30:00Z,11,Hull City,HUL,3,13,Leeds,LEE,3
 180,18,2026-12-29T19:30:00Z,19,Spurs,TOT,4,5,Brighton,BHA,3
 174,18,2026-12-29T20:15:00Z,9,Everton,EVE,4,15,Man City,MCI,3
