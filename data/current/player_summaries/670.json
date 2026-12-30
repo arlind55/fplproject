@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 177,
-      "code": 2645371,
-      "team_h": 12,
-      "team_h_score": null,
-      "team_a": 6,
-      "team_a_score": null,
-      "event": 18,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-30T20:15:00Z",
-      "event_name": "Gameweek 18",
-      "is_home": false,
-      "difficulty": 2
-    },
-    {
       "id": 185,
       "code": 2645379,
       "team_h": 6,
@@ -732,8 +716,8 @@
       "total_points": 0,
       "was_home": false,
       "kickoff_time": "2026-12-30T20:15:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 0,
+      "team_a_score": 4,
       "round": 18,
       "modified": false,
       "minutes": 0,
