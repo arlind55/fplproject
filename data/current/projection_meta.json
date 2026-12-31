@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:52:15Z",
+  "generated_at": "2026-12-31T16:36:29Z",
   "gws": [
     19,
     20,
@@ -35,9 +35,9 @@
     "horizon": 5
   },
   "squad": {
-    "cost": 99.7,
+    "cost": 99.9,
     "budget": 100.0,
-    "xi_value": 224.7,
+    "xi_value": 224.8,
     "xi_next_gw": 64.2,
     "extra_transfers": 0
   },
