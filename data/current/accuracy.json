@@ -2,11 +2,11 @@
   "summary": {
     "weeks": 13,
     "model_mae": 2.024,
-    "captain_points": 95,
+    "captain_points": 93,
     "head_to_head_weeks": 12,
     "model_wins": 12,
     "fpl_mae": 2.21,
-    "model_mae_same_weeks": 2.033
+    "model_mae_same_weeks": 2.034
   },
   "weeks": [
     {
@@ -351,22 +351,22 @@
       "snapshot": "2026-12-27",
       "n": 348,
       "model": {
-        "mae": 2.138,
-        "bias": -0.299,
-        "spearman": 0.274,
-        "top20_actual": 6.25,
+        "mae": 2.139,
+        "bias": -0.308,
+        "spearman": 0.271,
+        "top20_actual": 6.15,
         "captain": {
           "name": "B.Fernandes",
           "team": "MUN",
           "projected": 6.75,
-          "actual": 10
+          "actual": 8
         }
       },
       "fpl": {
-        "mae": 2.276,
-        "bias": -0.305,
-        "spearman": 0.25,
-        "top20_actual": 4.05,
+        "mae": 2.278,
+        "bias": -0.314,
+        "spearman": 0.248,
+        "top20_actual": 3.95,
         "captain": {
           "name": "Haaland",
           "team": "MCI",
@@ -376,5 +376,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-31T22:45:24Z"
+  "generated_at": "2027-01-01T11:03:15Z"
 }
