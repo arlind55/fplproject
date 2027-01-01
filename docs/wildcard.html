@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wildcard drafter — four wildcard plans for your FPL team</title>
+<meta name="description" content="Enter your FPL team ID and get four wildcard drafts for your budget: Haaland + Bruno, Haaland without Bruno, no Haaland and a no-premiums squad, each with its XI, captain plan and money spread.">
+<link rel="canonical" href="https://fplvalue.co/wildcard.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FPL Value">
+<meta property="og:title" content="Wildcard drafter: four wildcard plans for your FPL team">
+<meta property="og:description" content="Four wildcard drafts for your FPL team and budget: Haaland + Bruno, Haaland without Bruno, no Haaland, and no premiums.">
+<meta property="og:url" content="https://fplvalue.co/wildcard.html">
+<meta property="og:image" content="https://fplvalue.co/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wildcard drafter: four wildcard plans for your FPL team">
+<meta name="twitter:description" content="Four wildcard drafts for your FPL team and budget: Haaland + Bruno, Haaland without Bruno, no Haaland, and no premiums.">
+<meta name="twitter:image" content="https://fplvalue.co/og-image.png">
+<meta name="theme-color" content="#131521" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f4f8" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "FPL wildcard drafter", "url": "https://fplvalue.co/wildcard.html", "description": "Enter your FPL team ID and get four wildcard drafts for your budget: Haaland + Bruno, Haaland without Bruno, no Haaland and a no-premiums squad, each with its XI, captain plan and money spread.", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@id": "https://fplvalue.co/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FPL Value", "item": "https://fplvalue.co/"}, {"@type": "ListItem", "position": 2, "name": "Wildcard", "item": "https://fplvalue.co/wildcard.html"}]}, {"@type": "Organization", "@id": "https://fplvalue.co/#org", "name": "FPL Value", "url": "https://fplvalue.co/", "logo": "https://fplvalue.co/apple-touch-icon.png", "sameAs": ["https://github.com/arlind55/fplproject"]}]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* ── Shared shell (keep in sync with planner.html) ─────────────────────────── */
+:root{
+  --bg:#f3f4f8; --surface:#ffffff; --surface-2:#e9ebf2; --line:#d5d8e3; --line-strong:#b9bdcc;
+  --ink:#171a26; --ink-2:#4a4f63; --ink-3:#7a8096; --accent:#2f3fa8; --accent-ink:#ffffff;
+  --d1:#1f7a4d; --d2:#3fa66e; --d3:#c9ccd6; --d4:#d95f6a; --d5:#8f1f33;
+  --d1-ink:#ffffff; --d2-ink:#0f2a1c; --d3-ink:#2b2f3d; --d4-ink:#ffffff; --d5-ink:#ffffff;
+  --muted-cell:#f0f1f5; --ok:#1f7a4d; --warn:#b8741a; --err:#a8323f;
+  --gkp:#b8860b; --def:#2f6fb5; --mid:#2f8f5b; --fwd:#d0663a;
+  --shadow:0 1px 2px rgba(23,26,38,.06),0 6px 20px rgba(23,26,38,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131521; --surface:#1b1e2c; --surface-2:#232739; --line:#2f3449; --line-strong:#434961;
+    --ink:#eef0f7; --ink-2:#b4b9cc; --ink-3:#7c8299; --accent:#8b97ff; --accent-ink:#0f1120;
+    --d1:#1d6b45; --d2:#2f8a5b; --d3:#3a3f52; --d4:#b34a56; --d5:#7a1a2c;
+    --d1-ink:#e6f6ec; --d2-ink:#e6f6ec; --d3-ink:#d8dbe6; --d4-ink:#fff0f1; --d5-ink:#ffe9ec;
+    --muted-cell:#1f2231; --ok:#5fc48f; --warn:#e0a24a; --err:#e57a86;
+    --gkp:#e0b23a; --def:#6fa3e6; --mid:#5fc48f; --fwd:#f08a5c;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131521; --surface:#1b1e2c; --surface-2:#232739; --line:#2f3449; --line-strong:#434961;
+  --ink:#eef0f7; --ink-2:#b4b9cc; --ink-3:#7c8299; --accent:#8b97ff; --accent-ink:#0f1120;
+  --d1:#1d6b45; --d2:#2f8a5b; --d3:#3a3f52; --d4:#b34a56; --d5:#7a1a2c;
+  --d1-ink:#e6f6ec; --d2-ink:#e6f6ec; --d3-ink:#d8dbe6; --d4-ink:#fff0f1; --d5-ink:#ffe9ec;
+  --muted-cell:#1f2231; --ok:#5fc48f; --warn:#e0a24a; --err:#e57a86;
+  --gkp:#e0b23a; --def:#6fa3e6; --mid:#5fc48f; --fwd:#f08a5c;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,sans-serif;font-size:14px;line-height:1.45}
+.wrap{max-width:1400px;margin:0 auto;padding:22px 24px 48px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .name{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:30px;line-height:1;letter-spacing:-.01em;margin:0}
+.brand small{display:block;font:500 11px "IBM Plex Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:3px}
+/* Wordmark: £ mark + uppercase name, same brand colours in light and dark */
+.brand{display:flex;align-items:center;gap:10px}.brand .name{text-transform:uppercase;letter-spacing:.01em}
+.brand .mark{flex:none;width:36px;height:36px;border-radius:8px;background:#2f3fa8;color:#ffd60a;display:grid;place-items:center;font:700 23px/1 "Barlow Condensed","Arial Narrow",sans-serif}
+.tabs{display:flex;gap:2px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:3px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{padding:7px 10px;border-radius:6px;color:var(--ink-2);text-decoration:none;font-weight:500;font-size:13px;white-space:nowrap}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current="page"]{background:var(--surface);color:var(--accent);box-shadow:var(--shadow)}
+.right{display:flex;align-items:center;gap:10px}
+.status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font-size:12px;white-space:nowrap}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--ink-3);display:inline-block;flex:none}
+.status.ok i{background:var(--ok)} .status.warn i{background:var(--warn)} .status.err i{background:var(--err)}
+.status b{font:600 12px "IBM Plex Mono",monospace;color:var(--ink)}
+.theme{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);cursor:pointer;color:var(--ink-2);display:grid;place-items:center}
+.theme:hover{color:var(--ink)}
+.theme svg{width:16px;height:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px;box-shadow:var(--shadow);min-width:0}
+.label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{flex:1;background:var(--surface);color:var(--ink-2);border:0;border-right:1px solid var(--line);padding:7px 10px;font:500 13px "IBM Plex Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.seg button:focus-visible,.tabs a:focus-visible,.theme:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+footer{margin-top:14px;color:var(--ink-3);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:inherit}
+@media (max-width:700px){.topbar{align-items:flex-start}.right{width:100%;justify-content:space-between}}
+/* Tabs sit right after the brand on every page so they don't shift with the status text; on phones the status wraps instead of widening the page */
+.topbar>.tabs{margin-right:auto}
+@media (max-width:700px){.topbar>.tabs{margin-right:0}.right{gap:8px}.status{white-space:normal;min-width:0;flex:1 1 auto}}
+
+/* ── Wildcard ──────────────────────────────────────────────────────────────── */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.head h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:22px;margin:0}
+.head p{margin:2px 0 0;color:var(--ink-3);font-size:12px}
+.intro{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-bottom:16px}
+.intro h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:26px;margin:0 0 6px;line-height:1.1}
+.intro p{margin:0 0 8px;color:var(--ink-2);max-width:70ch}
+.intro p:last-child{margin-bottom:0}
+.intro a{color:var(--accent)}
+.idform{display:flex;gap:8px;margin-top:4px}
+.idform input{flex:1;min-width:0;background:var(--surface);border:1px solid var(--line-strong);border-radius:6px;padding:9px 12px;font:500 16px "IBM Plex Mono",monospace;color:var(--ink)}
+.idform input:focus,.opts input:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.btn{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 12px;font:500 13px "IBM Plex Sans",sans-serif;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.btn:hover{color:var(--ink);border-color:var(--line-strong)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600;padding:9px 16px}
+.btn:disabled{opacity:.5;cursor:default}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline}
+.hint{color:var(--ink-3);font-size:12px;margin:8px 0 0}
+.hint code{font:500 11.5px "IBM Plex Mono",monospace;background:var(--surface-2);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+.loadmsg{margin-top:10px;font-size:13px;color:var(--ink-2)}
+.loadmsg.err{color:var(--err)}
+.opts{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:10px 14px;align-items:end;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.opts label{display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin-bottom:4px}
+.opts input{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:500 13px "IBM Plex Mono",monospace;color:var(--ink)}
+.opts .budget input{width:92px}
+@media (max-width:980px){.intro{grid-template-columns:1fr}}
+@media (max-width:520px){.opts{grid-template-columns:auto minmax(0,1fr)}.opts>div:first-child{grid-column:1/-1}.kv{gap:5px}.kv div{font-size:9px;padding:5px 3px}.kv b{font-size:13px}}
+.pins{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:10px}
+.pins input{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:500 13px "IBM Plex Sans",sans-serif;color:var(--ink)}
+.pins .chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;min-height:0}
+.pin{display:inline-flex;align-items:center;gap:4px;font:500 12px "IBM Plex Sans",sans-serif;padding:2px 4px 2px 8px;border-radius:999px;background:var(--surface-2);color:var(--ink)}
+.pin button{border:0;background:none;color:var(--ink-3);cursor:pointer;font-size:14px;line-height:1;padding:0 3px}
+.pin.lock{box-shadow:inset 0 0 0 1px var(--ok)} .pin.ban{box-shadow:inset 0 0 0 1px var(--err)}
+@media (max-width:520px){.pins{grid-template-columns:1fr}}
+#app[hidden],.solving[hidden]{display:none}
+.teamhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.teamhead h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:30px;margin:0;line-height:1}
+.teamhead small{display:block;color:var(--ink-3);font-size:12px;margin-top:4px}
+.facts{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.facts b{font:600 13px "IBM Plex Mono",monospace;color:var(--ink)}
+.solving{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--surface);border-radius:6px;padding:8px 12px;font-size:13px;color:var(--ink-2);margin-bottom:12px}
+.solving i{width:14px;height:14px;border-radius:50%;border:2px solid var(--line-strong);border-top-color:var(--accent);animation:spin .8s linear infinite;flex:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.solving i{animation:none}}
+.up{color:var(--ok)!important} .down{color:var(--err)!important}
+section.card{margin-bottom:16px}
+/* comparison table */
+.tablewrap{border:1px solid var(--line);border-radius:8px;overflow:auto;background:var(--surface)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:0 10px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:13px;height:46px}
+tr:last-child td{border-bottom:0}
+thead th{background:var(--surface-2);color:var(--ink-3);font:600 11px "IBM Plex Mono",monospace;letter-spacing:.04em;text-align:left;height:34px;border-bottom:1px solid var(--line-strong)}
+th.num,td.num{text-align:right;font-family:"IBM Plex Mono",monospace}
+td.plan b{display:block;font-weight:600}
+td.plan small{display:block;color:var(--ink-3);font-size:11px}
+td.plan a{color:inherit;text-decoration:none}
+td.plan a:hover b{color:var(--accent)}
+tr.cur td{background:var(--muted-cell)}
+td.best{font-weight:600;color:var(--accent)}
+td.spreadcell{min-width:220px}
+/* money spread bar */
+.spread{display:flex;height:22px;border-radius:5px;overflow:hidden;background:var(--surface-2)}
+.spread i{display:flex;align-items:center;justify-content:center;font:600 10.5px "IBM Plex Mono",monospace;font-style:normal;color:#fff;min-width:0;overflow:hidden;white-space:nowrap}
+.spread .GKP{background:var(--gkp)} .spread .DEF{background:var(--def)} .spread .MID{background:var(--mid)} .spread .FWD{background:var(--fwd)} .spread .BANK{background:var(--surface-2);color:var(--ink-3)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--ink-3);margin-top:8px}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+/* plan cards */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:16px}
+@media (max-width:1000px){.plans{grid-template-columns:1fr}}
+.plancard{scroll-margin-top:12px}
+.plancard .ph{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:10px}
+.plancard h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:24px;margin:0;line-height:1.05}
+.plancard h3 .num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--accent);color:var(--accent-ink);font-size:16px;margin-right:6px;vertical-align:2px}
+.plancard .why{margin:4px 0 0;color:var(--ink-2);font-size:12.5px;max-width:60ch}
+.plancard .score{text-align:right;flex:none}
+.plancard .score b{display:block;font:700 32px "Barlow Condensed","Arial Narrow",sans-serif;line-height:1}
+.plancard .score small{display:block;font-size:11px;color:var(--ink-3);white-space:nowrap}
+.plancard .err{color:var(--err);font-size:13px}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}
+.kv div{background:var(--surface-2);border-radius:6px;padding:6px 6px 5px;text-align:center;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600;min-width:0}
+.kv b{display:block;font:600 15px "IBM Plex Mono",monospace;letter-spacing:0;color:var(--ink);text-transform:none;margin-top:1px;white-space:nowrap}
+.sq{display:grid;gap:0}
+.sq .r{display:grid;grid-template-columns:40px minmax(0,1fr) 56px 48px;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line)}
+.sq .r:last-child{border-bottom:0}
+.sq .r.hdr{font:600 10px "IBM Plex Mono",monospace;letter-spacing:.05em;color:var(--ink-3);text-transform:uppercase;padding-top:0}
+.sq .r.hdr span:nth-child(n+3){text-align:right}
+.sq .r.bench{opacity:.62}
+.sq .who{min-width:0}
+.sq .who b{font-weight:600;font-size:13px}
+.sq .who small{color:var(--ink-3);font-size:11.5px;margin-left:4px}
+.sq .n{font:600 12.5px "IBM Plex Mono",monospace;text-align:right}
+.sq .n small{display:block;font:500 10px "IBM Plex Mono",monospace;color:var(--ink-3)}
+.pos{font:600 10px "IBM Plex Mono",monospace;padding:2px 6px;border-radius:3px;color:#fff;letter-spacing:.04em;text-align:center}
+.pos.GKP{background:var(--gkp)} .pos.DEF{background:var(--def)} .pos.MID{background:var(--mid)} .pos.FWD{background:var(--fwd)}
+.tag{display:inline-block;font:600 10px "IBM Plex Mono",monospace;padding:1px 5px;border-radius:3px;background:var(--surface-2);color:var(--ink-2);margin-left:4px;vertical-align:1px}
+.tag.new{background:var(--d2);color:var(--d2-ink)} .tag.acc{background:var(--accent);color:var(--accent-ink)} .tag.warn{background:var(--warn);color:#1b1407}
+.sub{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin:14px 0 6px}
+.caps{display:flex;gap:4px;flex-wrap:wrap}
+.caps span{background:var(--surface-2);border-radius:5px;padding:4px 7px;font-size:11.5px;color:var(--ink-2);white-space:nowrap}
+.caps span b{font:600 10px "IBM Plex Mono",monospace;color:var(--ink-3);margin-right:4px}
+.moves{font-size:12.5px;color:var(--ink-2);line-height:1.6}
+.moves b{color:var(--ink);font-weight:600}
+.note{color:var(--ink-3);font-size:12px;margin:10px 0 0}
+.note a{color:inherit}
+footer{margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="topbar">
+  <div class="brand"><span class="mark" aria-hidden="true">£</span><div><div class="name">FPL Value</div><small>Premier League 2026/27</small></div></div>
+  <nav class="tabs" aria-label="Pages">
+    <a href="./">Home</a>
+    <a href="./planner.html">Fixture planner</a>
+    <a href="./projections.html">Projections</a>
+    <a href="./compare.html">Compare</a>
+    <a href="./xg-table.html">xG table</a>
+    <a href="./team.html">My team</a>
+    <a href="./wildcard.html" aria-current="page">Wildcard</a>
+    <a href="./accuracy.html">Track record</a>
+    <a href="./metrics.html">Metrics</a>
+    <a href="./blog/">Value Blog</a>
+  </nav>
+  <div class="right">
+    <span class="status" id="status"><i></i><span>Loading data…</span></span>
+    <button class="theme" id="themeBtn" type="button" aria-label="Toggle light / dark"></button>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="card">
+    <h1>Wildcard drafts for your team</h1>
+    <p>Enter your FPL team ID and the model drafts a full wildcard squad for your budget, in four versions: a <b>Haaland + Bruno</b> team, <b>Haaland without Bruno</b> with that money spread around the squad, a team <b>without Haaland</b>, and a <b>no-premiums</b> squad where nobody costs more than £9.0m.</p>
+    <p>Each draft picks the 15 and the best XI and captain for every week of the horizon together, using the <a href="./projections.html">projections</a>. Players you keep cost their selling price, new ones their current price.</p>
+  </div>
+  <div class="card">
+    <label class="label" for="teamId">FPL team ID</label>
+    <form class="idform" id="idForm">
+      <input id="teamId" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="e.g. 1234567" aria-label="FPL team ID">
+      <button class="btn primary" type="submit" id="goBtn">Draft wildcard</button>
+    </form>
+    <p class="hint">It's the number in the address of your Points page: <code>fantasy.premierleague.com/entry/<b>1234567</b>/event/7</code>. No team? <button class="linkbtn" type="button" id="blankBtn">Draft from £100.0m</button></p>
+    <div class="loadmsg" id="loadMsg" aria-live="polite"></div>
+    <div class="opts">
+      <div><label>Horizon</label><div class="seg" id="hSeg"><button type="button" data-h="5">5 GWs</button><button type="button" data-h="8" aria-pressed="true">8 GWs</button><button type="button" data-h="10">10 GWs</button></div></div>
+      <div class="budget"><label for="budget">Budget £m</label><input id="budget" inputmode="decimal" autocomplete="off" placeholder="100.0"></div>
+      <div><button class="btn" type="button" id="rerunBtn" disabled>Re-draft</button></div>
+    </div>
+    <div class="pins">
+      <div><label class="label" for="lockIn">Must have</label><input id="lockIn" list="plist" placeholder="Add a player…" autocomplete="off"><div class="chips" id="lockChips"></div></div>
+      <div><label class="label" for="banIn">Leave out</label><input id="banIn" list="plist" placeholder="Add a player…" autocomplete="off"><div class="chips" id="banChips"></div></div>
+    </div>
+    <datalist id="plist"></datalist>
+  </div>
+</section>
+
+<div id="app" hidden>
+  <div class="teamhead">
+    <div><h2 id="tName"></h2><small id="tSub"></small></div>
+    <div class="facts" id="tFacts"></div>
+  </div>
+  <div class="solving" id="solving" hidden><i></i><span id="solveText">Drafting…</span></div>
+
+  <section class="card">
+    <div class="head"><div><h3>The drafts side by side</h3><p id="cmpSub">Projected points with the best XI and captain each week</p></div></div>
+    <div class="tablewrap"><table id="cmp"></table></div>
+    <div class="legend"><span style="--c:var(--gkp)">Goalkeepers</span><span style="--c:var(--def)">Defenders</span><span style="--c:var(--mid)">Midfielders</span><span style="--c:var(--fwd)">Forwards</span><span style="--c:var(--line-strong)">In the bank</span></div>
+  </section>
+
+  <div class="plans" id="plans"></div>
+</div>
+
+<footer>
+  <span>Projections are averages, not predictions. Points assume the best legal XI and captain each week; the bench counts for a tenth in the solver and not at all in the totals. Selling prices are worked out from your transfer history (half of any rise, rounded down), so check the budget against your FPL transfers page and edit it if it differs. <a href="./metrics.html#projections">Method →</a></span>
+  <span>Source: <a href="https://github.com/arlind55/fplproject">arlind55/fplproject</a> · data/current/projections_long.csv · your team from the FPL API · solver: HiGHS</span>
+</footer>
+</div>
+
+<script src="./shell.js"></script>
+<script>
+// ── Shared: theme + data status (keep in sync with index.html) ────────────────
+const REPO={owner:"arlind55",repo:"fplproject",branch:"main"};
+const BASE=`https://raw.githubusercontent.com/${REPO.owner}/${REPO.repo}/${REPO.branch}/data/current`;
+const $=id=>document.getElementById(id);
+const SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+const MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+function currentTheme(){const t=document.documentElement.getAttribute("data-theme");if(t)return t;return matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}
+function applyTheme(t){if(t)document.documentElement.setAttribute("data-theme",t);else document.documentElement.removeAttribute("data-theme");$("themeBtn").innerHTML=currentTheme()==="dark"?SUN:MOON;}
+try{applyTheme(localStorage.getItem("fpl-theme")||null);}catch(e){applyTheme(null);}
+$("themeBtn").addEventListener("click",()=>{const next=currentTheme()==="dark"?"light":"dark";try{localStorage.setItem("fpl-theme",next);}catch(e){}applyTheme(next);});
+function setStatus(cls,html){const el=$("status");el.className="status "+cls;el.lastElementChild.innerHTML=html;}
+async function fetchJson(file){try{const r=await fetch(`${BASE}/${file}`,{cache:"no-cache"});return r.ok?await r.json():null;}catch(e){return null;}}
+function csvToObjects(text){
+  const rows=[];let row=[],cell="",q=false;
+  for(let i=0;i<text.length;i++){const c=text[i],n=text[i+1];
+    if(c==='"'){if(q&&n==='"'){cell+='"';i++;}else q=!q;}
+    else if(c===","&&!q){row.push(cell);cell="";}
+    else if((c==="\n"||c==="\r")&&!q){if(c==="\r"&&n==="\n")i++;row.push(cell);rows.push(row);row=[];cell="";}
+    else cell+=c;}
+  if(cell.length||row.length){row.push(cell);rows.push(row);}
+  const [h,...b]=rows.filter(r=>r.some(v=>v!==""));
+  return b.map(r=>Object.fromEntries(h.map((k,i)=>[k,(r[i]??"").trim()])));
+}
+async function fetchCsv(file){const res=await fetch(`${BASE}/${file}`,{cache:"no-cache"});if(!res.ok)throw new Error(`${file}: HTTP ${res.status}`);return csvToObjects(await res.text());}
+const num=v=>{const n=parseFloat(v);return Number.isFinite(n)?n:null;};
+const fmt=(v,d=1)=>v==null||!Number.isFinite(v)?"—":v.toFixed(d);
+const pct=v=>v==null?"—":`${Math.round(v*100)}%`;
+const price=v=>v==null?"—":`£${v.toFixed(1)}m`;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const truthy=v=>/^(true|1)$/i.test(String(v));
+const sum=a=>a.reduce((s,v)=>s+(v||0),0);
+const signed=(v,d=1)=>(v>0?"+":"")+fmt(v,d);
+
+// ── Getting the team from FPL ────────────────────────────────────────────────
+// The FPL API sends no CORS headers, so the browser can't call it from this page directly.
+// Requests go, in order, through:
+//   1. FPL_PROXY: our own tiny Cloudflare Worker (worker/fpl-proxy.js), which forwards only the public
+//      team endpoints. Set the URL here once it's deployed; it's the reliable route.
+//   2. Public CORS proxies, as a fallback. They're free and sometimes slow or down.
+// If every route fails the page offers to start from the model squad, which you can then edit with Swap.
+const FPL_PROXY="https://workerfpl-proxyjs.arlind-krasniqi-09.workers.dev";   // worker/fpl-proxy.js, deployed on Cloudflare
+const FPL="https://fantasy.premierleague.com";
+const ROUTES=[
+  ...(FPL_PROXY?[{name:"fplvalue proxy",url:p=>FPL_PROXY.replace(/\/$/,"")+p}]:[]),
+  {name:"corsproxy.io",url:p=>`https://corsproxy.io/?url=${encodeURIComponent(FPL+p)}`},
+  {name:"allorigins",url:p=>`https://api.allorigins.win/raw?url=${encodeURIComponent(FPL+p)}`},
+  {name:"allorigins (wrapped)",url:p=>`https://api.allorigins.win/get?url=${encodeURIComponent(FPL+p)}`,unwrap:j=>JSON.parse(j.contents)},
+  {name:"codetabs",url:p=>`https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(FPL+p)}`},
+];
+class NotFound extends Error{}
+class BadSquad extends Error{}
+// All routes are tried at once and the first good answer wins, so one slow relay doesn't hold up the rest.
+async function viaRoute(route,path){
+  const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),15000);
+  try{
+    const r=await fetch(route.url(path),{signal:ctl.signal});
+    const text=await r.text();
+    if(r.status===404)throw new NotFound("not found");
+    if(!r.ok)throw new Error(`HTTP ${r.status}`);
+    if(/game is being updated/i.test(text))throw new Error("FPL is updating the game");
+    let j=JSON.parse(text);
+    if(route.unwrap)j=route.unwrap(j);
+    if(j&&j.detail&&/not found/i.test(j.detail))throw new NotFound("not found");
+    if(!j||typeof j!=="object")throw new Error("empty reply");
+    return j;
+  }catch(e){throw ctl.signal.aborted?new Error("timed out"):e;}
+  finally{clearTimeout(t);}
+}
+async function fplGet(path){
+  try{return await Promise.any(ROUTES.map(r=>viaRoute(r,path)));}
+  catch(e){const errs=e.errors||[e];
+    if(errs.some(x=>x instanceof NotFound)&&errs.every(x=>x instanceof NotFound||/timed out|HTTP 5/.test(x.message)))throw new NotFound("not found");
+    throw new Error("no relay answered");}
+}
+// ── Model data ───────────────────────────────────────────────────────────────
+const D={P:{},gws:[],opp:{},tshort:{},start:{},now:{},byLabel:{}};
+async function loadModel(){
+  const [rows,teams,fx,events,meta,players]=await Promise.all([fetchCsv("projections_long.csv"),fetchCsv("teams.csv"),
+    fetchCsv("fixtures_lite.csv").catch(()=>fetchCsv("fixtures.csv")),fetchCsv("events.csv"),fetchJson("meta.json"),fetchCsv("players.csv").catch(()=>[])]);
+  teams.forEach(t=>{D.tshort[t.id]=t.short_name;});
+  D.gws=Object.keys(rows[0]||{}).filter(k=>k.startsWith("gw_")).map(k=>+k.slice(3)).sort((a,b)=>a-b);
+  rows.forEach(r=>{
+    const p={id:+r.id,name:r.web_name,team:+r.team,club:r.team_short_name,pos:r.pos,price:num(r.price),own:num(r.selected_by_percent)??0,
+      status:r.status,avail:num(r.avail_next),news:r.news||"",gw:{}};
+    for(const g of D.gws)p.gw[g]=num(r["gw_"+g])??0;
+    D.P[p.id]=p;
+  });
+  // Start-of-season prices, for the selling price of players you've had since GW1
+  players.forEach(r=>{const now=num(r.now_cost),ch=num(r.cost_change_start);if(now!=null){D.now[+r.id]=now;if(ch!=null)D.start[+r.id]=+(now-ch/10).toFixed(1);}});
+  for(const f of fx){const g=+f.event;if(!D.gws.includes(g))continue;
+    for(const [t,o,v] of [[f.team_h,f.team_a,"H"],[f.team_a,f.team_h,"A"]]){
+      D.opp[t]=D.opp[t]||{};D.opp[t][g]=(D.opp[t][g]?D.opp[t][g]+"+":"")+(v==="H"?D.tshort[o]:String(D.tshort[o]).toLowerCase());}}
+  const list=Object.values(D.P).filter(p=>p.status!=="u").sort((a,b)=>b.price-a.price||a.name.localeCompare(b.name));
+  $("plist").innerHTML=list.map(p=>{const l=`${p.name} (${p.club} ${p.pos} £${p.price.toFixed(1)}m)`;D.byLabel[l]=p.id;return `<option value="${esc(l)}">`;}).join("");
+  setStatus("ok",describeData(events,meta,fx));
+}
+const P=id=>D.P[id];
+const findName=n=>Object.values(D.P).find(p=>p.name===n&&p.status!=="u")||null;
+
+// ── Team ─────────────────────────────────────────────────────────────────────
+// S.sell holds what each player in your squad fetches if sold: FPL keeps half of any rise (rounded down
+// to £0.1m) and passes on the whole of any fall. Purchase price is the cost of your latest transfer in
+// (Free Hit weeks skipped, those squads revert), or the start-of-season price for a GW1 pick.
+const S={id:null,entry:null,squad:[],sell:{},bank:0,budget:100,blank:true,lock:[],ban:[],h:8};
+function sellPrice(now,buy){if(buy==null||now<=buy)return now;return +(buy+Math.floor(Math.round((now-buy)*10)/2)/10).toFixed(1);}
+async function loadTeam(id){
+  const msg=$("loadMsg");msg.className="loadmsg";msg.textContent="Fetching your team from FPL…";
+  try{
+    const entry=await fplGet(`/api/entry/${id}/`);
+    const gw=entry.current_event;
+    if(!gw)throw new Error("This team hasn't played a gameweek yet");
+    let picks=await fplGet(`/api/entry/${id}/event/${gw}/picks/`),fromGw=gw;
+    if(picks.active_chip==="freehit"&&gw>1){fromGw=gw-1;picks=await fplGet(`/api/entry/${id}/event/${fromGw}/picks/`);}
+    const [hist,trs]=await Promise.all([fplGet(`/api/entry/${id}/history/`).catch(()=>null),fplGet(`/api/entry/${id}/transfers/`).catch(()=>null)]);
+    useTeam(id,entry,picks,gw,hist,Array.isArray(trs)?trs:[]);
+    msg.textContent="";
+  }catch(e){
+    msg.className="loadmsg err";
+    msg.innerHTML=e instanceof NotFound?`No FPL team with ID ${esc(id)}. Check the number in your Points page address.`
+      :`Couldn't reach FPL just now (${esc(e.message)}). Try again in a minute, or <button class="linkbtn" type="button" id="blank2">draft from a budget you type in</button>.`;
+    const b=$("blank2");if(b)b.onclick=()=>startBlank();
+  }
+}
+function useTeam(id,entry,picks,gw,hist,trs){
+  let ids=(picks.picks||[]).map(p=>p.element),bank=(picks.entry_history?.bank??entry.last_deadline_bank??0)/10;
+  // Transfers already made for the next deadline aren't in the picks yet
+  const pend=trs.filter(t=>t.event>gw).sort((a,b)=>new Date(a.time)-new Date(b.time));
+  for(const t of pend){if(!ids.includes(t.element_out)||ids.includes(t.element_in))continue;
+    ids=ids.map(x=>x===t.element_out?t.element_in:x);bank+=((t.element_out_cost||0)-(t.element_in_cost||0))/10;}
+  const fh=new Set((hist?.chips||[]).filter(c=>c.name==="freehit").map(c=>c.event));
+  const buy={};[...trs].filter(t=>!fh.has(t.event)).sort((a,b)=>new Date(a.time)-new Date(b.time)).forEach(t=>{buy[t.element_in]=t.element_in_cost/10;});
+  const sell={};
+  for(const x of ids){const now=P(x)?.price??D.now[x];if(now==null)continue;sell[x]=sellPrice(now,buy[x]??D.start[x]);}
+  Object.assign(S,{id,entry,squad:ids,sell,bank:+bank.toFixed(1),blank:false});
+  S.budget=+(S.bank+sum(ids.map(x=>sell[x]??0))).toFixed(1);
+  $("budget").value=S.budget.toFixed(1);
+  try{localStorage.setItem("fpl-team-id",String(id));}catch(e){}
+  syncUrl();solveAll();
+}
+function startBlank(){
+  Object.assign(S,{id:null,entry:null,squad:[],sell:{},bank:0,blank:true});
+  const b=num($("budget").value);S.budget=b&&b>=60&&b<=130?b:100;$("budget").value=S.budget.toFixed(1);
+  $("loadMsg").className="loadmsg";$("loadMsg").textContent="";
+  syncUrl();solveAll();
+}
+function syncUrl(){
+  const q=new URLSearchParams();
+  if(S.id)q.set("id",S.id);else q.set("budget",S.budget.toFixed(1));
+  if(S.h!==8)q.set("h",S.h);
+  if(S.lock.length)q.set("lock",S.lock.join(","));
+  if(S.ban.length)q.set("ban",S.ban.join(","));
+  try{history.replaceState(null,"","?"+q.toString());}catch(e){}
+}
+
+// ── Plans ────────────────────────────────────────────────────────────────────
+// The four drafts. Player-named plans look the player up by name, so they drop out if he leaves the league.
+function planDefs(){
+  const H=findName("Haaland"),B=findName("B.Fernandes"),defs=[];
+  if(H&&B)defs.push({key:"hb",title:`${H.name} + ${B.name}`,lock:[H.id,B.id],ban:[],why:`Both premiums in (£${(H.price+B.price).toFixed(1)}m together) and the other 13 built around them.`});
+  if(H&&B)defs.push({key:"h",title:`${H.name}, no ${B.name}`,lock:[H.id],ban:[B.id],why:`Keeps ${H.name} and spreads ${B.name}'s £${B.price.toFixed(1)}m across midfield and defence.`});
+  if(H)defs.push({key:"noh",title:`No ${H.name}`,lock:[],ban:[H.id],why:`${H.name}'s £${H.price.toFixed(1)}m spread across the squad instead.`});
+  defs.push({key:"spread",title:"No premiums",lock:[],ban:[],maxPrice:9.0,why:"Nobody over £9.0m, so the money is spread evenly: depth over stars."});
+  return defs;
+}
+const gwsH=()=>D.gws.slice(0,Math.min(S.h,D.gws.length));
+function candidates(def){
+  const gws=gwsH(),lock=new Set([...def.lock,...S.lock]),ban=new Set([...def.ban,...S.ban]),mine=new Set(S.squad);
+  const pool=Object.values(D.P).filter(p=>!ban.has(p.id)&&(lock.has(p.id)||((mine.has(p.id)||p.status!=="u"&&p.status!=="n")&&(def.maxPrice==null||p.price<=def.maxPrice+1e-9))));
+  const out=new Map();
+  for(const pos of ["GKP","DEF","MID","FWD"]){
+    const g=pool.filter(p=>p.pos===pos).map(p=>({p,tot:sum(gws.map(w=>p.gw[w])),cost:mine.has(p.id)?(S.sell[p.id]??p.price):p.price}));
+    const pick=arr=>arr.forEach(o=>out.set(o.p.id,o));
+    pick([...g].sort((a,b)=>b.tot-a.tot).slice(0,35));
+    pick([...g].sort((a,b)=>b.tot/b.cost-a.tot/a.cost).slice(0,15));
+    pick([...g].sort((a,b)=>a.cost-b.cost||b.tot-a.tot).slice(0,5));
+    pick(g.filter(o=>mine.has(o.p.id)||lock.has(o.p.id)));
+  }
+  return [...out.values()].map(o=>({id:o.p.id,pos:o.p.pos,team:o.p.team,cost:o.cost,pts:gws.map(w=>o.p.gw[w])}));
+}
+
+// ── Solving ──────────────────────────────────────────────────────────────────
+const R={plans:[],res:{},cost:{},run:0};
+let worker=null;
+function solveAll(){
+  $("app").hidden=false;$("rerunBtn").disabled=false;
+  if(worker){worker.terminate();worker=null;}
+  const run=++R.run,defs=planDefs(),jobs=[];
+  R.plans=defs;R.res={};R.cost={};
+  for(const d of defs){
+    const clash=d.lock.filter(x=>S.ban.includes(x)).concat(d.ban.filter(x=>S.lock.includes(x)));
+    if(clash.length){R.res[d.key]={error:`Skipped: clashes with your ${S.ban.includes(clash[0])?"Leave out":"Must have"} list (${P(clash[0]).name}).`};continue;}
+    const players=candidates(d);R.cost[d.key]=Object.fromEntries(players.map(p=>[p.id,p.cost]));
+    jobs.push({key:d.key,players,opts:{budget:S.budget+1e-6,lock:[...new Set([...d.lock,...S.lock])],benchW:0.1,timeLimit:25}});
+  }
+  renderAll();
+  if(!jobs.length)return;
+  let n=0;showSolving(`Loading the solver (about 4 MB, once)…`);
+  worker=new Worker("./wildcard-solver.js");
+  worker.onmessage=e=>{
+    if(run!==R.run)return;
+    const m=e.data;
+    if(m.fatal){showSolving(null);$("solveText").textContent="";R.fatal=m.fatal;renderAll();return;}
+    if(m.done){showSolving(null);worker.terminate();worker=null;return;}
+    R.res[m.key]=m.result;n++;
+    if(n<jobs.length)showSolving(`Drafting plan ${n+1} of ${jobs.length}…`);
+    renderAll();
+  };
+  worker.onerror=e=>{if(run!==R.run)return;R.fatal=e.message||"the solver didn't start";showSolving(null);renderAll();};
+  R.fatal=null;
+  worker.postMessage({jobs});
+  setTimeout(()=>{if(run===R.run&&!n&&worker)showSolving(`Drafting plan 1 of ${jobs.length}…`);},1500);
+}
+function showSolving(t){$("solving").hidden=!t;if(t)$("solveText").textContent=t;}
+
+// ── Scoring helpers ──────────────────────────────────────────────────────────
+// Best legal XI (1 GK, 3+ DEF, 2+ MID, 1+ FWD) plus captain, for your current squad
+function bestXIpts(ids,g){
+  const v=id=>P(id)?.gw[g]??0,by={GKP:[],DEF:[],MID:[],FWD:[]};
+  ids.filter(P).forEach(id=>by[P(id).pos].push(id));
+  for(const k in by)by[k].sort((a,b)=>v(b)-v(a));
+  const xi=[by.GKP[0],...by.DEF.slice(0,3),...by.MID.slice(0,2),...by.FWD.slice(0,1)].filter(x=>x!=null);
+  const rest=[...by.DEF.slice(3),...by.MID.slice(2),...by.FWD.slice(1)].sort((a,b)=>v(b)-v(a));
+  xi.push(...rest.slice(0,11-xi.length));
+  return sum(xi.map(v))+Math.max(0,...xi.map(v));
+}
+function planStats(key){
+  const r=R.res[key];if(!r||r.error)return null;
+  const gws=gwsH(),cost=id=>R.cost[key][id]??P(id).price;
+  const weekPts=gws.map((g,t)=>sum(r.xi[t].map(id=>P(id).gw[g]))+(P(r.cap[t])?.gw[g]??0));
+  const spent=sum(r.squad.map(cost)),spread={GKP:0,DEF:0,MID:0,FWD:0};
+  r.squad.forEach(id=>spread[P(id).pos]+=cost(id));
+  return {pts:sum(weekPts),weekPts,spent,bank:Math.abs(S.budget-spent)<.05?0:S.budget-spent,spread,keeps:r.squad.filter(x=>S.squad.includes(x)).length,
+    prem:r.squad.filter(id=>P(id).price>=10).sort((a,b)=>P(b).price-P(a).price)};
+}
+const curPts=()=>S.squad.length?sum(gwsH().map(g=>bestXIpts(S.squad,g))):null;
+
+// ── Render ───────────────────────────────────────────────────────────────────
+function renderAll(){renderHeader();renderCompare();renderPlans();renderPins();}
+function renderHeader(){
+  const e=S.entry,gws=gwsH();
+  $("tName").textContent=e?e.name:"Wildcard from scratch";
+  $("tSub").textContent=e?`${e.player_first_name} ${e.player_last_name} · ID ${S.id} · wildcard for GW${gws[0]}–${gws.at(-1)}`:`£${S.budget.toFixed(1)}m budget · wildcard for GW${gws[0]}–${gws.at(-1)}`;
+  const f=[];
+  if(e){f.push(`Bank <b>${price(S.bank)}</b>`);f.push(`Selling value <b>${price(S.budget-S.bank)}</b>`);}
+  f.push(`Budget <b>${price(S.budget)}</b>`);
+  const c=curPts();if(c!=null)f.push(`Your squad GW${gws[0]}–${gws.at(-1)} <b>${fmt(c)}</b>`);
+  $("tFacts").innerHTML=f.map(x=>`<span>${x}</span>`).join("");
+}
+function spreadBar(st){
+  const tot=Math.max(S.budget,st.spent),seg=(k,v)=>v>0.05?`<i class="${k}" style="width:${(v/tot*100).toFixed(2)}%" title="${k==="BANK"?"In the bank":k} £${v.toFixed(1)}m">${v/tot>.07?`£${v.toFixed(1)}`:""}</i>`:"";
+  return `<div class="spread">${["GKP","DEF","MID","FWD"].map(k=>seg(k,st.spread[k])).join("")}${seg("BANK",Math.max(0,st.bank))}</div>`;
+}
+function renderCompare(){
+  const gws=gwsH(),cur=curPts();
+  $("cmpSub").textContent=`Projected points GW${gws[0]}–${gws.at(-1)} with the best XI and captain each week · bench not counted`;
+  const stats=R.plans.map(d=>[d,planStats(d.key)]),best=Math.max(...stats.map(([,s])=>s?s.pts:-1));
+  let h=`<thead><tr><th>Draft</th><th class="num">Points</th>${cur!=null?'<th class="num">vs yours</th>':""}<th class="num">Spent</th><th class="num">Bank</th>${S.squad.length?'<th class="num">Keeps</th>':""}<th>£10m+ players</th><th>Money spread</th></tr></thead><tbody>`;
+  if(cur!=null){
+    const cost=sum(S.squad.map(x=>S.sell[x]??0)),spread={GKP:0,DEF:0,MID:0,FWD:0};S.squad.forEach(x=>{if(P(x))spread[P(x).pos]+=S.sell[x]??0;});
+    h+=`<tr class="cur"><td class="plan"><b>Your current squad</b><small>for reference, no changes</small></td><td class="num">${fmt(cur)}</td><td class="num">—</td><td class="num">${price(cost)}</td><td class="num">${price(S.bank)}</td><td class="num">15</td><td>${S.squad.filter(x=>P(x)?.price>=10).map(x=>esc(P(x).name)).join(", ")||"—"}</td><td class="spreadcell">${spreadBar({spent:cost,bank:S.bank,spread})}</td></tr>`;
+  }
+  stats.forEach(([d,s],i)=>{
+    const r=R.res[d.key];
+    const lab=`<td class="plan"><a href="#plan-${d.key}"><b>${i+1}. ${esc(d.title)}</b></a><small>${s&&s.pts===best?"highest projected":r?.error?"":r?"":"drafting…"}</small></td>`;
+    if(!s){h+=`<tr>${lab}<td class="num" colspan="${cur!=null?7:5}" style="text-align:left;color:var(--ink-3)">${r?.error?esc(r.error==="infeasible"?"No legal squad fits the budget with these rules":r.error):R.fatal?"Solver failed":"…"}</td></tr>`;return;}
+    h+=`<tr>${lab}<td class="num ${s.pts===best?"best":""}">${fmt(s.pts)}</td>${cur!=null?`<td class="num ${s.pts>=cur?"up":"down"}">${signed(s.pts-cur)}</td>`:""}<td class="num">${price(s.spent)}</td><td class="num">${price(s.bank)}</td>${S.squad.length?`<td class="num">${s.keeps}</td>`:""}<td>${s.prem.map(x=>esc(P(x).name)).join(", ")||"—"}</td><td class="spreadcell">${spreadBar(s)}</td></tr>`;
+  });
+  $("cmp").innerHTML=h+"</tbody>";
+}
+function renderPlans(){
+  const gws=gwsH(),cur=curPts(),all=R.plans.map(d=>planStats(d.key)).filter(Boolean),best=Math.max(...all.map(s=>s.pts));
+  $("plans").innerHTML=R.plans.map((d,i)=>{
+    const r=R.res[d.key],s=planStats(d.key);
+    const head=`<div class="ph"><div><h3><span class="num">${i+1}</span>${esc(d.title)}</h3><p class="why">${esc(d.why)}</p></div>${s?`<div class="score"><b>${fmt(s.pts)}</b><small>pts GW${gws[0]}–${gws.at(-1)}</small>${s.pts===best?'<span class="tag acc">highest</span>':""}</div>`:""}</div>`;
+    if(!s){const msg=r?.error?(r.error==="infeasible"?"No legal squad fits the budget with these rules.":r.error):R.fatal?`The solver couldn't run in this browser (${esc(R.fatal)}).`:"Drafting…";
+      return `<section class="card plancard" id="plan-${d.key}">${head}<p class="${r?.error||R.fatal?"err":"note"}">${esc(msg)}</p></section>`;}
+    const cost=id=>R.cost[d.key][id]??P(id).price,g0=gws[0],xi0=new Set(r.xi[0]);
+    const capN={};r.cap.forEach(id=>capN[id]=(capN[id]||0)+1);
+    const order={GKP:0,DEF:1,MID:2,FWD:3};
+    const tot=id=>sum(gws.map(g=>P(id).gw[g]));
+    const rows=[...r.squad].sort((a,b)=>(xi0.has(b)-xi0.has(a))||order[P(a).pos]-order[P(b).pos]||tot(b)-tot(a)).map(id=>{
+      const p=P(id),kept=S.squad.includes(id),o=D.opp[p.team]?.[g0]||"—";
+      const tags=(S.squad.length&&!kept?'<span class="tag new">new</span>':"")+(capN[id]?`<span class="tag acc" title="Captain in ${capN[id]} of ${gws.length} weeks">C×${capN[id]}</span>`:"")+(p.avail!=null&&p.avail<.75?`<span class="tag warn" title="${esc(p.news)}">${pct(p.avail)}</span>`:"");
+      return `<div class="r${xi0.has(id)?"":" bench"}"><span class="pos ${p.pos}">${p.pos}</span><div class="who"><b>${esc(p.name)}</b><small>${esc(p.club)} · ${esc(o)}</small>${tags}</div><div class="n">£${cost(id).toFixed(1)}${kept&&Math.abs(cost(id)-p.price)>.05?`<small title="Your selling price; buying new costs £${p.price.toFixed(1)}m">sell</small>`:""}</div><div class="n">${fmt(tot(id))}</div></div>`;
+    }).join("");
+    const outs=S.squad.filter(x=>!r.squad.includes(x)),ins=r.squad.filter(x=>!S.squad.includes(x));
+    const moves=S.squad.length?`<div class="sub">Moves from your squad</div><div class="moves">${outs.length?`<b>Out (${outs.length}):</b> ${outs.map(x=>esc(P(x)?.name??"#"+x)).join(", ")}<br><b>In:</b> ${ins.map(x=>esc(P(x).name)).join(", ")}`:"Keeps your whole squad: no wildcard needed for this plan."}</div>`:"";
+    return `<section class="card plancard" id="plan-${d.key}">${head}
+      <div class="kv"><div>${cur!=null?"vs your squad":"Per week"}<b class="${cur!=null?(s.pts>=cur?"up":"down"):""}">${cur!=null?signed(s.pts-cur):fmt(s.pts/gws.length)}</b></div><div>Spent<b>${price(s.spent)}</b></div><div>Bank<b>${price(s.bank)}</b></div><div>GW${g0}<b>${fmt(s.weekPts[0])}</b></div></div>
+      ${spreadBar(s)}
+      <div class="sub">Squad · GW${g0} XI first, bench faded</div>
+      <div class="sq"><div class="r hdr"><span></span><span>Player · GW${g0}</span><span>Price</span><span>Pts</span></div>${rows}</div>
+      <div class="sub">Captain each week</div>
+      <div class="caps">${gws.map((g,t)=>`<span><b>GW${g}</b>${esc(P(r.cap[t])?.name??"—")}</span>`).join("")}</div>
+      ${moves}
+    </section>`;
+  }).join("");
+}
+function renderPins(){
+  const chip=(id,kind)=>`<span class="pin ${kind}">${esc(P(id)?.name??id)}<button type="button" data-k="${kind}" data-id="${id}" aria-label="Remove ${esc(P(id)?.name??id)}">×</button></span>`;
+  $("lockChips").innerHTML=S.lock.map(id=>chip(id,"lock")).join("");
+  $("banChips").innerHTML=S.ban.map(id=>chip(id,"ban")).join("");
+}
+
+// ── Controls ─────────────────────────────────────────────────────────────────
+function pinFrom(input,kind){
+  const id=D.byLabel[input.value];if(!id)return;input.value="";
+  const other=kind==="lock"?"ban":"lock";
+  S[other]=S[other].filter(x=>x!==id);if(!S[kind].includes(id))S[kind].push(id);
+  renderPins();if(ready&&(S.id||S.blank&&R.plans.length)){syncUrl();solveAll();}
+}
+$("lockIn").addEventListener("change",e=>pinFrom(e.target,"lock"));
+$("banIn").addEventListener("change",e=>pinFrom(e.target,"ban"));
+document.querySelector(".pins").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;
+  S[b.dataset.k]=S[b.dataset.k].filter(x=>x!==+b.dataset.id);renderPins();if(R.plans.length){syncUrl();solveAll();}});
+$("hSeg").addEventListener("click",e=>{const b=e.target.closest("button[data-h]");if(!b)return;
+  S.h=+b.dataset.h;[...$("hSeg").children].forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+  if(R.plans.length){syncUrl();solveAll();}});
+$("rerunBtn").addEventListener("click",()=>{const b=num($("budget").value);
+  if(b==null||b<50||b>150){$("loadMsg").className="loadmsg err";$("loadMsg").textContent="Enter a budget between £50m and £150m.";return;}
+  S.budget=+b.toFixed(1);$("loadMsg").textContent="";syncUrl();solveAll();});
+$("blankBtn").addEventListener("click",()=>{if(!ready)return;$("budget").value="100.0";startBlank();});
+$("idForm").addEventListener("submit",e=>{e.preventDefault();const id=parseInt(($("teamId").value.match(/\d+/)||[""])[0],10);
+  if(!id){$("loadMsg").className="loadmsg err";$("loadMsg").textContent="Enter the number from your Points page address.";return;}
+  $("teamId").value=id;if(ready)loadTeam(id);else pending=id;});
+
+// ── Boot ─────────────────────────────────────────────────────────────────────
+let ready=false,pending=null;
+(async()=>{
+  try{await loadModel();}
+  catch(err){setStatus("err","Could not load projections");$("loadMsg").className="loadmsg err";$("loadMsg").textContent=`Couldn't load the projections from ${BASE}. ${err.message}.`;return;}
+  ready=true;
+  const q=new URLSearchParams(location.search),ids=k=>(q.get(k)||"").split(",").map(x=>parseInt(x,10)).filter(x=>D.P[x]);
+  S.lock=ids("lock");S.ban=ids("ban").filter(x=>!S.lock.includes(x));renderPins();
+  const h=parseInt(q.get("h")||"",10);if([5,8,10].includes(h)){S.h=h;[...$("hSeg").children].forEach(x=>x.setAttribute("aria-pressed",String(+x.dataset.h===h)));}
+  let id=parseInt(q.get("id")||"",10);
+  if(!id&&!q.get("budget")){try{id=parseInt(localStorage.getItem("fpl-team-id")||"",10);}catch(e){}}
+  if(pending)id=pending;
+  if(id){$("teamId").value=id;loadTeam(id);}
+  else if(q.get("budget")){$("budget").value=q.get("budget");const b=num(q.get("budget"));S.budget=b&&b>=50&&b<=150?b:100;startBlank();}
+})();
+</script>
+</body>
+</html>
