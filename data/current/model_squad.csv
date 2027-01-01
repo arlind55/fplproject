@@ -1,16 +1,16 @@
 id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_captain
-385,Trafford,LEE,GKP,5.3,EVE (H),3.91,18.51,True,False
-4,Gabriel,ARS,DEF,8.4,IPS (H),6.13,25.18,True,True
-566,Silva,BOU,DEF,5.3,AVL (H),4.33,22.61,True,False
-115,De Cuyper,BHA,DEF,5.9,MUN (H),4.65,21.72,True,False
-426,B.Fernandes,MUN,MID,11.8,BHA (A),5.41,31.32,True,False
-480,Gibbs-White,NFO,MID,7.9,FUL (H),5.51,26.23,True,False
-368,Szoboszlai,LIV,MID,6.9,COV (H),5.82,25.83,True,False
-124,Groß,BHA,MID,6.4,MUN (H),5.35,25.58,True,False
-453,Barnes,NEW,MID,6.8,CHE (A),4.65,24.36,True,False
-379,Isak,LIV,FWD,9.0,COV (H),5.88,26.0,True,False
-346,Calvert-Lewin,LEE,FWD,6.6,EVE (H),5.06,24.35,True,False
-496,Kinsky,TOT,GKP,4.5,MCI (A),2.96,17.03,False,False
-334,Muharemović,LEE,DEF,5.6,EVE (H),4.65,21.5,False,False
-534,Hume,SUN,DEF,4.2,HUL (H),4.68,19.06,False,False
-271,Muniz,FUL,FWD,5.3,NFO (A),3.45,18.4,False,False
+496,Kinsky,TOT,GKP,4.5,FUL (A),3.45,17.81,True,False
+115,De Cuyper,BHA,DEF,5.9,BOU (H),4.42,22.88,True,False
+566,Silva,BOU,DEF,5.3,BHA (A),3.55,22.07,True,False
+112,Van Hecke,TOT,DEF,5.1,FUL (A),4.11,21.32,True,False
+426,B.Fernandes,MUN,MID,11.8,NEW (H),7.0,32.54,True,True
+480,Gibbs-White,NFO,MID,7.9,HUL (H),6.01,26.46,True,False
+124,Groß,BHA,MID,6.4,BOU (H),5.27,26.12,True,False
+453,Barnes,NEW,MID,6.8,MUN (A),4.89,24.56,True,False
+368,Szoboszlai,LIV,MID,6.9,SUN (A),4.6,24.09,True,False
+411,Haaland,MCI,FWD,15.9,LEE (A),5.53,31.22,True,False
+346,Calvert-Lewin,LEE,FWD,6.6,MCI (H),4.8,25.18,True,False
+57,Petrović,BOU,GKP,4.5,BHA (A),2.51,14.43,False,False
+539,O'Nien,SUN,DEF,3.9,LIV (H),2.99,16.7,False,False
+173,Thomas,COV,DEF,3.9,IPS (A),3.55,16.16,False,False
+693,Ezenwata,CHE,FWD,4.5,CRY (A),3.11,14.62,False,False

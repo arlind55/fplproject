@@ -179,7 +179,7 @@ id,code,event,kickoff_time,started,finished,finished_provisional,team_h,team_a,t
 179,2645373,18,2026-12-30T19:30:00Z,True,True,True,17,18,2,2,2,3
 171,2645365,18,2026-12-30T20:15:00Z,True,True,True,2,14,2,5,4,3
 177,2645371,18,2026-12-30T20:15:00Z,True,True,True,12,6,0,4,3,2
-186,2645380,19,2027-01-01T20:00:00Z,False,False,False,13,9,,,3,4
+186,2645380,19,2027-01-01T20:00:00Z,True,False,True,13,9,3,1,3,4
 184,2645378,19,2027-01-02T12:30:00Z,False,False,False,5,16,,,2,4
 181,2645376,19,2027-01-02T15:00:00Z,False,False,False,1,12,,,2,5
 183,2645377,19,2027-01-02T15:00:00Z,False,False,False,4,8,,,2,4

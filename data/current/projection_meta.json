@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T16:51:11Z",
+  "generated_at": "2027-01-01T22:51:30Z",
   "gws": [
-    19,
     20,
     21,
     22,
-    23
+    23,
+    24
   ],
-  "first_gw": 19,
+  "first_gw": 20,
   "last_season_prior": "2026-07-20",
   "params": {
     "k_xg": 4.0,
@@ -37,12 +37,11 @@
   "squad": {
     "cost": 99.9,
     "budget": 100.0,
-    "xi_value": 223.1,
-    "xi_next_gw": 62.8,
+    "xi_value": 224.0,
+    "xi_next_gw": 60.6,
     "extra_transfers": 0
   },
   "long_gws": [
-    19,
     20,
     21,
     22,
@@ -51,7 +50,8 @@
     25,
     26,
     27,
-    28
+    28,
+    29
   ],
   "backtest": {
     "last_season": {
