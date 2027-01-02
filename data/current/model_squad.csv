@@ -1,5 +1,5 @@
 id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_captain
-496,Kinsky,TOT,GKP,4.5,FUL (A),3.45,17.81,True,False
+496,Kinsky,TOT,GKP,4.5,FUL (A),3.45,17.82,True,False
 115,De Cuyper,BHA,DEF,5.9,BOU (H),4.42,22.88,True,False
 566,Silva,BOU,DEF,5.3,BHA (A),3.55,22.07,True,False
 112,Van Hecke,TOT,DEF,5.1,FUL (A),4.11,21.32,True,False
@@ -8,8 +8,8 @@ id,web_name,team_short_name,pos,price,next_opp,next_gw,next_n,is_starter,is_capt
 124,Groß,BHA,MID,6.4,BOU (H),5.27,26.12,True,False
 453,Barnes,NEW,MID,6.8,MUN (A),4.89,24.56,True,False
 368,Szoboszlai,LIV,MID,6.9,SUN (A),4.6,24.09,True,False
-411,Haaland,MCI,FWD,15.9,LEE (A),5.53,31.22,True,False
-346,Calvert-Lewin,LEE,FWD,6.6,MCI (H),4.8,25.18,True,False
+411,Haaland,MCI,FWD,15.9,LEE (A),5.53,31.23,True,False
+346,Calvert-Lewin,LEE,FWD,6.6,MCI (H),4.8,25.19,True,False
 57,Petrović,BOU,GKP,4.5,BHA (A),2.51,14.43,False,False
 539,O'Nien,SUN,DEF,3.9,LIV (H),2.99,16.7,False,False
 173,Thomas,COV,DEF,3.9,IPS (A),3.55,16.16,False,False
